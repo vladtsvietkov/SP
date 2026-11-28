@@ -1,7 +1,7 @@
 [wokwi]
 version = 1
-firmware = 'firmware/build/firmware.hex'
-elf = 'firmware/build/firmware.elf'
+firmware = 'docs/firmware/lab2/firmware.hex'
+elf = 'docs/firmware/lab2/firmware.elf'
 vcdFile = 'wokwi.vcd'
 rfc2217ServerPort = 4417
 

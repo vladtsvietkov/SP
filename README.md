@@ -21,7 +21,7 @@ python3 tools/vcd_timing.py docs/captures/lab2/sensors-fault-recovery.vcd
 ```
 На Mac за потреби: DOCKER=/Applications/Docker.app/Contents/Resources/bin/docker.
 Відкрити цю папку у VS Code, Wokwi: Start Simulator. make flash/monitor показують
-відповідні дії для форми B. Звичайний wokwi.toml використовує firmware/build/firmware.hex
+відповідні дії для форми B. Звичайний wokwi.toml використовує docs/firmware/lab2/firmware.hex
 та ELF цієї збірки; RFC2217 localhost:4417 працює лише під час симуляції.
 Не запускати два симулятори цього проєкту одночасно.
 Python-колектори потребують pyserial. Під час симуляції, з цього самого кореня:
