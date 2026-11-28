@@ -85,25 +85,32 @@ int dw_journal_submit(dw_journal *j, const dw_episode *e)
     return 1;
 }
 
-int dw_journal_step(dw_journal *j, void *ctx, dw_sector_io read, dw_sector_io write)
+int dw_journal_plan(dw_journal *j,uint32_t *sector,int *write)
+{
+    if(!j->complete){*sector=DW_JOURNAL_FIRST+j->scan;*write=0;return 1;}
+    if(!j->phase)return 0;
+    *sector=DW_JOURNAL_FIRST+j->target;*write=j->phase==1;
+    if(*write)dw_record_write(j->bytes,&j->pending);
+    return 1;
+}
+
+int dw_journal_complete_io(dw_journal *j,int success)
 {
     dw_record rec;
     if (!j->complete) {
         unsigned slot = j->scan++;
-        if (!read(ctx, DW_JOURNAL_FIRST + slot, j->bytes)) j->errors++;
+        if (!success) j->errors++;
         else if (dw_record_read(j->bytes, &rec)) remember(j, &rec, slot);
         j->complete = j->scan == DW_JOURNAL_SECTORS;
         return DW_STORE_SCAN;
     }
     if (!j->phase) return DW_STORE_IDLE;
-    uint32_t sector = DW_JOURNAL_FIRST + j->target;
     if (j->phase == 1) {
-        dw_record_write(j->bytes, &j->pending);
-        if (write(ctx, sector, j->bytes)) {
+        if (success) {
             j->phase = 2;
             return DW_STORE_WROTE;
         }
-    } else if (read(ctx, sector, j->bytes) && dw_record_read(j->bytes, &rec) &&
+    } else if (success && dw_record_read(j->bytes, &rec) &&
                !memcmp(&rec, &j->pending, sizeof(rec))) {
         remember(j, &rec, j->target);
         j->phase = 0;
@@ -112,6 +119,14 @@ int dw_journal_step(dw_journal *j, void *ctx, dw_sector_io read, dw_sector_io wr
     j->errors++;
     j->phase = 0;
     return DW_STORE_ERROR;
+}
+
+int dw_journal_step(dw_journal *j, void *ctx, dw_sector_io read, dw_sector_io write)
+{
+    uint32_t sector;int is_write;
+    if(!dw_journal_plan(j,&sector,&is_write))return DW_STORE_IDLE;
+    int success=(is_write?write:read)(ctx,sector,j->bytes);
+    return dw_journal_complete_io(j,success);
 }
 
 unsigned dw_journal_export(const dw_journal *j, dw_episode out[DW_JOURNAL_COUNT])

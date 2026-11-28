@@ -18,5 +18,7 @@ int dw_record_read(const uint8_t *, dw_record *);
 void dw_record_write(uint8_t *, const dw_record *);
 int dw_journal_submit(dw_journal *, const dw_episode *);
 int dw_journal_step(dw_journal *, void *, dw_sector_io read, dw_sector_io write);
+int dw_journal_plan(dw_journal *,uint32_t *sector,int *write);
+int dw_journal_complete_io(dw_journal *,int success);
 unsigned dw_journal_export(const dw_journal *, dw_episode out[DW_JOURNAL_COUNT]);
 #endif

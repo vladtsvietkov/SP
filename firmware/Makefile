@@ -14,7 +14,7 @@
 # target
 ######################################
 TARGET = firmware
-RUNTIME_SOURCE ?= Platform/runtime.c
+RUNTIME_SOURCE ?= Platform/qp_bsp.c
 DW_DIAGNOSTIC ?= 0
 ifeq ($(DW_DIAGNOSTIC),5)
 HEAP_SOURCE = Middlewares/FreeRTOS/portable/MemMang/heap_4.c
@@ -34,7 +34,7 @@ OPT = -Os
 # paths
 #######################################
 # Build path
-BUILD_DIR ?= build-product-1000
+BUILD_DIR ?= build-lab5
 
 ######################################
 # source
@@ -54,6 +54,7 @@ Platform/gpio_i2c.c \
 Devices/sensors.c \
 Devices/sd.c \
 App/dew.c \
+App/fixed_math.c \
 App/episode.c \
 App/journal.c \
 Platform/board.c \
@@ -80,6 +81,15 @@ Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_exti.c \
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c \
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c \
 Core/Src/system_stm32c0xx.c  
+
+C_SOURCES := $(filter-out Platform/sampling.c Platform/gpio_i2c.c,$(C_SOURCES))
+C_SOURCES += App/ao_ntc.c App/ao_controller.c App/ao_output.c App/ao_dht.c App/ao_bmp.c Platform/qp_dht.c Platform/qp_i2c.c Platform/qp_spi.c Platform/math_errno.c Devices/i2c_async.c Devices/sd_async.c \
+Middlewares/qpc/ports/freertos/qf_port.c \
+Middlewares/qpc/src/qf/qep_hsm.c \
+Middlewares/qpc/src/qf/qf_act.c Middlewares/qpc/src/qf/qf_qact.c \
+Middlewares/qpc/src/qf/qf_dyn.c \
+Middlewares/qpc/src/qf/qf_defer.c Middlewares/qpc/src/qf/qf_qeq.c Middlewares/qpc/src/qf/qf_mem.c Middlewares/qpc/src/qf/qf_ps.c \
+Middlewares/qpc/src/qf/qf_time.c
 
 # ASM sources
 ASM_SOURCES =  \
@@ -139,6 +149,8 @@ C_INCLUDES =  \
 -IMiddlewares/FreeRTOS/include \
 -IMiddlewares/FreeRTOS/portable/GCC/ARM_CM0 \
 -IPlatform \
+-IMiddlewares/qpc/include \
+-IMiddlewares/qpc/ports/freertos \
 -IDevices \
 -IApp \
 -ICore/Inc \
@@ -158,7 +170,7 @@ DW_STACK_CHECK ?= 2
 $(BUILD_DIR)/portasm.o $(BUILD_DIR)/port.o: CFLAGS += -fno-lto
 $(BUILD_DIR)/port.o: CFLAGS += -DSysTick_Handler=xPortSysTickHandler
 DW_BUILD_ID ?= lab3-local
-$(BUILD_DIR)/runtime.o $(BUILD_DIR)/os_experiments.o: CFLAGS += -DDW_BUILD_ID='"$(DW_BUILD_ID)"'
+$(BUILD_DIR)/runtime.o $(BUILD_DIR)/os_experiments.o $(BUILD_DIR)/qp_bsp.o $(BUILD_DIR)/ao_output.o: CFLAGS += -DDW_BUILD_ID='"$(DW_BUILD_ID)"'
 
 ifeq ($(DEBUG), 1)
 CFLAGS += -g -gdwarf-2
@@ -181,7 +193,7 @@ LDSCRIPT = STM32C031C6Tx_FLASH.ld
 # libraries
 LIBS = -lc -lm -lnosys 
 LIBDIR = 
-LDFLAGS = $(MCU) -flto -specs=nano.specs -T$(LDSCRIPT) $(LIBDIR) $(LIBS) -Wl,-Map=$(BUILD_DIR)/$(TARGET).map,--cref -Wl,--gc-sections,--print-memory-usage
+LDFLAGS = $(MCU) $(OPT) -flto -specs=nano.specs -T$(LDSCRIPT) $(LIBDIR) $(LIBS) -Wl,-Map=$(BUILD_DIR)/$(TARGET).map,--cref -Wl,--gc-sections,--print-memory-usage
 
 # default action: build all
 all: $(BUILD_DIR)/$(TARGET).elf $(BUILD_DIR)/$(TARGET).hex $(BUILD_DIR)/$(TARGET).bin
@@ -200,7 +212,7 @@ vpath %.s $(sort $(dir $(ASM_SOURCES)))
 .PHONY: FORCE
 FORCE:
 $(BUILD_DIR)/.configuration: FORCE | $(BUILD_DIR)
-	@printf '%s\n' '$(DW_BUILD_ID) $(DW_TICK_HZ) $(DW_STACK_CHECK) $(DW_DIAGNOSTIC) $(RUNTIME_SOURCE)' > $@.tmp
+	@printf '%s\n' '$(DW_BUILD_ID) $(DW_TICK_HZ) $(DW_STACK_CHECK) $(DW_DIAGNOSTIC) $(RUNTIME_SOURCE) $(OPT)' > $@.tmp
 	@cmp -s $@.tmp $@ || cp $@.tmp $@
 	@rm -f $@.tmp
 

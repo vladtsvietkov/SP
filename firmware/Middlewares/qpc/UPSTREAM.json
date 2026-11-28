@@ -1,0 +1,25 @@
+{
+  "repository": "https://github.com/QuantumLeaps/qpc",
+  "tag": "v8.1.6",
+  "commit": "1a078e8ff21e36ab7c3a2b98a09e43712f18ec9e",
+  "archive_url": "https://codeload.github.com/QuantumLeaps/qpc/tar.gz/1a078e8ff21e36ab7c3a2b98a09e43712f18ec9e",
+  "archive_sha256": "21a35a287bc6c9e85a7efd0694ba2c1e0b3eb696a868930780a412858ba93117",
+  "license": "GPL-3.0-or-commercial; educational source uses GPLv3; commercial license not requested",
+  "boundaries": "Official framework only; DewWindow application independent, reused only own Lab3/Lab4 code",
+  "local_changes": [
+    {
+      "file": "ports/freertos/qf_port.c",
+      "change": "dw_rtc_begin/end around QASM_DISPATCH only; FreeRTOS task/queue/ISR mechanics unchanged",
+      "purpose": "Per-AO RTC wall-time measurement; wall time includes IRQ/preemption"
+    },
+    {
+      "file": "ports/freertos/qf_port.c",
+      "change": "QMPool_getFromISR invalidates and QMPool_putFromISR updates duplicate-link storage, matching qf_mem.c safety invariants",
+      "verification": "tests/test_isr_pool.py extracts actual port code; pristine source fails342, corrected source passes4000 mixed cycles and14-block exhaustion/recovery"
+    },
+    {
+      "file": "ports/freertos/qf_port.c",
+      "change": "Read-only invalid-link diagnostic before existing930 assertion; no assertion disabled"
+    }
+  ]
+}

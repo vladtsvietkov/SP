@@ -22,6 +22,7 @@
 #include "stm32c0xx_it.h"
 #include "os_clock.h"
 #include "sampling.h"
+extern void dw_assert(char const *,unsigned);
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
 /* USER CODE END Includes */
@@ -85,6 +86,7 @@ void NMI_Handler(void)
   */
 void HardFault_Handler(void)
 {
+  dw_assert("HardFault",90000);
   /* USER CODE BEGIN HardFault_IRQn 0 */
 
   /* USER CODE END HardFault_IRQn 0 */

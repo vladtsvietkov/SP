@@ -1,107 +1,40 @@
 #include "sd.h"
 #include "journal.h"
+#ifdef DW_TEST_ASYNC
+#include "sd_async.h"
+#endif
 #include <assert.h>
 #include <stdio.h>
 #include <string.h>
 
-/* Initialized SDHC byte-bus model. Media programming during busy is explicitly
- * evaluated both as rollback and as a fully programmed sector; this is not an
- * electrical/FTL model. The real sd.c and journal.c execute every transaction. */
-typedef struct {
-    unsigned char media[66][512], reply[520], frame[6], old_sector[512];
-    unsigned head, tail, pos, writing, payload, sector, busy_reads;
-    unsigned phase, cut_at, rollback, armed, powered_off, cut_observed;
-    unsigned selected, accepted;
-    unsigned now;
-} card;
+#include "fixtures/fake_sd_bytebus.h"
 
-static void cut(card *c)
-{
-    c->powered_off = c->cut_observed = 1;
-    if (c->phase == 3 && c->rollback)
-        memcpy(c->media[c->sector], c->old_sector, 512);
-}
-
-static void queue(card *c, unsigned char b)
-{
-    assert(c->tail < sizeof(c->reply));
-    c->reply[c->tail++] = b;
-}
-
-static unsigned char byte(void *ctx, unsigned char b)
-{
-    card *c = ctx;
-    c->now++;
-    if (c->powered_off) return 0;
-    if (c->head < c->tail) return c->reply[c->head++];
-    c->head = c->tail = 0;
-    if (!c->selected) return 255;
-    if (c->accepted) {
-        c->busy_reads++;
-        if (c->armed && c->phase == 3 && c->busy_reads == c->cut_at) {
-            cut(c);
-            return 0;
-        }
-        if (c->busy_reads < 12) return 0;
-        c->accepted = 0;
-        return 255;
-    }
-    if (c->writing == 1) {
-        if (b == 255) return 255;
-        assert(b == 254);
-        if (c->armed && c->phase == 1) { cut(c); return 0; }
-        c->writing = 2;
-        c->payload = 0;
-        return 255;
-    }
-    if (c->writing == 2) {
-        if (c->payload < 512) {
-            c->media[c->sector][c->payload++] = b;
-            if (c->armed && c->phase == 2 && c->payload == c->cut_at) cut(c);
-        } else if (c->payload++ == 513) {
-            c->writing = 0;
-            c->accepted = 1;
-            c->busy_reads = 0;
-            queue(c, 5);
-        }
-        return 255;
-    }
-    if (!c->pos && (b & 0xc0) != 0x40) return 255;
-    c->frame[c->pos++] = b;
-    if (c->pos == 6) {
-        c->pos = 0;
-        unsigned cmd = c->frame[0] & 63;
-        unsigned sector = ((unsigned)c->frame[1] << 24) |
-            ((unsigned)c->frame[2] << 16) | (c->frame[3] << 8) | c->frame[4];
-        assert((cmd == 17 || cmd == 24) && sector >= 2048 && sector < 2114);
-        c->sector = sector - 2048;
-        if (cmd == 24) {
-            memcpy(c->old_sector, c->media[c->sector], 512);
-            if (c->armed && c->phase == 0) { cut(c); return 0; }
-            c->writing = 1;
-        }
-        queue(c, 0);
-        if (cmd == 17) {
-            queue(c, 254);
-            for (unsigned i = 0; i < 512; i++) queue(c, c->media[c->sector][i]);
-            queue(c, 255);
-            queue(c, 255);
-        }
-    }
-    return 255;
-}
-
-static void cs(void *ctx, int high)
-{
-    card *c = ctx;
-    c->selected = !high;
-    if (high) c->pos = 0;
-}
 static unsigned ms(void *ctx) { return ((card *)ctx)->now++; }
+#ifndef DW_TEST_ASYNC
 static int read_sector(void *ctx, unsigned sector, unsigned char *b)
 { return sd_read(ctx, sector, b); }
 static int write_sector(void *ctx, unsigned sector, unsigned char *b)
 { return sd_write(ctx, sector, b); }
+#else
+static int transaction(void *ctx,unsigned sector,unsigned char *b,unsigned op)
+{
+    dw_sd *sd=ctx;card *c=sd->ctx;
+    dw_sd_async d={.high_capacity=1};dw_sd_action a;
+    unsigned char rx[24];unsigned n=0;
+    dw_sd_begin(&d,op,sector,b,c->now);
+    for(unsigned budget=0;budget<4096;budget++){
+        if(!dw_sd_advance(&d,c->now,rx,n,&a))return d.success;
+        if(a.cs>=0)cs(c,a.cs);
+        c->now+=a.delay_ms;n=a.length;assert(n&&n<=sizeof(rx));
+        for(unsigned i=0;i<n;i++)rx[i]=byte(c,a.tx[i]);
+    }
+    assert(!"async transaction did not terminate");return 0;
+}
+static int read_sector(void *ctx,unsigned sector,unsigned char *b)
+{return transaction(ctx,sector,b,DW_SD_READ);}
+static int write_sector(void *ctx,unsigned sector,unsigned char *b)
+{return transaction(ctx,sector,b,DW_SD_WRITE);}
+#endif
 
 static void scan(dw_journal *j, dw_sd *sd)
 {
