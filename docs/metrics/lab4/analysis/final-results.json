@@ -1,0 +1,92 @@
+{
+  "product": "DewWindow",
+  "owner": "Цвєтков Владислав Олександрович, ІО-32",
+  "date_UTC": "2026-11-25",
+  "core_hz": 48000000,
+  "board": "Nucleo-C031C6",
+  "kernel": "FreeRTOS-KernelV11.1.0/GCC_ARM_CM0",
+  "S2_comparison": "S2-comparison.json",
+  "FR": [
+    {
+      "id": "FR01",
+      "FreeRTOS_status": "verified",
+      "scope": "Nominal FreeRTOS S1/S2: releases250/1000/2500ms; S2lateness0/4/0ms<=50, missed0/errors0; fullS3 remains scoped separately. Baseline FR01 failed53/56/106ms and2DHTerrors.",
+      "evidence": "stands/rtos-S1-fix2/S1.result.json;stands/rtos-S2/S2.validation.json;analysis/S2-comparison.json"
+    },
+    {
+      "id": "FR02",
+      "FreeRTOS_status": "verified",
+      "scope": "NominalsimulatorS1;formula/domainboundarieshost,notunperformednativefaultchecks",
+      "evidence": "stands/rtos-S1-fix2/formula.result.json;builds/host-01.log"
+    },
+    {
+      "id": "FR03",
+      "FreeRTOS_status": "verified",
+      "scope": "NominalsimulatorS1;formula/domainboundarieshost,notunperformednativefaultchecks",
+      "evidence": "stands/rtos-S1-fix2/formula.result.json;builds/host-01.log"
+    },
+    {
+      "id": "FR04",
+      "FreeRTOS_status": "environment-limited",
+      "scope": "Host thresholds/hold verified; baseline33overlaps andADCtoevaluation<=2.810ms; RTOSfaultmax50.984ms<100ms; fullRTOSworstS3 unavailable after measuredhostexits",
+      "evidence": "stands/{lab3,rtos}-fault/{fault.result.json,capture.result.json};stands/lab3-S3/capture.result.json;stands/rtos-S3/host-exit-saved.json"
+    },
+    {
+      "id": "FR05",
+      "FreeRTOS_status": "verified",
+      "scope": "Actual native media/restart plus initialized-SDHC byte-bus power-cut model; host model is functional, not MCU timing or FTL measurement",
+      "evidence": "analysis/persistence.result.json;builds/host-protocol-powercut/test-final.log;stands/{lab3,rtos}-{open,restart,idempotent}/*result.json"
+    },
+    {
+      "id": "FR06",
+      "FreeRTOS_status": "verified",
+      "scope": "Hostdomain/ID/ADCboundarytests;simulatorDHT/SDA/SCL/NACKandinitialbusfaultwithnamedchannels/recovery",
+      "evidence": "builds/host-01.log;stands/{lab3,rtos}-{fault,nack,boot}/*result.json"
+    },
+    {
+      "id": "FR07",
+      "FreeRTOS_status": "failed",
+      "scope": "Normalcommands/ramp<=50Hztested;unboundedfloodexceedsfiniteTX/RXcapacity;failedlimitpreserved",
+      "evidence": "stands/{lab3,rtos}-fault/uart-wire.result.json;stands/rtos-fault/fault.result.json"
+    },
+    {
+      "id": "FR08",
+      "FreeRTOS_status": "verified",
+      "scope": "Actual native media/restart plus initialized-SDHC byte-bus power-cut model; host model is functional, not MCU timing or FTL measurement",
+      "evidence": "analysis/persistence.result.json;builds/host-protocol-powercut/test-final.log;stands/{lab3,rtos}-{open,restart,idempotent}/*result.json"
+    },
+    {
+      "id": "FR09",
+      "FreeRTOS_status": "failed",
+      "scope": "30 nominal starts meet500/1000/4000ms. SDA held LOW until1800ms: RTOS BMP first2156ms exceeds1000ms; NTC/DHT continue and BMP recovers. Deadline failed under this injection.",
+      "evidence": "analysis/startup-{lab3,rtos}.result.json;stands/{lab3,rtos}-boot/boot.result.json"
+    },
+    {
+      "id": "FR10",
+      "FreeRTOS_status": "environment-limited",
+      "scope": "ARMFlash31064/RAM11848fit32/12KiB; faultMSP344/1024 andpositivePSPminimumverified, heap0. FullRTOSS3worst-case stacks unavailable; shortHWM not substituted asworstS3",
+      "evidence": "builds/static-comparison.json;analysis/os-memory-runtime-detail.json;stands/rtos-fault/fault.result.json;stands/rtos-S3/host-exit-saved.json"
+    }
+  ],
+  "failed_FR_ids": [
+    "FR07",
+    "FR09"
+  ],
+  "OS_experiments": {
+    "OS1": "verified",
+    "OS2": "verified",
+    "OS3": "verified",
+    "OS4": "verified",
+    "OS5": "verified",
+    "OS6": "environment-limited"
+  },
+  "hypotheses": {
+    "H1": "environment-limited",
+    "H2": "confirmed",
+    "H3": "partly confirmed",
+    "H4": "refuted",
+    "H5": "confirmed",
+    "H6": "partly confirmed"
+  },
+  "limits": "Full product RTOS S3 and paired tick sweep unavailable after Code process exits. Nominal S2 and diagnostic OS paths do not establish those worst-case results."
+}

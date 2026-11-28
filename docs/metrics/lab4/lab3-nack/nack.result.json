@@ -1,0 +1,358 @@
+{
+  "scenario": "nack",
+  "start_utc": "2026-11-15T19:41:59.736596+00:00",
+  "minimum_mcu_ms": 10000,
+  "expected_build": "lab3-64b6d7488ee4ba35",
+  "elf_sha256": "c13bbdf7ec8b076911101e758b7ba38167c3c1c3a2c8b9c6ca5dec5ca7b86dab",
+  "continuous": true,
+  "connected_utc": "2026-11-15T19:42:05.366977+00:00",
+  "finish_utc": "2026-11-15T19:42:21.107901+00:00",
+  "last_receive_utc": "2026-11-15T19:42:20.802766+00:00",
+  "first_live": {
+    "ms": 1010,
+    "state": 0,
+    "valid": 6,
+    "surface": 2400,
+    "dew": 0,
+    "margin": 0,
+    "w": 0,
+    "pressure": 101327,
+    "ntc_age": 217,
+    "bmp_age": 822,
+    "dht_age": 1010,
+    "errors": 0,
+    "ore": 0,
+    "drop": 0,
+    "n": 1,
+    "sd_err": 0,
+    "lost": 0
+  },
+  "last_live": {
+    "ms": 15009,
+    "state": 1,
+    "valid": 7,
+    "surface": 2400,
+    "dew": 1575,
+    "margin": 825,
+    "w": 1116,
+    "pressure": 101327,
+    "ntc_age": 237,
+    "bmp_age": 908,
+    "dht_age": 3,
+    "errors": 4,
+    "ore": 0,
+    "drop": 0,
+    "n": 15,
+    "sd_err": 0,
+    "lost": 0
+  },
+  "mcu_elapsed_ms": 13999,
+  "first_clock": {
+    "ms": 1009,
+    "us": 1009708,
+    "wraps": 1009,
+    "clamp": 0,
+    "stack": 464,
+    "heap": 0,
+    "tx_err": 0,
+    "busy_pm": 968
+  },
+  "last_clock": {
+    "ms": 15008,
+    "us": 15008920,
+    "wraps": 15008,
+    "clamp": 1,
+    "stack": 464,
+    "heap": 0,
+    "tx_err": 0,
+    "busy_pm": 336
+  },
+  "gap_ms": {
+    "n": 14,
+    "min": 966,
+    "mean": 999.9285714285714,
+    "p99": 1026,
+    "max": 1026
+  },
+  "gaps_or_resets": [],
+  "diagnostic_host_live_gap_ms": {
+    "n": 14,
+    "min": 965.412,
+    "mean": 999.9643571428571,
+    "p99": 1034.393,
+    "max": 1034.393
+  },
+  "firmware_identity_ok": true,
+  "banners": [
+    "BOOT DewWindow lab3 id=lab3-64b6d7488ee4ba35 ms=1 sysclk=48000000 baud=115200"
+  ],
+  "identities": [
+    "BUILD id=lab3-64b6d7488ee4ba35 lf_us=12198321 reply_us=247"
+  ],
+  "periods": {
+    "ntc": {
+      "n": 52,
+      "min_us": 217719,
+      "max_us": 293211,
+      "avg_us": 249138,
+      "late_ms": 53,
+      "missed": 0,
+      "first_ms": 75,
+      "errors": 0
+    },
+    "bmp": {
+      "n": 13,
+      "min_us": 975608,
+      "max_us": 1010842,
+      "avg_us": 997681,
+      "late_ms": 43,
+      "missed": 0,
+      "first_ms": 188,
+      "errors": 4
+    },
+    "dht": {
+      "n": 4,
+      "min_us": 2474475,
+      "max_us": 2500003,
+      "avg_us": 2493618,
+      "late_ms": 25,
+      "missed": 0,
+      "first_ms": 2531,
+      "errors": 0
+    }
+  },
+  "stats": {
+    "ntc": {
+      "n": 53,
+      "min": 1630,
+      "avg": 1633,
+      "max": 1641
+    },
+    "bmp": {
+      "n": 14,
+      "min": 2943,
+      "avg": 45080,
+      "max": 107558
+    },
+    "dht": {
+      "n": 5,
+      "min": 4993,
+      "avg": 4994,
+      "max": 4995
+    },
+    "eval": {
+      "n": 72,
+      "min": 211,
+      "avg": 1887,
+      "max": 11098
+    },
+    "cli": {
+      "n": 7,
+      "min": 4137,
+      "avg": 5253,
+      "max": 9001
+    },
+    "sd": {
+      "n": 66,
+      "min": 53777,
+      "avg": 53881,
+      "max": 58365
+    },
+    "report": {
+      "n": 13,
+      "min": 26341,
+      "avg": 27450,
+      "max": 28081
+    },
+    "loop": {
+      "n": 8474,
+      "min": 147,
+      "avg": 1555,
+      "max": 174732
+    },
+    "eval_latency": {
+      "n": 72,
+      "min": 222,
+      "avg": 1560,
+      "max": 2770
+    },
+    "reply_latency": {
+      "n": 8,
+      "min": 135,
+      "avg": 221,
+      "max": 302
+    },
+    "commit_latency": {
+      "n": 0,
+      "min": 0,
+      "avg": 0,
+      "max": 0
+    },
+    "export_duration": {
+      "n": 0,
+      "min": 0,
+      "avg": 0,
+      "max": 0
+    }
+  },
+  "memory": {
+    "stack": 464,
+    "reserve": 1536,
+    "heap": 0,
+    "rx": 1280,
+    "journal": 1352,
+    "export": 640
+  },
+  "health": {
+    "errors": 4,
+    "ore": 0,
+    "drop": 0,
+    "sd_err": 0,
+    "lost": 0,
+    "invalid_after_5s": 4
+  },
+  "states": [
+    {
+      "ms": 2531,
+      "us": 2531611,
+      "state": 1,
+      "event": 0,
+      "valid": 7,
+      "eval_us": 2766,
+      "margin": 825
+    },
+    {
+      "ms": 6054,
+      "us": 6054037,
+      "state": 0,
+      "event": 0,
+      "valid": 3,
+      "eval_us": 424,
+      "margin": 825
+    },
+    {
+      "ms": 10158,
+      "us": 10158648,
+      "state": 1,
+      "event": 0,
+      "valid": 7,
+      "eval_us": 2767,
+      "margin": 825
+    }
+  ],
+  "tasks": {},
+  "os_metrics": {},
+  "sd_commits": [],
+  "sensor_status_changes": [
+    {
+      "sensor": "ntc",
+      "ms": 75,
+      "error": 0,
+      "duration_us": 1633,
+      "errors": 0
+    },
+    {
+      "sensor": "bmp",
+      "ms": 188,
+      "error": 0,
+      "duration_us": 107422,
+      "errors": 0
+    },
+    {
+      "sensor": "dht",
+      "ms": 2542,
+      "error": 0,
+      "duration_us": 4994,
+      "errors": 0
+    },
+    {
+      "sensor": "bmp",
+      "ms": 6062,
+      "error": 1,
+      "duration_us": 2945,
+      "errors": 1
+    },
+    {
+      "sensor": "bmp",
+      "ms": 10169,
+      "error": 0,
+      "duration_us": 107558,
+      "errors": 4
+    }
+  ],
+  "reply_us": {
+    "n": 10,
+    "min": 135,
+    "mean": 215.9,
+    "p99": 302,
+    "max": 302
+  },
+  "replies": [
+    {
+      "kind": "LIMITS",
+      "approach": 200,
+      "dry": 300,
+      "risk": 0,
+      "clear": 100,
+      "hold_ms": 5000,
+      "lf_us": 4397985,
+      "reply_us": 302
+    },
+    {
+      "kind": "ACK",
+      "lf_us": 5507835,
+      "reply_us": 239
+    },
+    {
+      "kind": "ACK",
+      "lf_us": 5787840,
+      "reply_us": 242
+    },
+    {
+      "kind": "ACK",
+      "lf_us": 6467855,
+      "reply_us": 253
+    },
+    {
+      "kind": "ACK",
+      "lf_us": 9108170,
+      "reply_us": 178
+    },
+    {
+      "kind": "ACK",
+      "lf_us": 9478177,
+      "reply_us": 178
+    },
+    {
+      "kind": "BUILD",
+      "lf_us": 12198321,
+      "reply_us": 247
+    },
+    {
+      "kind": "ACK",
+      "lf_us": 13198081,
+      "reply_us": 135
+    },
+    {
+      "kind": "ACK",
+      "lf_us": 14197928,
+      "reply_us": 152
+    },
+    {
+      "kind": "EPISODES",
+      "count": 0,
+      "lf_us": 15198210,
+      "reply_us": 233
+    }
+  ],
+  "exports": [
+    {
+      "summary": {
+        "count": 0,
+        "export_us": 5317
+      },
+      "rows": []
+    }
+  ],
+  "s2_nominal_health": false
+}

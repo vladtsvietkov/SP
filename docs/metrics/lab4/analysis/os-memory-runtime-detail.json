@@ -1,0 +1,235 @@
+{
+  "elf_sha256": "4cac6368e8e87c76dd10c27d46ba0472ba570a47e11ad01fe54a34218bf65daa",
+  "identified_kernel_globals_B": 260,
+  "identified_kernel_globals": [
+    {
+      "address": 536871560,
+      "size": 4,
+      "kind": "B",
+      "name": "pxCurrentTCB"
+    },
+    {
+      "address": 536871072,
+      "size": 4,
+      "kind": "b",
+      "name": "pxDelayedTaskList"
+    },
+    {
+      "address": 536871556,
+      "size": 4,
+      "kind": "b",
+      "name": "pxOverflowDelayedTaskList"
+    },
+    {
+      "address": 536871020,
+      "size": 4,
+      "kind": "d",
+      "name": "ulCriticalNesting"
+    },
+    {
+      "address": 536871736,
+      "size": 4,
+      "kind": "b",
+      "name": "uxCurrentNumberOfTasks"
+    },
+    {
+      "address": 536871068,
+      "size": 4,
+      "kind": "b",
+      "name": "uxSchedulerSuspended"
+    },
+    {
+      "address": 536871780,
+      "size": 4,
+      "kind": "b",
+      "name": "uxTaskNumber"
+    },
+    {
+      "address": 536871584,
+      "size": 4,
+      "kind": "b",
+      "name": "uxTopReadyPriority"
+    },
+    {
+      "address": 536871916,
+      "size": 4,
+      "kind": "b",
+      "name": "xIdleTaskHandles"
+    },
+    {
+      "address": 536871076,
+      "size": 4,
+      "kind": "b",
+      "name": "xNextTaskUnblockTime"
+    },
+    {
+      "address": 536871732,
+      "size": 4,
+      "kind": "b",
+      "name": "xNumOfOverflows"
+    },
+    {
+      "address": 536871784,
+      "size": 4,
+      "kind": "b",
+      "name": "xPendedTicks"
+    },
+    {
+      "address": 536871080,
+      "size": 4,
+      "kind": "b",
+      "name": "xSchedulerRunning"
+    },
+    {
+      "address": 536871552,
+      "size": 4,
+      "kind": "b",
+      "name": "xTickCount"
+    },
+    {
+      "address": 536871728,
+      "size": 4,
+      "kind": "b",
+      "name": "xYieldPendings"
+    },
+    {
+      "address": 536871740,
+      "size": 20,
+      "kind": "b",
+      "name": "xDelayedTaskList1"
+    },
+    {
+      "address": 536871760,
+      "size": 20,
+      "kind": "b",
+      "name": "xDelayedTaskList2"
+    },
+    {
+      "address": 536871708,
+      "size": 20,
+      "kind": "b",
+      "name": "xPendingReadyList"
+    },
+    {
+      "address": 536871564,
+      "size": 20,
+      "kind": "b",
+      "name": "xSuspendedTaskList"
+    },
+    {
+      "address": 536871588,
+      "size": 120,
+      "kind": "b",
+      "name": "pxReadyTasksLists"
+    }
+  ],
+  "scope": "Named linked globals from FreeRTOS tasks/port; task TCBs/stacks and queue controls counted separately; Flash LTO attribution remains aggregate image growth",
+  "rtos-S1-fix2": {
+    "sum_traced_task_us": 303743054,
+    "tasks": {
+      "ntc": {
+        "us": 2128355,
+        "switches": 1230,
+        "free_words": 62,
+        "reserve_words": 160,
+        "priority": 4,
+        "share_of_traced_percent": 0.7007090275717054
+      },
+      "bmp": {
+        "us": 10467673,
+        "switches": 1859,
+        "free_words": 25,
+        "reserve_words": 160,
+        "priority": 2,
+        "share_of_traced_percent": 3.4462262962563086
+      },
+      "dht": {
+        "us": 631591,
+        "switches": 123,
+        "free_words": 41,
+        "reserve_words": 128,
+        "priority": 5,
+        "share_of_traced_percent": 0.2079359483887984
+      },
+      "app": {
+        "us": 11932795,
+        "switches": 27968,
+        "free_words": 170,
+        "reserve_words": 256,
+        "priority": 3,
+        "share_of_traced_percent": 3.9285820178788353
+      },
+      "sd": {
+        "us": 3200766,
+        "switches": 376,
+        "free_words": 95,
+        "reserve_words": 192,
+        "priority": 1,
+        "share_of_traced_percent": 1.053774220627939
+      },
+      "IDLE": {
+        "us": 275381874,
+        "switches": 27642,
+        "free_words": 59,
+        "reserve_words": 80,
+        "priority": 0,
+        "share_of_traced_percent": 90.6627724892764
+      }
+    },
+    "scope": "Shares of recorded trace counters; includes preempting ISR/kernel intervals; not pure application CPU; not a worst-case S3 stack proof"
+  },
+  "rtos-fault": {
+    "sum_traced_task_us": 194031649,
+    "tasks": {
+      "ntc": {
+        "us": 1395057,
+        "switches": 794,
+        "free_words": 62,
+        "reserve_words": 160,
+        "priority": 4,
+        "share_of_traced_percent": 0.7189842518938753
+      },
+      "bmp": {
+        "us": 6779355,
+        "switches": 2728,
+        "free_words": 25,
+        "reserve_words": 160,
+        "priority": 2,
+        "share_of_traced_percent": 3.4939428876368512
+      },
+      "dht": {
+        "us": 413631,
+        "switches": 80,
+        "free_words": 41,
+        "reserve_words": 128,
+        "priority": 5,
+        "share_of_traced_percent": 0.2131770781373919
+      },
+      "app": {
+        "us": 24744261,
+        "switches": 33272,
+        "free_words": 169,
+        "reserve_words": 256,
+        "priority": 3,
+        "share_of_traced_percent": 12.752693247481497
+      },
+      "sd": {
+        "us": 4815245,
+        "switches": 751,
+        "free_words": 95,
+        "reserve_words": 192,
+        "priority": 1,
+        "share_of_traced_percent": 2.4816801922865688
+      },
+      "IDLE": {
+        "us": 155884100,
+        "switches": 30859,
+        "free_words": 59,
+        "reserve_words": 80,
+        "priority": 0,
+        "share_of_traced_percent": 80.33952234256381
+      }
+    },
+    "scope": "Shares of recorded trace counters; includes preempting ISR/kernel intervals; not pure application CPU; not a worst-case S3 stack proof"
+  }
+}

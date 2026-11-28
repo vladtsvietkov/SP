@@ -1,0 +1,17 @@
+{
+  "elf_sha256": "5e96b9fed590f778092257c275fdd7cf8f594092c622ed65ac500af22bdbddef",
+  "done": true,
+  "fatal": null,
+  "lines": [
+    "BOOT DewWindow diag=4 tick=1000 stack_check=0 id=lab4-6d13910bb7d53688-os-stack-off",
+    "STACK mode=4 free_words=0 guard_changed=89 check=0",
+    "DIAG done"
+  ],
+  "finished_utc": "2026-11-15T18:53:54.619823+00:00",
+  "expected_build": "lab4-6d13910bb7d53688-os-stack-off",
+  "banners": [
+    "BOOT DewWindow diag=4 tick=1000 stack_check=0 id=lab4-6d13910bb7d53688-os-stack-off"
+  ],
+  "identity_ok": true,
+  "valid_capture": true
+}

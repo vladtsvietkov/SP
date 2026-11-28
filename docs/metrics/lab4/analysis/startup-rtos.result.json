@@ -1,0 +1,501 @@
+{
+  "verified": 30,
+  "ELF_sha256": "4cac6368e8e87c76dd10c27d46ba0472ba570a47e11ad01fe54a34218bf65daa",
+  "rows": [
+    {
+      "index": 1,
+      "first_sensor_log_ms": {
+        "ntc": 33,
+        "bmp": 155,
+        "dht": 2517
+      },
+      "native_tx_upper_ms": {
+        "ntc": 39.039575,
+        "bmp": 161.18105,
+        "dht": 2532.4447
+      },
+      "VCD_sha256": "9ce5efe2e65acfc1e5d14454b9c291630d2cda0edcb590c21961dfbda123ee3e",
+      "date": "2026-11-15",
+      "Code_version": "1.146.0"
+    },
+    {
+      "index": 2,
+      "first_sensor_log_ms": {
+        "ntc": 33,
+        "bmp": 155,
+        "dht": 2517
+      },
+      "native_tx_upper_ms": {
+        "ntc": 39.039575,
+        "bmp": 161.18105,
+        "dht": 2532.4447
+      },
+      "VCD_sha256": "68536becbbdbc1ecd553574d9d3bfa1e4788a8d790fe41e1f1b84a879fc5061c",
+      "date": "2026-11-15",
+      "Code_version": "1.146.0"
+    },
+    {
+      "index": 3,
+      "first_sensor_log_ms": {
+        "ntc": 33,
+        "bmp": 155,
+        "dht": 2517
+      },
+      "native_tx_upper_ms": {
+        "ntc": 39.039575,
+        "bmp": 161.18105,
+        "dht": 2532.4447
+      },
+      "VCD_sha256": "96525601bb4ef5ccd201dc14bb9361ff01c9dd71eff331a14747e922884dcaa7",
+      "date": "2026-11-15",
+      "Code_version": "1.146.0"
+    },
+    {
+      "index": 4,
+      "first_sensor_log_ms": {
+        "ntc": 33,
+        "bmp": 155,
+        "dht": 2517
+      },
+      "native_tx_upper_ms": {
+        "ntc": 39.039575,
+        "bmp": 161.18105,
+        "dht": 2532.4447
+      },
+      "VCD_sha256": "15093f4e252c74671ff0f30ce4bb428c95cfe7019742fa65d0d9917e264f7adb",
+      "date": "2026-11-15",
+      "Code_version": "1.146.0"
+    },
+    {
+      "index": 5,
+      "first_sensor_log_ms": {
+        "ntc": 33,
+        "bmp": 155,
+        "dht": 2517
+      },
+      "native_tx_upper_ms": {
+        "ntc": 39.039575,
+        "bmp": 161.18105,
+        "dht": 2532.4447
+      },
+      "VCD_sha256": "d2708c10c9f95534f5803223407021857c06bbcf49dddd5fd4c6358b180dfb22",
+      "date": "2026-11-15",
+      "Code_version": "1.146.0"
+    },
+    {
+      "index": 6,
+      "first_sensor_log_ms": {
+        "ntc": 33,
+        "bmp": 155,
+        "dht": 2517
+      },
+      "native_tx_upper_ms": {
+        "ntc": 39.039575,
+        "bmp": 161.18105,
+        "dht": 2532.4447
+      },
+      "VCD_sha256": "62ba1e680b72c50ecc60b7057f30c5f0e5c846420ce7e72f3b4d4bc287e6ec7c",
+      "date": "2026-11-15",
+      "Code_version": "1.146.0"
+    },
+    {
+      "index": 7,
+      "first_sensor_log_ms": {
+        "ntc": 33,
+        "bmp": 155,
+        "dht": 2517
+      },
+      "native_tx_upper_ms": {
+        "ntc": 39.039575,
+        "bmp": 161.18105,
+        "dht": 2532.4447
+      },
+      "VCD_sha256": "72d92c08766e7cb65301fe4be27781ac0838ecdf99cfcdc789b0a066275fc560",
+      "date": "2026-11-15",
+      "Code_version": "1.146.0"
+    },
+    {
+      "index": 8,
+      "first_sensor_log_ms": {
+        "ntc": 33,
+        "bmp": 155,
+        "dht": 2517
+      },
+      "native_tx_upper_ms": {
+        "ntc": 39.039575,
+        "bmp": 161.18105,
+        "dht": 2532.4447
+      },
+      "VCD_sha256": "26639818cd917bcc8b16d455850ecd365a1641b306d64f841f31c19d7528b3a4",
+      "date": "2026-11-24",
+      "Code_version": "1.147.0"
+    },
+    {
+      "index": 9,
+      "first_sensor_log_ms": {
+        "ntc": 33,
+        "bmp": 155,
+        "dht": 2517
+      },
+      "native_tx_upper_ms": {
+        "ntc": 39.039575,
+        "bmp": 161.18105,
+        "dht": 2532.4447
+      },
+      "VCD_sha256": "6a1d8a8497391431359fa401fb738daf69c6949eb061ba9c6f4291ab23296675",
+      "date": "2026-11-24",
+      "Code_version": "1.147.0"
+    },
+    {
+      "index": 10,
+      "first_sensor_log_ms": {
+        "ntc": 33,
+        "bmp": 155,
+        "dht": 2517
+      },
+      "native_tx_upper_ms": {
+        "ntc": 39.039575,
+        "bmp": 161.18105,
+        "dht": 2532.4447
+      },
+      "VCD_sha256": "d36aeebc6cdfd849b912e7382769c4e7858a346222e29e2d1a2007491c8955f4",
+      "date": "2026-11-24",
+      "Code_version": "1.147.0"
+    },
+    {
+      "index": 11,
+      "first_sensor_log_ms": {
+        "ntc": 33,
+        "bmp": 155,
+        "dht": 2517
+      },
+      "native_tx_upper_ms": {
+        "ntc": 39.039575,
+        "bmp": 161.18105,
+        "dht": 2532.4447
+      },
+      "VCD_sha256": "2ad80cd9364cef4f6da0006cb08d76cfc43484cb61b4ae8bf3cf3ee77eda15f5",
+      "date": "2026-11-24",
+      "Code_version": "1.147.0"
+    },
+    {
+      "index": 12,
+      "first_sensor_log_ms": {
+        "ntc": 33,
+        "bmp": 155,
+        "dht": 2517
+      },
+      "native_tx_upper_ms": {
+        "ntc": 39.039575,
+        "bmp": 161.18105,
+        "dht": 2532.4447
+      },
+      "VCD_sha256": "dc08312b355dab8a209a071e88473753bfb66f87edc4a9574ab73e3ae98956f9",
+      "date": "2026-11-24",
+      "Code_version": "1.147.0"
+    },
+    {
+      "index": 13,
+      "first_sensor_log_ms": {
+        "ntc": 33,
+        "bmp": 155,
+        "dht": 2517
+      },
+      "native_tx_upper_ms": {
+        "ntc": 39.039575,
+        "bmp": 161.18105,
+        "dht": 2532.4447
+      },
+      "VCD_sha256": "48968464ee37ef3a677abce52f08111de1f7d3446c21f581eeadbb0b22c9cbbe",
+      "date": "2026-11-24",
+      "Code_version": "1.147.0"
+    },
+    {
+      "index": 14,
+      "first_sensor_log_ms": {
+        "ntc": 33,
+        "bmp": 155,
+        "dht": 2517
+      },
+      "native_tx_upper_ms": {
+        "ntc": 39.039575,
+        "bmp": 161.18105,
+        "dht": 2532.4447
+      },
+      "VCD_sha256": "a09d8e087a3648674a63fb2427c05da9ffe42f19a5af6ddb32d9fff9f15a502a",
+      "date": "2026-11-24",
+      "Code_version": "1.147.0"
+    },
+    {
+      "index": 15,
+      "first_sensor_log_ms": {
+        "ntc": 33,
+        "bmp": 155,
+        "dht": 2517
+      },
+      "native_tx_upper_ms": {
+        "ntc": 39.039575,
+        "bmp": 161.18105,
+        "dht": 2532.4447
+      },
+      "VCD_sha256": "bbaa1541c0c17538472b25433bd3ddb05fe4d470bc74a4d997c37fa19c855220",
+      "date": "2026-11-24",
+      "Code_version": "1.147.0"
+    },
+    {
+      "index": 16,
+      "first_sensor_log_ms": {
+        "ntc": 33,
+        "bmp": 155,
+        "dht": 2517
+      },
+      "native_tx_upper_ms": {
+        "ntc": 39.039575,
+        "bmp": 161.18105,
+        "dht": 2532.4447
+      },
+      "VCD_sha256": "ce907f29718e24a119bf683797acf74e8a7059a1b6fc88ff61e4d5b45f069cb8",
+      "date": "2026-11-24",
+      "Code_version": "1.147.0"
+    },
+    {
+      "index": 17,
+      "first_sensor_log_ms": {
+        "ntc": 33,
+        "bmp": 155,
+        "dht": 2517
+      },
+      "native_tx_upper_ms": {
+        "ntc": 39.039575,
+        "bmp": 161.18105,
+        "dht": 2532.4447
+      },
+      "VCD_sha256": "4caf2c2188f89593580e041e5211868273b638e535fcd8a6d47f33f75d48b118",
+      "date": "2026-11-24",
+      "Code_version": "1.147.0"
+    },
+    {
+      "index": 18,
+      "first_sensor_log_ms": {
+        "ntc": 33,
+        "bmp": 155,
+        "dht": 2517
+      },
+      "native_tx_upper_ms": {
+        "ntc": 39.039575,
+        "bmp": 161.18105,
+        "dht": 2532.4447
+      },
+      "VCD_sha256": "4dd2235a00dd30f5af5b20a60fdb58a31adbd606779e3a5e451c0e5cd7ec175c",
+      "date": "2026-11-24",
+      "Code_version": "1.147.0"
+    },
+    {
+      "index": 19,
+      "first_sensor_log_ms": {
+        "ntc": 33,
+        "bmp": 155,
+        "dht": 2517
+      },
+      "native_tx_upper_ms": {
+        "ntc": 39.039575,
+        "bmp": 161.18105,
+        "dht": 2532.4447
+      },
+      "VCD_sha256": "14f412c90fea2d6a2a306b0cb9334faa8244225577eeaaa8b3a67a054cf2d3f0",
+      "date": "2026-11-24",
+      "Code_version": "1.147.0"
+    },
+    {
+      "index": 20,
+      "first_sensor_log_ms": {
+        "ntc": 33,
+        "bmp": 155,
+        "dht": 2517
+      },
+      "native_tx_upper_ms": {
+        "ntc": 39.039575,
+        "bmp": 161.18105,
+        "dht": 2532.4447
+      },
+      "VCD_sha256": "718475f597747d8e4b3744c34053336670d21156268a34c6b446d550799f8742",
+      "date": "2026-11-24",
+      "Code_version": "1.147.0"
+    },
+    {
+      "index": 21,
+      "first_sensor_log_ms": {
+        "ntc": 33,
+        "bmp": 155,
+        "dht": 2517
+      },
+      "native_tx_upper_ms": {
+        "ntc": 39.039575,
+        "bmp": 161.18105,
+        "dht": 2532.4447
+      },
+      "VCD_sha256": "0c8c4330b5c2cf0e2667bf633dac88ea0be921b75568514370f5e3c47ea2987e",
+      "date": "2026-11-24",
+      "Code_version": "1.147.0"
+    },
+    {
+      "index": 22,
+      "first_sensor_log_ms": {
+        "ntc": 33,
+        "bmp": 155,
+        "dht": 2517
+      },
+      "native_tx_upper_ms": {
+        "ntc": 39.039575,
+        "bmp": 161.18105,
+        "dht": 2532.4447
+      },
+      "VCD_sha256": "9e39c933a8746de4aedffc2fb40219e46ff05de6805690ca699577794801052e",
+      "date": "2026-11-24",
+      "Code_version": "1.147.0"
+    },
+    {
+      "index": 23,
+      "first_sensor_log_ms": {
+        "ntc": 33,
+        "bmp": 155,
+        "dht": 2517
+      },
+      "native_tx_upper_ms": {
+        "ntc": 39.039575,
+        "bmp": 161.18105,
+        "dht": 2532.4447
+      },
+      "VCD_sha256": "9b20684f9f3cc4d674086a35b4808a55977c357eb507024beac5284fe5ddd2c1",
+      "date": "2026-11-24",
+      "Code_version": "1.147.0"
+    },
+    {
+      "index": 24,
+      "first_sensor_log_ms": {
+        "ntc": 33,
+        "bmp": 155,
+        "dht": 2517
+      },
+      "native_tx_upper_ms": {
+        "ntc": 39.039575,
+        "bmp": 161.18105,
+        "dht": 2532.4447
+      },
+      "VCD_sha256": "9daac8e6e0d474b4cbf3c13011e3864bd7c8b02784e2bd509544fe254575c820",
+      "date": "2026-11-24",
+      "Code_version": "1.147.0"
+    },
+    {
+      "index": 25,
+      "first_sensor_log_ms": {
+        "ntc": 33,
+        "bmp": 155,
+        "dht": 2517
+      },
+      "native_tx_upper_ms": {
+        "ntc": 39.039575,
+        "bmp": 161.18105,
+        "dht": 2532.4447
+      },
+      "VCD_sha256": "cd53c7d8d5da46f7de05aa342952b8759bdb4121b4bc828d51886daddddee034",
+      "date": "2026-11-24",
+      "Code_version": "1.147.0"
+    },
+    {
+      "index": 26,
+      "first_sensor_log_ms": {
+        "ntc": 33,
+        "bmp": 155,
+        "dht": 2517
+      },
+      "native_tx_upper_ms": {
+        "ntc": 39.039575,
+        "bmp": 161.18105,
+        "dht": 2532.4447
+      },
+      "VCD_sha256": "5dd215d7d6068524e20b3c1993bcdb1b4157774cddd177ccab9ac33ef93dc91d",
+      "date": "2026-11-24",
+      "Code_version": "1.147.0"
+    },
+    {
+      "index": 27,
+      "first_sensor_log_ms": {
+        "ntc": 33,
+        "bmp": 155,
+        "dht": 2517
+      },
+      "native_tx_upper_ms": {
+        "ntc": 39.039575,
+        "bmp": 161.18105,
+        "dht": 2532.4447
+      },
+      "VCD_sha256": "8b7755a0a4e37239a46b45fec33b81d11d042fb827163d10b3fdb58e2935075b",
+      "date": "2026-11-24",
+      "Code_version": "1.147.0"
+    },
+    {
+      "index": 28,
+      "first_sensor_log_ms": {
+        "ntc": 33,
+        "bmp": 155,
+        "dht": 2517
+      },
+      "native_tx_upper_ms": {
+        "ntc": 39.039575,
+        "bmp": 161.18105,
+        "dht": 2532.4447
+      },
+      "VCD_sha256": "b76dff8fa68e2afd6d0251ec033f54c53385c74f4962df0be24ef974810aaaea",
+      "date": "2026-11-24",
+      "Code_version": "1.147.0"
+    },
+    {
+      "index": 29,
+      "first_sensor_log_ms": {
+        "ntc": 33,
+        "bmp": 155,
+        "dht": 2517
+      },
+      "native_tx_upper_ms": {
+        "ntc": 39.039575,
+        "bmp": 161.18105,
+        "dht": 2532.4447
+      },
+      "VCD_sha256": "874c047f86193a3b10f32ae35e6263c7b36709c9bd3100cc8db3e746ffefa82b",
+      "date": "2026-11-24",
+      "Code_version": "1.147.0"
+    },
+    {
+      "index": 30,
+      "first_sensor_log_ms": {
+        "ntc": 33,
+        "bmp": 155,
+        "dht": 2517
+      },
+      "native_tx_upper_ms": {
+        "ntc": 39.039575,
+        "bmp": 161.18105,
+        "dht": 2532.4447
+      },
+      "VCD_sha256": "bccec314fb1f67867964eec01a643dec25d4e0b99fb6395cfeeada55ca3b1014",
+      "date": "2026-11-24",
+      "Code_version": "1.147.0"
+    }
+  ],
+  "scope": "7preserved15Nov+23new24Nov distinctcoldstarts; exactsameELF; dates/Codeversions explicit; not30same-day1.147starts",
+  "first_sensor_log_ms": {
+    "ntc": {
+      "min": 33,
+      "max": 33
+    },
+    "bmp": {
+      "min": 155,
+      "max": 155
+    },
+    "dht": {
+      "min": 2517,
+      "max": 2517
+    }
+  }
+}

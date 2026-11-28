@@ -1,0 +1,223 @@
+{
+  "utc": "2026-11-24T20:57:11.074630+00:00",
+  "comparison_day": "2026-11-15",
+  "rows": [
+    {
+      "metric": "ntc_release_lateness",
+      "scenario": "S1",
+      "units": "ms",
+      "lab3": 53,
+      "rtos": 0,
+      "delta": -53,
+      "delta_percent": -100.0,
+      "evidence": [
+        "stands/lab3-S1/S1.result.json",
+        "stands/rtos-S1-fix2/S1.result.json"
+      ],
+      "scope": "15.11.2026 same setup; startup included in max"
+    },
+    {
+      "metric": "ntc_first_sample",
+      "scenario": "S1",
+      "units": "ms",
+      "lab3": 75,
+      "rtos": 33,
+      "delta": -42,
+      "delta_percent": -56.0,
+      "evidence": [
+        "stands/lab3-S1/S1.result.json",
+        "stands/rtos-S1-fix2/S1.result.json"
+      ],
+      "scope": "15.11.2026 same setup; startup included in max"
+    },
+    {
+      "metric": "bmp_release_lateness",
+      "scenario": "S1",
+      "units": "ms",
+      "lab3": 43,
+      "rtos": 0,
+      "delta": -43,
+      "delta_percent": -100.0,
+      "evidence": [
+        "stands/lab3-S1/S1.result.json",
+        "stands/rtos-S1-fix2/S1.result.json"
+      ],
+      "scope": "15.11.2026 same setup; startup included in max"
+    },
+    {
+      "metric": "bmp_first_sample",
+      "scenario": "S1",
+      "units": "ms",
+      "lab3": 188,
+      "rtos": 155,
+      "delta": -33,
+      "delta_percent": -17.5531914893617,
+      "evidence": [
+        "stands/lab3-S1/S1.result.json",
+        "stands/rtos-S1-fix2/S1.result.json"
+      ],
+      "scope": "15.11.2026 same setup; startup included in max"
+    },
+    {
+      "metric": "dht_release_lateness",
+      "scenario": "S1",
+      "units": "ms",
+      "lab3": 25,
+      "rtos": 0,
+      "delta": -25,
+      "delta_percent": -100.0,
+      "evidence": [
+        "stands/lab3-S1/S1.result.json",
+        "stands/rtos-S1-fix2/S1.result.json"
+      ],
+      "scope": "15.11.2026 same setup; startup included in max"
+    },
+    {
+      "metric": "dht_first_sample",
+      "scenario": "S1",
+      "units": "ms",
+      "lab3": 2531,
+      "rtos": 2517,
+      "delta": -14,
+      "delta_percent": -0.5531410509679968,
+      "evidence": [
+        "stands/lab3-S1/S1.result.json",
+        "stands/rtos-S1-fix2/S1.result.json"
+      ],
+      "scope": "15.11.2026 same setup; startup included in max"
+    },
+    {
+      "metric": "Flash",
+      "scenario": "ARM",
+      "units": "B",
+      "lab3": 26512,
+      "rtos": 31064,
+      "delta": 4552,
+      "delta_percent": 17.16958358479179,
+      "evidence": [
+        "builds/static-comparison.json"
+      ],
+      "scope": "Reserved stacks include MSP plus product PSP"
+    },
+    {
+      "metric": "RAM",
+      "scenario": "ARM",
+      "units": "B",
+      "lab3": 7000,
+      "rtos": 11848,
+      "delta": 4848,
+      "delta_percent": 69.25714285714285,
+      "evidence": [
+        "builds/static-comparison.json"
+      ],
+      "scope": "Reserved stacks include MSP plus product PSP"
+    },
+    {
+      "metric": "reserved_stacks",
+      "scenario": "ARM",
+      "units": "B",
+      "lab3": 1536,
+      "rtos": 4928,
+      "delta": 3392,
+      "delta_percent": 220.83333333333334,
+      "evidence": [
+        "builds/static-comparison.json"
+      ],
+      "scope": "Reserved stacks include MSP plus product PSP"
+    },
+    {
+      "metric": "ntc_max_period",
+      "scenario": "fault",
+      "units": "us",
+      "lab3": 359027,
+      "rtos": 250047,
+      "delta": -108980,
+      "delta_percent": -30.35426304985419,
+      "evidence": [
+        "stands/lab3-fault/fault.result.json",
+        "stands/rtos-fault/fault.result.json"
+      ],
+      "scope": "Whole fault including UART load; not isolated bus-fault causal effect"
+    },
+    {
+      "metric": "bmp_max_period",
+      "scenario": "fault",
+      "units": "us",
+      "lab3": 1082321,
+      "rtos": 1003471,
+      "delta": -78850,
+      "delta_percent": -7.2852693424594,
+      "evidence": [
+        "stands/lab3-fault/fault.result.json",
+        "stands/rtos-fault/fault.result.json"
+      ],
+      "scope": "Whole fault including UART load; not isolated bus-fault causal effect"
+    },
+    {
+      "metric": "dht_max_period",
+      "scenario": "fault",
+      "units": "us",
+      "lab3": 2687406,
+      "rtos": 2500019,
+      "delta": -187387,
+      "delta_percent": -6.972783420145672,
+      "evidence": [
+        "stands/lab3-fault/fault.result.json",
+        "stands/rtos-fault/fault.result.json"
+      ],
+      "scope": "Whole fault including UART load; not isolated bus-fault causal effect"
+    },
+    {
+      "metric": "RX_software_drop",
+      "scenario": "fault",
+      "units": "bytes",
+      "lab3": 5388,
+      "rtos": 3550,
+      "delta": -1838,
+      "delta_percent": -34.11284335560505,
+      "evidence": [
+        "stands/lab3-fault/fault.result.json",
+        "stands/rtos-fault/fault.result.json"
+      ],
+      "scope": "Flood and ramp; hardware ORE0 in both"
+    },
+    {
+      "metric": "status_wire_max",
+      "scenario": "actual19.1Hz",
+      "units": "us",
+      "lab3": 93375.109722229,
+      "rtos": 118959.009722229,
+      "delta": 25583.90000000001,
+      "delta_percent": 27.39905749627138,
+      "evidence": [
+        "stands/lab3-fault/uart-wire.result.json",
+        "stands/rtos-fault/uart-wire.result.json"
+      ],
+      "scope": "382actualcommands per20s in each version"
+    },
+    {
+      "metric": "status_wire_max",
+      "scenario": "50Hz",
+      "units": "us",
+      "lab3": 813758.484722229,
+      "rtos": 129489.809722229,
+      "delta": -684268.6749999999,
+      "delta_percent": -84.0874396822505,
+      "evidence": [
+        "stands/lab3-fault/uart-wire.result.json",
+        "stands/rtos-fault/uart-wire.result.json"
+      ],
+      "scope": "999commands onwire; unmatched baseline responses retained"
+    }
+  ],
+  "source_hashes": {
+    "builds/static-comparison.json": "7e32cf58c2729ed7f9d64b5388615a31e4370094044138e6e5fcc9c47e759341",
+    "stands/lab3-S1/S1.result.json": "36788d7c1de41e90422abcd3d275f37f4c0db86bc9b2b32a262e1b68e5fc4051",
+    "stands/lab3-fault/fault.result.json": "8af951c36feced120790a82e417a47f95d9fd24e9fa661f2328a7830170d1a96",
+    "stands/lab3-fault/uart-wire.result.json": "8f2c1516ef3125a225e61e0048e53316f9418f4f923a0b62a87447fbe1554b6e",
+    "stands/rtos-S1-fix2/S1.result.json": "ef34c20ac387d39cf87a5b14c02e8c52743c1ffff56a3c1f41582fe3c61a81cf",
+    "stands/rtos-fault/fault.result.json": "b77d1d148bf4402642b927e54b5d323e7b148a8e93b91f201fde74a49daee682",
+    "stands/rtos-fault/uart-wire.result.json": "82c4fa6e4a077f34b94ffcd3285b9bdc1405fe319e5e0e9edb85790bf846e421"
+  },
+  "S2": "pending; no hour inferred"
+}

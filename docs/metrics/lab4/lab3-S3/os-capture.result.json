@@ -1,0 +1,1564 @@
+{
+  "primary_sha256": "d1a0171386af8353f86286e6bbf17d8872638e109d0a848ba4b95a1eca4e3731",
+  "primary_end_ms": 353667.653125,
+  "window_end_ms": 304000.0,
+  "clock_samples": [],
+  "clock_fit": {},
+  "dht_wire": {
+    "n": 141,
+    "checksum_valid": 141,
+    "frames": [
+      {
+        "start_ms": 2529.343425,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 5003.76785,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 7520.1502,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 10052.930675,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 12520.4382,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 15115.0142,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 17520.463575,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 20044.252275,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 22520.4553,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 25053.145425,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 27520.480675,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 30106.704875,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 32520.412975,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 35106.60795,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 37520.5966,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 40044.322325,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 42520.5184,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 45107.3961,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 47520.530625,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 50115.292275,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 52520.508125,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 55107.157775,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 57520.599225,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 60044.4189,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 62520.44205,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 65106.923925,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 67520.518275,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 70106.878775,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 72520.587925,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 75106.7766,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 77520.54245,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 80044.575225,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 82520.53995,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 85115.563325,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 87520.5532,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 90106.46335,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 92520.6166,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 95107.347175,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 97520.54265,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 100045.4508,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 102520.70945,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 105108.1418,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 107520.8218,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 110108.03465,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 112520.754325,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 115107.934475,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 117520.774825,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 120045.3486,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 122520.7943,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 125107.72965,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 127520.785775,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 130107.625225,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 132520.7805,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 135108.5213,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 137520.79035,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 140045.469425,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 142520.8596,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 145107.312725,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 147500.8051,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 150000.776425,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 152500.791675,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 155034.225675,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 157500.591575,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 160000.597225,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 162500.597725,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 165000.429375,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 167500.3906,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 170034.09315,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 172500.26445,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 175000.23465,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 177500.182825,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 180000.12505,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 182500.069425,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 185000.018125,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 187499.967025,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 189999.915925,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 192499.8641,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 194999.812025,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 197499.758925,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 199999.7081,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 202499.654775,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 204999.603425,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 207499.55135,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 209999.497025,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 212499.445175,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 214999.3956,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 217499.343525,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 219999.291175,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 222499.238825,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 224999.187025,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 227499.133675,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 229999.08035,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 232499.029775,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 234998.977425,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 237498.92535,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 239998.872025,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 242498.819925,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 244998.76785,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 247498.715775,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 249998.663675,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 252498.6116,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 254998.559525,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 257498.508925,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 259998.4561,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 262498.403275,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 264998.351925,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 267498.2991,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 269998.247025,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 272498.194925,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 274998.1451,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 277498.090775,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 279998.038675,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 282497.9866,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 284997.934525,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 287497.883925,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 289997.83035,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 292497.778275,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 294997.726175,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 297497.6741,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 299997.622025,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 302497.569925,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 304997.51785,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 307497.465775,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 309997.413675,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 312497.3616,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 314997.309525,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 317497.257425,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 319997.20535,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 322497.153275,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 324997.101175,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 327497.0491,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 329996.997025,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 332496.944925,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 334996.89285,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 337496.840775,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 339996.788675,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 342496.7366,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 344996.684525,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 347496.632425,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 349996.58035,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      },
+      {
+        "start_ms": 352496.528275,
+        "bytes": [
+          2,
+          88,
+          0,
+          240,
+          74
+        ],
+        "checksum_ok": true
+      }
+    ]
+  }
+}

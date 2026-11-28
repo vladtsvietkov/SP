@@ -1,0 +1,64 @@
+{
+  "lab3-fault": {
+    "injection_windows": [
+      {
+        "window_mcu_nominal_s": [
+          25.0,
+          32.0
+        ],
+        "native_interval_us": {
+          "n": 28,
+          "min": 236107.5,
+          "mean": 249994.7919642856,
+          "p99": 265759.299999997,
+          "max": 265759.299999997
+        }
+      },
+      {
+        "window_mcu_nominal_s": [
+          42.0,
+          45.0
+        ],
+        "native_interval_us": {
+          "n": 12,
+          "min": 241104.42500000447,
+          "mean": 249994.8125,
+          "p99": 258886.8999999985,
+          "max": 258886.8999999985
+        }
+      }
+    ],
+    "source_vcd_sha256": "fe14888af25871d24aa64ea599a01434205642b18824fdc77510a3d847700b39"
+  },
+  "rtos-fault": {
+    "injection_windows": [
+      {
+        "window_mcu_nominal_s": [
+          25.0,
+          32.0
+        ],
+        "native_interval_us": {
+          "n": 28,
+          "min": 249980.65000000224,
+          "mean": 249994.79196428575,
+          "p99": 250018.07499999925,
+          "max": 250018.07499999925
+        }
+      },
+      {
+        "window_mcu_nominal_s": [
+          42.0,
+          45.0
+        ],
+        "native_interval_us": {
+          "n": 12,
+          "min": 249988.82499999553,
+          "mean": 249994.79166666666,
+          "p99": 250000.75,
+          "max": 250000.75
+        }
+      }
+    ],
+    "source_vcd_sha256": "e6d0ea6dc03201cdb0e4a2d3dd2f854790e765b9439df79ec33d4f04a6c28877"
+  }
+}

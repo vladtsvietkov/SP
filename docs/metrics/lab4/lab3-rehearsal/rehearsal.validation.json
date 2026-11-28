@@ -1,0 +1,26 @@
+{
+  "scenario": "rehearsal",
+  "minimum_mcu_ms": 180000,
+  "establishes_hour_S2": false,
+  "valid": true,
+  "valid_capture": true,
+  "checks": {
+    "duration": true,
+    "single_clock_sequence": true,
+    "stable_sensor_and_io_health": true,
+    "identity": true,
+    "capture_complete": true,
+    "export_matches_media": true,
+    "expected_ids": true,
+    "plausible_episodes": true,
+    "memory": true,
+    "final_statistics": true,
+    "task_stacks": true,
+    "kernel_health": true
+  },
+  "elf_sha256": "c13bbdf7ec8b076911101e758b7ba38167c3c1c3a2c8b9c6ca5dec5ca7b86dab",
+  "mcu_elapsed_ms": 186991,
+  "expected_episodes": 2,
+  "persisted_episodes": 2,
+  "native_vcd_ms": 199691.857525
+}

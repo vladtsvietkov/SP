@@ -1,0 +1,17 @@
+{
+  "elf_sha256": "3e4f3e27a0826e81a16ab9cd3d9f90e8c53eda8a7995dbbf65b844f6338ef759",
+  "done": false,
+  "fatal": "FATAL malloc_failed heap=128",
+  "lines": [
+    "BOOT DewWindow diag=5 tick=1000 stack_check=2 id=lab4-os5-queue-20261124",
+    "HEAP total=128 free=0 request=1024 object=queue",
+    "FATAL malloc_failed heap=128"
+  ],
+  "finished_utc": "2026-11-24T21:21:12.213406+00:00",
+  "expected_build": "lab4-os5-queue-20261124",
+  "banners": [
+    "BOOT DewWindow diag=5 tick=1000 stack_check=2 id=lab4-os5-queue-20261124"
+  ],
+  "identity_ok": true,
+  "valid_capture": true
+}

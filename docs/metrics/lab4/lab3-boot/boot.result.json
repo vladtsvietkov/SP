@@ -1,0 +1,326 @@
+{
+  "scenario": "boot",
+  "start_utc": "2026-11-15T19:37:15.400816+00:00",
+  "minimum_mcu_ms": 10000,
+  "expected_build": "lab3-64b6d7488ee4ba35",
+  "elf_sha256": "c13bbdf7ec8b076911101e758b7ba38167c3c1c3a2c8b9c6ca5dec5ca7b86dab",
+  "continuous": true,
+  "connected_utc": "2026-11-15T19:37:21.833841+00:00",
+  "finish_utc": "2026-11-15T19:37:37.921456+00:00",
+  "last_receive_utc": "2026-11-15T19:37:37.616063+00:00",
+  "first_live": {
+    "ms": 1010,
+    "state": 0,
+    "valid": 2,
+    "surface": 2400,
+    "dew": 0,
+    "margin": 0,
+    "w": 0,
+    "pressure": 0,
+    "ntc_age": 216,
+    "bmp_age": 1010,
+    "dht_age": 1010,
+    "errors": 1,
+    "ore": 0,
+    "drop": 0,
+    "n": 1,
+    "sd_err": 0,
+    "lost": 0
+  },
+  "last_live": {
+    "ms": 15009,
+    "state": 1,
+    "valid": 7,
+    "surface": 2400,
+    "dew": 1575,
+    "margin": 825,
+    "w": 1116,
+    "pressure": 101327,
+    "ntc_age": 237,
+    "bmp_age": 908,
+    "dht_age": 3,
+    "errors": 2,
+    "ore": 0,
+    "drop": 0,
+    "n": 15,
+    "sd_err": 0,
+    "lost": 0
+  },
+  "mcu_elapsed_ms": 13999,
+  "first_clock": {
+    "ms": 1010,
+    "us": 1009987,
+    "wraps": 1009,
+    "clamp": 0,
+    "stack": 412,
+    "heap": 0,
+    "tx_err": 0,
+    "busy_pm": 967
+  },
+  "last_clock": {
+    "ms": 15008,
+    "us": 15008920,
+    "wraps": 15008,
+    "clamp": 0,
+    "stack": 464,
+    "heap": 0,
+    "tx_err": 0,
+    "busy_pm": 341
+  },
+  "gap_ms": {
+    "n": 14,
+    "min": 951,
+    "mean": 999.9285714285714,
+    "p99": 1035,
+    "max": 1035
+  },
+  "gaps_or_resets": [],
+  "diagnostic_host_live_gap_ms": {
+    "n": 14,
+    "min": 950.257,
+    "mean": 999.9939285714287,
+    "p99": 1033.24,
+    "max": 1033.24
+  },
+  "firmware_identity_ok": true,
+  "banners": [
+    "BOOT DewWindow lab3 id=lab3-64b6d7488ee4ba35 ms=1 sysclk=48000000 baud=115200"
+  ],
+  "identities": [
+    "BUILD id=lab3-64b6d7488ee4ba35 lf_us=12198321 reply_us=247"
+  ],
+  "periods": {
+    "ntc": {
+      "n": 52,
+      "min_us": 217655,
+      "max_us": 301574,
+      "avg_us": 249138,
+      "late_ms": 56,
+      "missed": 0,
+      "first_ms": 75,
+      "errors": 0
+    },
+    "bmp": {
+      "n": 13,
+      "min_us": 969170,
+      "max_us": 1010613,
+      "avg_us": 997681,
+      "late_ms": 46,
+      "missed": 0,
+      "first_ms": 2204,
+      "errors": 2
+    },
+    "dht": {
+      "n": 4,
+      "min_us": 2462535,
+      "max_us": 2500001,
+      "avg_us": 2490633,
+      "late_ms": 37,
+      "missed": 0,
+      "first_ms": 2543,
+      "errors": 0
+    }
+  },
+  "stats": {
+    "ntc": {
+      "n": 53,
+      "min": 640,
+      "avg": 1652,
+      "max": 1765
+    },
+    "bmp": {
+      "n": 14,
+      "min": 471,
+      "avg": 47466,
+      "max": 107267
+    },
+    "dht": {
+      "n": 5,
+      "min": 4994,
+      "avg": 4994,
+      "max": 4995
+    },
+    "eval": {
+      "n": 72,
+      "min": 205,
+      "avg": 2601,
+      "max": 10881
+    },
+    "cli": {
+      "n": 2,
+      "min": 6446,
+      "avg": 7723,
+      "max": 9001
+    },
+    "sd": {
+      "n": 66,
+      "min": 53800,
+      "avg": 53882,
+      "max": 58373
+    },
+    "report": {
+      "n": 13,
+      "min": 25822,
+      "avg": 27320,
+      "max": 28083
+    },
+    "loop": {
+      "n": 8405,
+      "min": 172,
+      "avg": 1567,
+      "max": 167456
+    },
+    "eval_latency": {
+      "n": 72,
+      "min": 215,
+      "avg": 2289,
+      "max": 2781
+    },
+    "reply_latency": {
+      "n": 3,
+      "min": 135,
+      "avg": 228,
+      "max": 302
+    },
+    "commit_latency": {
+      "n": 0,
+      "min": 0,
+      "avg": 0,
+      "max": 0
+    },
+    "export_duration": {
+      "n": 0,
+      "min": 0,
+      "avg": 0,
+      "max": 0
+    }
+  },
+  "memory": {
+    "stack": 464,
+    "reserve": 1536,
+    "heap": 0,
+    "rx": 1280,
+    "journal": 1352,
+    "export": 640
+  },
+  "health": {
+    "errors": 2,
+    "ore": 0,
+    "drop": 0,
+    "sd_err": 0,
+    "lost": 0,
+    "invalid_after_5s": 0
+  },
+  "states": [
+    {
+      "ms": 2543,
+      "us": 2543552,
+      "state": 1,
+      "event": 0,
+      "valid": 7,
+      "eval_us": 2767,
+      "margin": 825
+    },
+    {
+      "ms": 5522,
+      "us": 5522842,
+      "state": 2,
+      "event": 0,
+      "valid": 7,
+      "eval_us": 2776,
+      "margin": 151
+    },
+    {
+      "ms": 9522,
+      "us": 9522718,
+      "state": 1,
+      "event": 0,
+      "valid": 7,
+      "eval_us": 2769,
+      "margin": 825
+    }
+  ],
+  "tasks": {},
+  "os_metrics": {},
+  "sd_commits": [],
+  "sensor_status_changes": [
+    {
+      "sensor": "ntc",
+      "ms": 75,
+      "error": 0,
+      "duration_us": 1633,
+      "errors": 0
+    },
+    {
+      "sensor": "bmp",
+      "ms": 81,
+      "error": 7,
+      "duration_us": 471,
+      "errors": 1
+    },
+    {
+      "sensor": "bmp",
+      "ms": 2204,
+      "error": 0,
+      "duration_us": 107267,
+      "errors": 2
+    },
+    {
+      "sensor": "dht",
+      "ms": 2554,
+      "error": 0,
+      "duration_us": 4994,
+      "errors": 0
+    }
+  ],
+  "reply_us": {
+    "n": 5,
+    "min": 135,
+    "mean": 213.8,
+    "p99": 302,
+    "max": 302
+  },
+  "replies": [
+    {
+      "kind": "LIMITS",
+      "approach": 200,
+      "dry": 300,
+      "risk": 0,
+      "clear": 100,
+      "hold_ms": 5000,
+      "lf_us": 4397985,
+      "reply_us": 302
+    },
+    {
+      "kind": "BUILD",
+      "lf_us": 12198321,
+      "reply_us": 247
+    },
+    {
+      "kind": "ACK",
+      "lf_us": 13198081,
+      "reply_us": 135
+    },
+    {
+      "kind": "ACK",
+      "lf_us": 14197928,
+      "reply_us": 152
+    },
+    {
+      "kind": "EPISODES",
+      "count": 0,
+      "lf_us": 15198210,
+      "reply_us": 233
+    }
+  ],
+  "exports": [
+    {
+      "summary": {
+        "count": 0,
+        "export_us": 5317
+      },
+      "rows": []
+    }
+  ],
+  "s2_nominal_health": false
+}

@@ -1,0 +1,849 @@
+{
+  "utc": "2026-11-25T10:55:47.555030+00:00",
+  "comparison_day_UTC": "2026-11-25",
+  "same_day_pair_verified": true,
+  "common_inputs_and_conditions_verified": true,
+  "frozen_ELF_manifest": "freeze-20261124/manifest.json",
+  "versions": {
+    "lab3": {
+      "run": "stands/lab3-S2-20261125",
+      "inputs": {
+        "scenario": "S2",
+        "duration_ms": 3602500,
+        "rfc2217": 48509,
+        "expected_clock_hz": 48000000,
+        "expected_baud": 115200,
+        "board": "Nucleo-C031C6",
+        "ambient_C": 24,
+        "relative_humidity": 60,
+        "surface_nominal_C": 24,
+        "pressure_Pa": 101325,
+        "fixture": "warm uses NTC_OUT via analog passthrough; cold DAC 3.122 V on a virtual 5 V ADC scale",
+        "capture": {
+          "D0": "closed_write",
+          "D1": "sd_cs",
+          "D2": "uart_rx",
+          "D3": "surface_event",
+          "D4": "ntc_sample",
+          "D5": "risk_led",
+          "D6": "evaluate",
+          "D7": "dht"
+        },
+        "sha256": {
+          "diagram.json": "219f130b90942aee43f72eb51501411b90930d41544b593eaee500feb5321b8f",
+          "firmware.elf": "c13bbdf7ec8b076911101e758b7ba38167c3c1c3a2c8b9c6ca5dec5ca7b86dab",
+          "journal.img": "bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8",
+          "dew-stimulus.chip.json": "3b31557f55e845c303fca35593a551a88e66f4538e30694ee70e40db0738bf1f",
+          "firmware.hex": "7826a15b67de6b1da9c61d26476cc94ad92b3f3c3e38dbec847a68181a910da5",
+          "firmware.bin": "4b42989f165db4de5337202486db9783817c5d7be5e069d02370412d1dee327f",
+          "dew-stimulus.chip.wasm": "ad486f56d4e209cf611779ef93220aeb96981267c95a8dcd68bd1ba19f968ff3",
+          "wokwi.toml": "f789fd309912cf09e10c66bac09642207429f0140c430e24703bcc193b3ba0ca"
+        },
+        "comparison_version": "lab3",
+        "build_id": "lab3-64b6d7488ee4ba35",
+        "capture_method": "Common S2/rehearsal eight-pin app/DHT capture; UART raw over RFC2217; no high-volume TX waveform"
+      },
+      "validation": {
+        "scenario": "S2",
+        "minimum_mcu_ms": 3600000,
+        "establishes_hour_S2": true,
+        "valid": false,
+        "valid_capture": true,
+        "checks": {
+          "duration": true,
+          "single_clock_sequence": true,
+          "stable_sensor_and_io_health": false,
+          "identity": true,
+          "capture_complete": true,
+          "export_matches_media": true,
+          "expected_ids": true,
+          "plausible_episodes": true,
+          "memory": true,
+          "final_statistics": true,
+          "task_stacks": true,
+          "kernel_health": true
+        },
+        "elf_sha256": "c13bbdf7ec8b076911101e758b7ba38167c3c1c3a2c8b9c6ca5dec5ca7b86dab",
+        "mcu_elapsed_ms": 3604991,
+        "expected_episodes": 30,
+        "persisted_episodes": 30,
+        "native_vcd_ms": 3645254.24105
+      },
+      "connected_utc": "2026-11-25T09:54:54.341331+00:00",
+      "finished_utc": "2026-11-25T10:55:02.446268+00:00",
+      "elf_sha256": "c13bbdf7ec8b076911101e758b7ba38167c3c1c3a2c8b9c6ca5dec5ca7b86dab",
+      "continuous_MCU_ms": 3604991,
+      "last_live": {
+        "ms": 3606001,
+        "state": 1,
+        "valid": 7,
+        "surface": 2400,
+        "dew": 1575,
+        "margin": 825,
+        "w": 1116,
+        "pressure": 101327,
+        "ntc_age": 229,
+        "bmp_age": 900,
+        "dht_age": 995,
+        "errors": 2,
+        "ore": 0,
+        "drop": 0,
+        "n": 3606,
+        "sd_err": 0,
+        "lost": 0
+      },
+      "periods": {
+        "ntc": {
+          "n": 14419,
+          "min_us": 200736,
+          "max_us": 299264,
+          "avg_us": 249996,
+          "late_ms": 53,
+          "missed": 0,
+          "first_ms": 75,
+          "errors": 0
+        },
+        "bmp": {
+          "n": 3604,
+          "min_us": 943967,
+          "max_us": 1056035,
+          "avg_us": 999991,
+          "late_ms": 56,
+          "missed": 0,
+          "first_ms": 188,
+          "errors": 0
+        },
+        "dht": {
+          "n": 1440,
+          "min_us": 2393601,
+          "max_us": 2606399,
+          "avg_us": 2499982,
+          "late_ms": 106,
+          "missed": 0,
+          "first_ms": 2531,
+          "errors": 2
+        }
+      },
+      "stats": {
+        "ntc": {
+          "n": 14420,
+          "min": 639,
+          "avg": 1651,
+          "max": 1761
+        },
+        "bmp": {
+          "n": 3605,
+          "min": 50216,
+          "avg": 50573,
+          "max": 107422
+        },
+        "dht": {
+          "n": 1441,
+          "min": 1926,
+          "avg": 4992,
+          "max": 5002
+        },
+        "eval": {
+          "n": 19466,
+          "min": 211,
+          "avg": 2778,
+          "max": 11981
+        },
+        "cli": {
+          "n": 172,
+          "min": 3242,
+          "avg": 10228,
+          "max": 20041
+        },
+        "sd": {
+          "n": 1626,
+          "min": 53777,
+          "avg": 59437,
+          "max": 63509
+        },
+        "report": {
+          "n": 3604,
+          "min": 26341,
+          "avg": 29423,
+          "max": 30035
+        },
+        "loop": {
+          "n": 3162444,
+          "min": 101,
+          "avg": 1139,
+          "max": 174732
+        },
+        "eval_latency": {
+          "n": 19466,
+          "min": 222,
+          "avg": 2760,
+          "max": 3801
+        },
+        "reply_latency": {
+          "n": 62,
+          "min": 507,
+          "avg": 22232,
+          "max": 54649
+        },
+        "commit_latency": {
+          "n": 780,
+          "min": 110471,
+          "avg": 114313,
+          "max": 164134
+        },
+        "export_duration": {
+          "n": 6,
+          "min": 124268,
+          "avg": 175648,
+          "max": 231116
+        }
+      },
+      "memory": {
+        "stack": 464,
+        "reserve": 1536,
+        "heap": 0,
+        "rx": 1280,
+        "journal": 1352,
+        "export": 640
+      },
+      "tasks": {},
+      "os_metrics": {},
+      "trace_basis_us": 0,
+      "trace_percent": {},
+      "native_metrics": {
+        "vcd_duration_ms": 3645254.24105,
+        "measurement_window_ms": [
+          0,
+          3602500.0
+        ],
+        "adc_us": {
+          "n": 14411,
+          "min": 1585.05,
+          "mean": 1607.066322600791,
+          "p99": 1708.475,
+          "max": 1708.65
+        },
+        "adc_period_us": {
+          "n": 14410,
+          "min": 200725.825,
+          "mean": 249991.12438410826,
+          "p99": 267492.15,
+          "max": 299264.025
+        },
+        "adc_to_eval_start_us": {
+          "n": 14411,
+          "min": 39.25,
+          "mean": 50.51675629727291,
+          "p99": 52.25,
+          "max": 55.25
+        },
+        "adc_to_eval_end_us": {
+          "n": 14411,
+          "min": 256.75,
+          "mean": 2795.881115120394,
+          "p99": 2804.65,
+          "max": 2837.925
+        },
+        "sd_closed_write_us": {
+          "n": 30,
+          "min": 55913.75,
+          "mean": 55915.480833333335,
+          "p99": 55916.65,
+          "max": 55916.65
+        },
+        "surface_to_led_us": {
+          "n": 30,
+          "min": 5150.3,
+          "mean": 109483.07583333334,
+          "p99": 235344.45,
+          "max": 235344.45
+        },
+        "final_export_matches_image": true
+      },
+      "persisted_records": 30
+    },
+    "rtos": {
+      "run": "stands/rtos-S2",
+      "inputs": {
+        "scenario": "S2",
+        "duration_ms": 3602500,
+        "rfc2217": 48509,
+        "expected_clock_hz": 48000000,
+        "expected_baud": 115200,
+        "board": "Nucleo-C031C6",
+        "ambient_C": 24,
+        "relative_humidity": 60,
+        "surface_nominal_C": 24,
+        "pressure_Pa": 101325,
+        "fixture": "warm uses NTC_OUT via analog passthrough; cold DAC 3.122 V on a virtual 5 V ADC scale",
+        "capture": {
+          "D0": "closed_write",
+          "D1": "sd_cs",
+          "D2": "uart_rx",
+          "D3": "surface_event",
+          "D4": "ntc_sample",
+          "D5": "risk_led",
+          "D6": "evaluate",
+          "D7": "dht"
+        },
+        "sha256": {
+          "diagram.json": "219f130b90942aee43f72eb51501411b90930d41544b593eaee500feb5321b8f",
+          "firmware.elf": "4cac6368e8e87c76dd10c27d46ba0472ba570a47e11ad01fe54a34218bf65daa",
+          "journal.img": "bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8",
+          "dew-stimulus.chip.json": "3b31557f55e845c303fca35593a551a88e66f4538e30694ee70e40db0738bf1f",
+          "firmware.hex": "1019f5be7322dca46d89491402e64d5dd30b9a5e602d20bdb4d17f15c50c1f81",
+          "firmware.bin": "11d761b44eb86266316b456840c4a7d91021a2993837dbfeb4703a790c70fa1d",
+          "dew-stimulus.chip.wasm": "ad486f56d4e209cf611779ef93220aeb96981267c95a8dcd68bd1ba19f968ff3",
+          "wokwi.toml": "f789fd309912cf09e10c66bac09642207429f0140c430e24703bcc193b3ba0ca"
+        },
+        "comparison_version": "rtos",
+        "build_id": "lab4-9f763107ef0eb359-product-1000",
+        "capture_method": "Common S2/rehearsal eight-pin app/DHT capture; UART raw over RFC2217; no high-volume TX waveform"
+      },
+      "validation": {
+        "scenario": "S2",
+        "minimum_mcu_ms": 3600000,
+        "establishes_hour_S2": true,
+        "valid": true,
+        "valid_capture": true,
+        "checks": {
+          "duration": true,
+          "single_clock_sequence": true,
+          "stable_sensor_and_io_health": true,
+          "identity": true,
+          "capture_complete": true,
+          "export_matches_media": true,
+          "expected_ids": true,
+          "plausible_episodes": true,
+          "memory": true,
+          "final_statistics": true,
+          "task_stacks": true,
+          "kernel_health": true
+        },
+        "elf_sha256": "4cac6368e8e87c76dd10c27d46ba0472ba570a47e11ad01fe54a34218bf65daa",
+        "mcu_elapsed_ms": 3605002,
+        "expected_episodes": 30,
+        "persisted_episodes": 30,
+        "native_vcd_ms": 3648304.7948
+      },
+      "connected_utc": "2026-11-25T08:52:37.681916+00:00",
+      "finished_utc": "2026-11-25T09:52:46.550233+00:00",
+      "elf_sha256": "4cac6368e8e87c76dd10c27d46ba0472ba570a47e11ad01fe54a34218bf65daa",
+      "continuous_MCU_ms": 3605002,
+      "last_live": {
+        "ms": 3606006,
+        "state": 1,
+        "valid": 7,
+        "surface": 2400,
+        "dew": 1575,
+        "margin": 825,
+        "w": 1116,
+        "pressure": 101327,
+        "ntc_age": 223,
+        "bmp_age": 899,
+        "dht_age": 989,
+        "errors": 0,
+        "ore": 0,
+        "drop": 0,
+        "n": 3606,
+        "sd_err": 0,
+        "lost": 0
+      },
+      "periods": {
+        "ntc": {
+          "n": 14418,
+          "min_us": 249976,
+          "max_us": 250024,
+          "avg_us": 250000,
+          "late_ms": 0,
+          "missed": 0,
+          "first_ms": 33,
+          "errors": 0
+        },
+        "bmp": {
+          "n": 3604,
+          "min_us": 995408,
+          "max_us": 1004592,
+          "avg_us": 1000000,
+          "late_ms": 4,
+          "missed": 0,
+          "first_ms": 155,
+          "errors": 0
+        },
+        "dht": {
+          "n": 1440,
+          "min_us": 2499976,
+          "max_us": 2500024,
+          "avg_us": 2500000,
+          "late_ms": 0,
+          "missed": 0,
+          "first_ms": 2517,
+          "errors": 0
+        }
+      },
+      "stats": {
+        "ntc": {
+          "n": 14419,
+          "min": 1531,
+          "avg": 1563,
+          "max": 1755
+        },
+        "bmp": {
+          "n": 3605,
+          "min": 45326,
+          "avg": 45673,
+          "max": 105731
+        },
+        "dht": {
+          "n": 1441,
+          "min": 4982,
+          "avg": 4988,
+          "max": 5001
+        },
+        "eval": {
+          "n": 19465,
+          "min": 82,
+          "avg": 2778,
+          "max": 5435
+        },
+        "cli": {
+          "n": 172,
+          "min": 759,
+          "avg": 3216,
+          "max": 7253
+        },
+        "sd": {
+          "n": 1626,
+          "min": 49263,
+          "avg": 60104,
+          "max": 124176
+        },
+        "report": {
+          "n": 3604,
+          "min": 6290,
+          "avg": 8990,
+          "max": 13570
+        },
+        "loop": {
+          "n": 328530,
+          "min": 890,
+          "avg": 10972,
+          "max": 19902
+        },
+        "eval_latency": {
+          "n": 19465,
+          "min": 393,
+          "avg": 3194,
+          "max": 10663
+        },
+        "reply_latency": {
+          "n": 62,
+          "min": 377,
+          "avg": 3926,
+          "max": 17849
+        },
+        "commit_latency": {
+          "n": 780,
+          "min": 102005,
+          "avg": 121524,
+          "max": 141510
+        },
+        "export_duration": {
+          "n": 6,
+          "min": 29864,
+          "avg": 61476,
+          "max": 114182
+        }
+      },
+      "memory": {
+        "stack": 328,
+        "reserve": 1024,
+        "heap": 0,
+        "rx": 640,
+        "journal": 1352,
+        "export": 640
+      },
+      "tasks": {
+        "ntc": {
+          "us": 25372714,
+          "switches": 14424,
+          "free_words": 62,
+          "reserve_words": 160,
+          "priority": 4
+        },
+        "bmp": {
+          "us": 122048082,
+          "switches": 21829,
+          "free_words": 25,
+          "reserve_words": 160,
+          "priority": 2
+        },
+        "dht": {
+          "us": 7464786,
+          "switches": 1443,
+          "free_words": 41,
+          "reserve_words": 128,
+          "priority": 5
+        },
+        "app": {
+          "us": 144448616,
+          "switches": 328740,
+          "free_words": 170,
+          "reserve_words": 256,
+          "priority": 3
+        },
+        "sd": {
+          "us": 81077775,
+          "switches": 11296,
+          "free_words": 95,
+          "reserve_words": 192,
+          "priority": 1
+        },
+        "IDLE": {
+          "us": 3184662837,
+          "switches": 318963,
+          "free_words": 59,
+          "reserve_words": 80,
+          "priority": 0
+        }
+      },
+      "os_metrics": {
+        "tick_hz": 1000,
+        "ticks": 3605780,
+        "tick_us": 54928988,
+        "tick_max_us": 59,
+        "sample_lost": 0,
+        "heap": 0,
+        "stack_check": 2
+      },
+      "trace_basis_us": 3565074810,
+      "trace_percent": {
+        "ntc": 0.7117021479838175,
+        "bmp": 3.4234367721444814,
+        "dht": 0.20938651775444792,
+        "app": 4.051769561604234,
+        "sd": 2.274223664888536,
+        "IDLE": 89.32948133562448
+      },
+      "native_metrics": {
+        "vcd_duration_ms": 3648304.7948,
+        "measurement_window_ms": [
+          0,
+          3602500.0
+        ],
+        "adc_us": {
+          "n": 14411,
+          "min": 1499.65,
+          "mean": 1534.9969051419055,
+          "p99": 1707.5,
+          "max": 1726.325
+        },
+        "adc_period_us": {
+          "n": 14410,
+          "min": 249971.35,
+          "mean": 249994.79168979876,
+          "p99": 250011.725,
+          "max": 250018.225
+        },
+        "adc_to_eval_start_us": {
+          "n": 14411,
+          "min": 362.275,
+          "mean": 383.9520921518285,
+          "p99": 389.05,
+          "max": 5062.525
+        },
+        "adc_to_eval_end_us": {
+          "n": 14411,
+          "min": 462.225,
+          "mean": 3145.634647144542,
+          "p99": 3304.95,
+          "max": 7986.825
+        },
+        "sd_closed_write_us": {
+          "n": 30,
+          "min": 51358.025,
+          "mean": 70644.49083333333,
+          "p99": 89878.225,
+          "max": 89878.225
+        },
+        "surface_to_led_us": {
+          "n": 30,
+          "min": 6289.075,
+          "mean": 129888.38916666666,
+          "p99": 253489.45,
+          "max": 253489.45
+        },
+        "final_export_matches_image": true
+      },
+      "persisted_records": 30
+    }
+  },
+  "rows": [
+    {
+      "metric": "ntc_late_max",
+      "units": "ms",
+      "lab3": 53,
+      "rtos": 0,
+      "delta": -53,
+      "delta_percent": -100.0,
+      "method": "firmware PERIOD",
+      "scope": "S2; nominal limit50ms"
+    },
+    {
+      "metric": "ntc_errors",
+      "units": "count",
+      "lab3": 0,
+      "rtos": 0,
+      "delta": 0,
+      "delta_percent": null,
+      "method": "firmware PERIOD",
+      "scope": "S2 only"
+    },
+    {
+      "metric": "bmp_late_max",
+      "units": "ms",
+      "lab3": 56,
+      "rtos": 4,
+      "delta": -52,
+      "delta_percent": -92.85714285714286,
+      "method": "firmware PERIOD",
+      "scope": "S2; nominal limit50ms"
+    },
+    {
+      "metric": "bmp_errors",
+      "units": "count",
+      "lab3": 0,
+      "rtos": 0,
+      "delta": 0,
+      "delta_percent": null,
+      "method": "firmware PERIOD",
+      "scope": "S2 only"
+    },
+    {
+      "metric": "dht_late_max",
+      "units": "ms",
+      "lab3": 106,
+      "rtos": 0,
+      "delta": -106,
+      "delta_percent": -100.0,
+      "method": "firmware PERIOD",
+      "scope": "S2; nominal limit50ms"
+    },
+    {
+      "metric": "dht_errors",
+      "units": "count",
+      "lab3": 2,
+      "rtos": 0,
+      "delta": -2,
+      "delta_percent": -100.0,
+      "method": "firmware PERIOD",
+      "scope": "S2 only"
+    },
+    {
+      "metric": "adc_us_mean",
+      "units": "us",
+      "lab3": 1607.066322600791,
+      "rtos": 1534.9969051419055,
+      "delta": -72.06941745888548,
+      "delta_percent": -4.484532868702777,
+      "method": "native VCD",
+      "scope": "Same0..3602500ms window; surface-to-LED is distinct from reading-to-evaluation"
+    },
+    {
+      "metric": "adc_us_p99",
+      "units": "us",
+      "lab3": 1708.475,
+      "rtos": 1707.5,
+      "delta": -0.974999999999909,
+      "delta_percent": -0.05706843822706853,
+      "method": "native VCD",
+      "scope": "Same0..3602500ms window; surface-to-LED is distinct from reading-to-evaluation"
+    },
+    {
+      "metric": "adc_us_max",
+      "units": "us",
+      "lab3": 1708.65,
+      "rtos": 1726.325,
+      "delta": 17.674999999999955,
+      "delta_percent": 1.0344423960436575,
+      "method": "native VCD",
+      "scope": "Same0..3602500ms window; surface-to-LED is distinct from reading-to-evaluation"
+    },
+    {
+      "metric": "adc_period_us_mean",
+      "units": "us",
+      "lab3": 249991.12438410826,
+      "rtos": 249994.79168979876,
+      "delta": 3.667305690498324,
+      "delta_percent": 0.001466974357403007,
+      "method": "native VCD",
+      "scope": "Same0..3602500ms window; surface-to-LED is distinct from reading-to-evaluation"
+    },
+    {
+      "metric": "adc_period_us_p99",
+      "units": "us",
+      "lab3": 267492.15,
+      "rtos": 250011.725,
+      "delta": -17480.425000000017,
+      "delta_percent": -6.53493009047182,
+      "method": "native VCD",
+      "scope": "Same0..3602500ms window; surface-to-LED is distinct from reading-to-evaluation"
+    },
+    {
+      "metric": "adc_period_us_max",
+      "units": "us",
+      "lab3": 299264.025,
+      "rtos": 250018.225,
+      "delta": -49245.80000000002,
+      "delta_percent": -16.455636456804328,
+      "method": "native VCD",
+      "scope": "Same0..3602500ms window; surface-to-LED is distinct from reading-to-evaluation"
+    },
+    {
+      "metric": "adc_to_eval_end_us_mean",
+      "units": "us",
+      "lab3": 2795.881115120394,
+      "rtos": 3145.634647144542,
+      "delta": 349.75353202414817,
+      "delta_percent": 12.509599572479939,
+      "method": "native VCD",
+      "scope": "Same0..3602500ms window; surface-to-LED is distinct from reading-to-evaluation"
+    },
+    {
+      "metric": "adc_to_eval_end_us_p99",
+      "units": "us",
+      "lab3": 2804.65,
+      "rtos": 3304.95,
+      "delta": 500.2999999999997,
+      "delta_percent": 17.838232934590756,
+      "method": "native VCD",
+      "scope": "Same0..3602500ms window; surface-to-LED is distinct from reading-to-evaluation"
+    },
+    {
+      "metric": "adc_to_eval_end_us_max",
+      "units": "us",
+      "lab3": 2837.925,
+      "rtos": 7986.825,
+      "delta": 5148.9,
+      "delta_percent": 181.431856021565,
+      "method": "native VCD",
+      "scope": "Same0..3602500ms window; surface-to-LED is distinct from reading-to-evaluation"
+    },
+    {
+      "metric": "sd_closed_write_us_mean",
+      "units": "us",
+      "lab3": 55915.480833333335,
+      "rtos": 70644.49083333333,
+      "delta": 14729.009999999995,
+      "delta_percent": 26.341560119821906,
+      "method": "native VCD",
+      "scope": "Same0..3602500ms window; surface-to-LED is distinct from reading-to-evaluation"
+    },
+    {
+      "metric": "sd_closed_write_us_p99",
+      "units": "us",
+      "lab3": 55916.65,
+      "rtos": 89878.225,
+      "delta": 33961.575000000004,
+      "delta_percent": 60.736068773791,
+      "method": "native VCD",
+      "scope": "Same0..3602500ms window; surface-to-LED is distinct from reading-to-evaluation"
+    },
+    {
+      "metric": "sd_closed_write_us_max",
+      "units": "us",
+      "lab3": 55916.65,
+      "rtos": 89878.225,
+      "delta": 33961.575000000004,
+      "delta_percent": 60.736068773791,
+      "method": "native VCD",
+      "scope": "Same0..3602500ms window; surface-to-LED is distinct from reading-to-evaluation"
+    },
+    {
+      "metric": "surface_to_led_us_mean",
+      "units": "us",
+      "lab3": 109483.07583333334,
+      "rtos": 129888.38916666666,
+      "delta": 20405.313333333324,
+      "delta_percent": 18.63786998859663,
+      "method": "native VCD",
+      "scope": "Same0..3602500ms window; surface-to-LED is distinct from reading-to-evaluation"
+    },
+    {
+      "metric": "surface_to_led_us_p99",
+      "units": "us",
+      "lab3": 235344.45,
+      "rtos": 253489.45,
+      "delta": 18145.0,
+      "delta_percent": 7.709975739814556,
+      "method": "native VCD",
+      "scope": "Same0..3602500ms window; surface-to-LED is distinct from reading-to-evaluation"
+    },
+    {
+      "metric": "surface_to_led_us_max",
+      "units": "us",
+      "lab3": 235344.45,
+      "rtos": 253489.45,
+      "delta": 18145.0,
+      "delta_percent": 7.709975739814556,
+      "method": "native VCD",
+      "scope": "Same0..3602500ms window; surface-to-LED is distinct from reading-to-evaluation"
+    },
+    {
+      "metric": "reply_latency_max",
+      "units": "us",
+      "lab3": 54649,
+      "rtos": 17849,
+      "delta": -36800,
+      "delta_percent": -67.33883511134697,
+      "method": "firmware STAT",
+      "scope": "S2 internal timestamps, not independently decoded UART wire latency"
+    },
+    {
+      "metric": "commit_latency_max",
+      "units": "us",
+      "lab3": 164134,
+      "rtos": 141510,
+      "delta": -22624,
+      "delta_percent": -13.783859529408897,
+      "method": "firmware STAT",
+      "scope": "S2 internal timestamps, not independently decoded UART wire latency"
+    },
+    {
+      "metric": "export_duration_max",
+      "units": "us",
+      "lab3": 231116,
+      "rtos": 114182,
+      "delta": -116934,
+      "delta_percent": -50.59537202097648,
+      "method": "firmware STAT",
+      "scope": "S2 internal timestamps, not independently decoded UART wire latency"
+    }
+  ],
+  "source_sha256": {
+    "stands/lab3-S2-20261125/inputs.json": "df8cb8770b06a75ae3bd88d2e1c5f575d05923c7013386b585d74ce93ab76790",
+    "stands/lab3-S2-20261125/S2.result.json": "5bebf52900d3609c0d00a0cfafa134fbda70c454eba9a802426e76fc4869d228",
+    "stands/lab3-S2-20261125/capture.result.json": "99bfe7dbea007809899b775f7c839680074bf6c03cf1057c215acf91cd2b6ed5",
+    "stands/lab3-S2-20261125/S2.validation.json": "dbb5e74d30eda5c640f223456357f1547e5549b0ada8a978e06e2c7338d8460f",
+    "stands/lab3-S2-20261125/stage-complete.json": "a341570ef3defcea6ba60ab0d9a8221bb14a07b6de28c35e54fca06a360e148b",
+    "stands/lab3-S2-20261125/raw-uart.log": "725f90b1bf3161e9050387b4a9f83ea949372c4971a36322a59ac3d8ccaf3903",
+    "stands/lab3-S2-20261125/raw.vcd": "9cfc10cff119eef90ba99417b58e467cd9253553526fecd13fd895391044d587",
+    "stands/lab3-S2-20261125/journal.img": "597468b67d1cb21c806091b9e8b7b9a43cf3fdf5f087d4f080ebe5b37428dc07",
+    "stands/lab3-S2-20261125/firmware.elf": "c13bbdf7ec8b076911101e758b7ba38167c3c1c3a2c8b9c6ca5dec5ca7b86dab",
+    "stands/rtos-S2/inputs.json": "3e983ed5dbe6954cad41fdb02849d06de58d6677bf52f6b961a9f1e6f38f59dd",
+    "stands/rtos-S2/S2.result.json": "c909acc0f65a43d2e658fdd1a2904b907ad936306898ff86ec9ddabfc67650e6",
+    "stands/rtos-S2/capture.result.json": "1154cf63b2ff87d792f45d1019aff388b9fff476cbb201e2d6dacd6a1c8e9ef7",
+    "stands/rtos-S2/S2.validation.json": "e5e774b5e3b9efac304970bf0a0387f4b8333c53e9098a2d6523b5d78d6acefe",
+    "stands/rtos-S2/stage-complete.json": "436e11a169e2d6b83a7c0facd1917af4206d3e45c07261d716cd1236b550b6e1",
+    "stands/rtos-S2/raw-uart.log": "1731294adef9a64be0a4017e73503f12b771b863edcf385df600978a32399bce",
+    "stands/rtos-S2/raw.vcd": "d13b352260615210fe62d721143f6a1364982108ce292da523f715901b5f2100",
+    "stands/rtos-S2/journal.img": "914f3c8f0f5a7c374c2d4ea4f9cbb6915be8c2dcf1c39a0de7b14448265c78cc",
+    "stands/rtos-S2/firmware.elf": "4cac6368e8e87c76dd10c27d46ba0472ba570a47e11ad01fe54a34218bf65daa"
+  },
+  "limits": [
+    "Trace includes ISR/kernel attributed to interrupted tasks; not pure useful CPU.",
+    "RTOS S3 remains environment-limited; S2 does not replace it.",
+    "24Nov baseline retained separately and excluded from this same-day pair.",
+    "A negative nominal-health result does not invalidate a continuous saved acquisition."
+  ]
+}

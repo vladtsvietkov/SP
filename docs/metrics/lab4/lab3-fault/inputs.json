@@ -1,0 +1,45 @@
+{
+  "scenario": "fault",
+  "duration_ms": 195000,
+  "rfc2217": 48509,
+  "expected_clock_hz": 48000000,
+  "expected_baud": 115200,
+  "board": "Nucleo-C031C6",
+  "ambient_C": 24,
+  "relative_humidity": 60,
+  "surface_nominal_C": 24,
+  "pressure_Pa": 101325,
+  "fixture": "warm uses NTC_OUT via analog passthrough; cold DAC 3.122 V on a virtual 5 V ADC scale",
+  "capture": {
+    "D0": "scl",
+    "D1": "sda",
+    "D2": "uart_tx",
+    "D3": "closed_write",
+    "D4": "ntc_sample",
+    "D5": "risk_led",
+    "D6": "sd_cs",
+    "D7": "uart_rx"
+  },
+  "sha256": {
+    "diagram.json": "dfbb6528b2a7a5251270ed06679a8ad88112e1ccba26788d29f140ee363f798a",
+    "firmware.elf": "c13bbdf7ec8b076911101e758b7ba38167c3c1c3a2c8b9c6ca5dec5ca7b86dab",
+    "journal.img": "bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8",
+    "dew-stimulus.chip.json": "3b31557f55e845c303fca35593a551a88e66f4538e30694ee70e40db0738bf1f",
+    "firmware.hex": "7826a15b67de6b1da9c61d26476cc94ad92b3f3c3e38dbec847a68181a910da5",
+    "firmware.bin": "4b42989f165db4de5337202486db9783817c5d7be5e069d02370412d1dee327f",
+    "dew-stimulus.chip.wasm": "37d47bb8ac190470230ce89baf088056a2df6a68bd57c9f6620db9ffa8672e61",
+    "wokwi.toml": "f789fd309912cf09e10c66bac09642207429f0140c430e24703bcc193b3ba0ca"
+  },
+  "comparison_version": "lab3",
+  "metric_checkpoints_ms": [
+    55000,
+    79500,
+    99500,
+    119500,
+    139500,
+    159500,
+    179500
+  ],
+  "checkpoint_commands": "stats\\nmem\\n;onecollidingstatusisskipped,actualwirecommandcountisdenominator",
+  "build_id": "lab3-64b6d7488ee4ba35"
+}

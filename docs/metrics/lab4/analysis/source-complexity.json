@@ -1,0 +1,170 @@
+{
+  "method": "Physical lines splitlines in own firmware/App and firmware/Platform .c/.h; excludes standalone diagnostic os_experiments.c and unlinked bringup.[ch]; includes product kernel configuration; excludes vendor and generated HAL/Core",
+  "versions": {
+    "lab3": {
+      "total_lines": 928,
+      "files": [
+        {
+          "path": "firmware/App/dew.c",
+          "physical_lines": 16,
+          "sha256": "b9da618cfb9c4370d102563a9f94a8ffbd95488d190df7370578d0142f36d3ff"
+        },
+        {
+          "path": "firmware/App/dew.h",
+          "physical_lines": 8,
+          "sha256": "7493b4ad88df345d9549c572bf718b08a30f30259754da923a4ab66f0c2e7a0a"
+        },
+        {
+          "path": "firmware/App/episode.c",
+          "physical_lines": 44,
+          "sha256": "a8910b4102a9cc54be14f4bcb02dc9496b8f38f09a93b4b52ce10685e01df583"
+        },
+        {
+          "path": "firmware/App/episode.h",
+          "physical_lines": 19,
+          "sha256": "15ef59e57dc807aba4ad824df16bfbcfa0d049193c95c7eae8f82ea590129a78"
+        },
+        {
+          "path": "firmware/App/journal.c",
+          "physical_lines": 131,
+          "sha256": "8652c8ab1ba7bda5965ba75b2891cecf56e6d3e3a880f426a7e21a3fae5305ae"
+        },
+        {
+          "path": "firmware/App/journal.h",
+          "physical_lines": 22,
+          "sha256": "d66822363be060d4836cd7e57cb52558b063b994bb51b95cc8deee53bac19c88"
+        },
+        {
+          "path": "firmware/Platform/board.c",
+          "physical_lines": 41,
+          "sha256": "48961be8041c6a0481a619825905d5bacca607a786fc9f186005e9e7c7122f3a"
+        },
+        {
+          "path": "firmware/Platform/board.h",
+          "physical_lines": 10,
+          "sha256": "89d89fbcc4c949fd930cd679fe10e53e582f5c29b9554e71768b66b389a63e31"
+        },
+        {
+          "path": "firmware/Platform/gpio_i2c.c",
+          "physical_lines": 51,
+          "sha256": "93d85164cedb6528e12efaec2bfd0aa39d9f486d682b941a79fdd40b67fcd0d6"
+        },
+        {
+          "path": "firmware/Platform/gpio_i2c.h",
+          "physical_lines": 4,
+          "sha256": "bf7db02c665211ecbe27df44d104cb78046bff3d017562a6f5c2c2757a9e95aa"
+        },
+        {
+          "path": "firmware/Platform/runtime.c",
+          "physical_lines": 471,
+          "sha256": "36b9047b6423a1754527727e08a650f11dbe59686ad5def0590b5670216f2ba4"
+        },
+        {
+          "path": "firmware/Platform/runtime.h",
+          "physical_lines": 6,
+          "sha256": "0e31567ada5feb2377cba6facbb18eaa29052020c1a6969f849c012ac457fa89"
+        },
+        {
+          "path": "firmware/Platform/sampling.c",
+          "physical_lines": 94,
+          "sha256": "5b6db5edcaabc65d76bb434772fda046674304cf409596c15c440289294ea319"
+        },
+        {
+          "path": "firmware/Platform/sampling.h",
+          "physical_lines": 11,
+          "sha256": "c534729a0f04813896d5f30431ff800479d31df695e09ca36cc10701c1b7d65b"
+        }
+      ]
+    },
+    "rtos": {
+      "total_lines": 1278,
+      "files": [
+        {
+          "path": "firmware/App/dew.c",
+          "physical_lines": 16,
+          "sha256": "b9da618cfb9c4370d102563a9f94a8ffbd95488d190df7370578d0142f36d3ff"
+        },
+        {
+          "path": "firmware/App/dew.h",
+          "physical_lines": 8,
+          "sha256": "7493b4ad88df345d9549c572bf718b08a30f30259754da923a4ab66f0c2e7a0a"
+        },
+        {
+          "path": "firmware/App/episode.c",
+          "physical_lines": 44,
+          "sha256": "a8910b4102a9cc54be14f4bcb02dc9496b8f38f09a93b4b52ce10685e01df583"
+        },
+        {
+          "path": "firmware/App/episode.h",
+          "physical_lines": 19,
+          "sha256": "15ef59e57dc807aba4ad824df16bfbcfa0d049193c95c7eae8f82ea590129a78"
+        },
+        {
+          "path": "firmware/App/journal.c",
+          "physical_lines": 131,
+          "sha256": "8652c8ab1ba7bda5965ba75b2891cecf56e6d3e3a880f426a7e21a3fae5305ae"
+        },
+        {
+          "path": "firmware/App/journal.h",
+          "physical_lines": 22,
+          "sha256": "d66822363be060d4836cd7e57cb52558b063b994bb51b95cc8deee53bac19c88"
+        },
+        {
+          "path": "firmware/Platform/FreeRTOSConfig.h",
+          "physical_lines": 60,
+          "sha256": "f6f04b1be6b62ee70ceeeb5ab9f5301a6326cb481f8c8b63aab91158e0012f58"
+        },
+        {
+          "path": "firmware/Platform/board.c",
+          "physical_lines": 44,
+          "sha256": "afdd0bf1aec1440feef7b208d7badec918a50ac0620546dcdffd3ad92c79d8f7"
+        },
+        {
+          "path": "firmware/Platform/board.h",
+          "physical_lines": 10,
+          "sha256": "89d89fbcc4c949fd930cd679fe10e53e582f5c29b9554e71768b66b389a63e31"
+        },
+        {
+          "path": "firmware/Platform/gpio_i2c.c",
+          "physical_lines": 51,
+          "sha256": "93d85164cedb6528e12efaec2bfd0aa39d9f486d682b941a79fdd40b67fcd0d6"
+        },
+        {
+          "path": "firmware/Platform/gpio_i2c.h",
+          "physical_lines": 4,
+          "sha256": "bf7db02c665211ecbe27df44d104cb78046bff3d017562a6f5c2c2757a9e95aa"
+        },
+        {
+          "path": "firmware/Platform/os_clock.c",
+          "physical_lines": 73,
+          "sha256": "68e6a0396a0fb71f3195b43a8008bddc6803cf9e215f9a4c0b1e69c4fa52f1b6"
+        },
+        {
+          "path": "firmware/Platform/os_clock.h",
+          "physical_lines": 9,
+          "sha256": "ef0499a70e9c7ebc6f1f6a566c6ce666e2738c387bd0d9927fcee889317a9838"
+        },
+        {
+          "path": "firmware/Platform/runtime.c",
+          "physical_lines": 641,
+          "sha256": "de9b364ca484b493f7d35e137a8116cb1726473dc09fd94c2b0c42ea2eabfcfe"
+        },
+        {
+          "path": "firmware/Platform/runtime.h",
+          "physical_lines": 6,
+          "sha256": "0e31567ada5feb2377cba6facbb18eaa29052020c1a6969f849c012ac457fa89"
+        },
+        {
+          "path": "firmware/Platform/sampling.c",
+          "physical_lines": 128,
+          "sha256": "b0016cb8d86331c9786b0bff6e0a986b154b6d981ed47787dd8a3f293bda55c2"
+        },
+        {
+          "path": "firmware/Platform/sampling.h",
+          "physical_lines": 12,
+          "sha256": "72a29dd244097054c334ed3dbae97bd2da254881fca76fa1c46b465906441c40"
+        }
+      ]
+    }
+  }
+}

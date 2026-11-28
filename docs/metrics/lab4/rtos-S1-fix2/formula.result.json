@@ -1,0 +1,14 @@
+{
+  "level": "simulatorS1plusindependenthostdoubleprecisionreference",
+  "ELF": "4cac6368e8e87c76dd10c27d46ba0472ba570a47e11ad01fe54a34218bf65daa",
+  "raw_UART_sha256": "1c00a5bf1ec40c21eabe555bf0702254795607fbac6d8acdf0b5b50ca1cbc494",
+  "samples": 304,
+  "max_dew_error_C": 0.004044296611924736,
+  "max_mix_error_gkg": 0.0005140470543008036,
+  "limits": {
+    "dew_C": 0.05,
+    "mix_gkg": 0.02
+  },
+  "domain_checks_level": "host:721assertions,builds/host-01.log",
+  "verified": true
+}

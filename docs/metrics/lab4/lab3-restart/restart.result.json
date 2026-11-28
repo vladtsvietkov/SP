@@ -1,0 +1,537 @@
+{
+  "scenario": "restart",
+  "start_utc": "2026-11-15T19:50:57.912165+00:00",
+  "minimum_mcu_ms": 10000,
+  "expected_build": "lab3-64b6d7488ee4ba35",
+  "elf_sha256": "c13bbdf7ec8b076911101e758b7ba38167c3c1c3a2c8b9c6ca5dec5ca7b86dab",
+  "continuous": true,
+  "connected_utc": "2026-11-15T19:51:04.369078+00:00",
+  "finish_utc": "2026-11-15T19:51:20.694288+00:00",
+  "last_receive_utc": "2026-11-15T19:51:20.390896+00:00",
+  "first_live": {
+    "ms": 1016,
+    "state": 0,
+    "valid": 6,
+    "surface": 2400,
+    "dew": 0,
+    "margin": 0,
+    "w": 0,
+    "pressure": 101327,
+    "ntc_age": 218,
+    "bmp_age": 827,
+    "dht_age": 1016,
+    "errors": 0,
+    "ore": 0,
+    "drop": 0,
+    "n": 1,
+    "sd_err": 0,
+    "lost": 0
+  },
+  "last_live": {
+    "ms": 15009,
+    "state": 1,
+    "valid": 7,
+    "surface": 2400,
+    "dew": 1575,
+    "margin": 825,
+    "w": 1116,
+    "pressure": 101327,
+    "ntc_age": 237,
+    "bmp_age": 908,
+    "dht_age": 3,
+    "errors": 0,
+    "ore": 0,
+    "drop": 0,
+    "n": 15,
+    "sd_err": 0,
+    "lost": 0
+  },
+  "mcu_elapsed_ms": 13993,
+  "first_clock": {
+    "ms": 1015,
+    "us": 1015613,
+    "wraps": 1015,
+    "clamp": 0,
+    "stack": 464,
+    "heap": 0,
+    "tx_err": 0,
+    "busy_pm": 968
+  },
+  "last_clock": {
+    "ms": 15008,
+    "us": 15008920,
+    "wraps": 15008,
+    "clamp": 0,
+    "stack": 464,
+    "heap": 0,
+    "tx_err": 0,
+    "busy_pm": 356
+  },
+  "gap_ms": {
+    "n": 14,
+    "min": 972,
+    "mean": 999.5,
+    "p99": 1031,
+    "max": 1031
+  },
+  "gaps_or_resets": [],
+  "diagnostic_host_live_gap_ms": {
+    "n": 14,
+    "min": 973.856,
+    "mean": 999.4479285714286,
+    "p99": 1025.214,
+    "max": 1025.214
+  },
+  "firmware_identity_ok": true,
+  "banners": [
+    "BOOT DewWindow lab3 id=lab3-64b6d7488ee4ba35 ms=1 sysclk=48000000 baud=115200"
+  ],
+  "identities": [
+    "BUILD id=lab3-64b6d7488ee4ba35 lf_us=12198321 reply_us=247"
+  ],
+  "periods": {
+    "ntc": {
+      "n": 52,
+      "min_us": 218839,
+      "max_us": 303236,
+      "avg_us": 249128,
+      "late_ms": 59,
+      "missed": 0,
+      "first_ms": 76,
+      "errors": 0
+    },
+    "bmp": {
+      "n": 13,
+      "min_us": 971342,
+      "max_us": 1016244,
+      "avg_us": 997641,
+      "late_ms": 54,
+      "missed": 0,
+      "first_ms": 189,
+      "errors": 0
+    },
+    "dht": {
+      "n": 4,
+      "min_us": 2461908,
+      "max_us": 2500000,
+      "avg_us": 2490477,
+      "late_ms": 38,
+      "missed": 0,
+      "first_ms": 2544,
+      "errors": 0
+    }
+  },
+  "stats": {
+    "ntc": {
+      "n": 53,
+      "min": 1629,
+      "avg": 1633,
+      "max": 1641
+    },
+    "bmp": {
+      "n": 14,
+      "min": 50316,
+      "avg": 54662,
+      "max": 107891
+    },
+    "dht": {
+      "n": 5,
+      "min": 4988,
+      "avg": 4993,
+      "max": 4995
+    },
+    "eval": {
+      "n": 72,
+      "min": 205,
+      "avg": 2375,
+      "max": 10818
+    },
+    "cli": {
+      "n": 2,
+      "min": 6446,
+      "avg": 7723,
+      "max": 9001
+    },
+    "sd": {
+      "n": 68,
+      "min": 53808,
+      "avg": 54339,
+      "max": 63028
+    },
+    "report": {
+      "n": 13,
+      "min": 26347,
+      "avg": 27409,
+      "max": 28083
+    },
+    "loop": {
+      "n": 8184,
+      "min": 172,
+      "avg": 1610,
+      "max": 175702
+    },
+    "eval_latency": {
+      "n": 72,
+      "min": 212,
+      "avg": 2274,
+      "max": 2770
+    },
+    "reply_latency": {
+      "n": 3,
+      "min": 135,
+      "avg": 228,
+      "max": 302
+    },
+    "commit_latency": {
+      "n": 1,
+      "min": 110522,
+      "avg": 110522,
+      "max": 110522
+    },
+    "export_duration": {
+      "n": 0,
+      "min": 0,
+      "avg": 0,
+      "max": 0
+    }
+  },
+  "memory": {
+    "stack": 464,
+    "reserve": 1536,
+    "heap": 0,
+    "rx": 1280,
+    "journal": 1352,
+    "export": 640
+  },
+  "health": {
+    "errors": 0,
+    "ore": 0,
+    "drop": 0,
+    "sd_err": 0,
+    "lost": 0,
+    "invalid_after_5s": 0
+  },
+  "states": [
+    {
+      "ms": 2544,
+      "us": 2544168,
+      "state": 1,
+      "event": 0,
+      "valid": 7,
+      "eval_us": 2754,
+      "margin": 825
+    }
+  ],
+  "tasks": {},
+  "os_metrics": {},
+  "sd_commits": [
+    {
+      "ms": 4221,
+      "ok": 1,
+      "id": 35,
+      "flags": 15,
+      "sequence": 365,
+      "sector": 2052,
+      "us": 110522,
+      "io_us": 54349
+    }
+  ],
+  "sensor_status_changes": [
+    {
+      "sensor": "ntc",
+      "ms": 76,
+      "error": 0,
+      "duration_us": 1629,
+      "errors": 0
+    },
+    {
+      "sensor": "bmp",
+      "ms": 189,
+      "error": 0,
+      "duration_us": 107891,
+      "errors": 0
+    },
+    {
+      "sensor": "dht",
+      "ms": 2555,
+      "error": 0,
+      "duration_us": 4988,
+      "errors": 0
+    }
+  ],
+  "reply_us": {
+    "n": 5,
+    "min": 135,
+    "mean": 354.6,
+    "p99": 937,
+    "max": 937
+  },
+  "replies": [
+    {
+      "kind": "LIMITS",
+      "approach": 200,
+      "dry": 300,
+      "risk": 0,
+      "clear": 100,
+      "hold_ms": 5000,
+      "lf_us": 4397985,
+      "reply_us": 302
+    },
+    {
+      "kind": "BUILD",
+      "lf_us": 12198321,
+      "reply_us": 247
+    },
+    {
+      "kind": "ACK",
+      "lf_us": 13198081,
+      "reply_us": 135
+    },
+    {
+      "kind": "ACK",
+      "lf_us": 14197928,
+      "reply_us": 152
+    },
+    {
+      "kind": "EPISODES",
+      "count": 32,
+      "lf_us": 15198210,
+      "reply_us": 937
+    }
+  ],
+  "exports": [
+    {
+      "summary": {
+        "count": 32,
+        "export_us": 198945
+      },
+      "rows": [
+        {
+          "id": 4,
+          "start": 29272,
+          "duration": 6776,
+          "peak": 177,
+          "flags": 7
+        },
+        {
+          "id": 5,
+          "start": 36272,
+          "duration": 6776,
+          "peak": 177,
+          "flags": 7
+        },
+        {
+          "id": 6,
+          "start": 43273,
+          "duration": 6775,
+          "peak": 177,
+          "flags": 7
+        },
+        {
+          "id": 7,
+          "start": 50281,
+          "duration": 6767,
+          "peak": 177,
+          "flags": 7
+        },
+        {
+          "id": 8,
+          "start": 57273,
+          "duration": 6775,
+          "peak": 177,
+          "flags": 7
+        },
+        {
+          "id": 9,
+          "start": 64273,
+          "duration": 6775,
+          "peak": 177,
+          "flags": 7
+        },
+        {
+          "id": 10,
+          "start": 71273,
+          "duration": 6776,
+          "peak": 177,
+          "flags": 7
+        },
+        {
+          "id": 11,
+          "start": 78273,
+          "duration": 6776,
+          "peak": 177,
+          "flags": 7
+        },
+        {
+          "id": 12,
+          "start": 85282,
+          "duration": 6767,
+          "peak": 177,
+          "flags": 7
+        },
+        {
+          "id": 13,
+          "start": 92274,
+          "duration": 6775,
+          "peak": 177,
+          "flags": 7
+        },
+        {
+          "id": 14,
+          "start": 99275,
+          "duration": 6775,
+          "peak": 177,
+          "flags": 7
+        },
+        {
+          "id": 15,
+          "start": 106276,
+          "duration": 6774,
+          "peak": 177,
+          "flags": 7
+        },
+        {
+          "id": 16,
+          "start": 113276,
+          "duration": 6833,
+          "peak": 177,
+          "flags": 7
+        },
+        {
+          "id": 17,
+          "start": 120292,
+          "duration": 6759,
+          "peak": 177,
+          "flags": 7
+        },
+        {
+          "id": 18,
+          "start": 127277,
+          "duration": 6774,
+          "peak": 177,
+          "flags": 7
+        },
+        {
+          "id": 19,
+          "start": 134277,
+          "duration": 6774,
+          "peak": 177,
+          "flags": 7
+        },
+        {
+          "id": 20,
+          "start": 141277,
+          "duration": 6774,
+          "peak": 177,
+          "flags": 7
+        },
+        {
+          "id": 21,
+          "start": 148277,
+          "duration": 6835,
+          "peak": 177,
+          "flags": 7
+        },
+        {
+          "id": 22,
+          "start": 155285,
+          "duration": 6746,
+          "peak": 177,
+          "flags": 7
+        },
+        {
+          "id": 23,
+          "start": 162278,
+          "duration": 6753,
+          "peak": 177,
+          "flags": 7
+        },
+        {
+          "id": 24,
+          "start": 169277,
+          "duration": 6754,
+          "peak": 177,
+          "flags": 7
+        },
+        {
+          "id": 25,
+          "start": 176277,
+          "duration": 6754,
+          "peak": 177,
+          "flags": 7
+        },
+        {
+          "id": 26,
+          "start": 183277,
+          "duration": 6782,
+          "peak": 177,
+          "flags": 7
+        },
+        {
+          "id": 27,
+          "start": 190285,
+          "duration": 6746,
+          "peak": 177,
+          "flags": 7
+        },
+        {
+          "id": 28,
+          "start": 197278,
+          "duration": 6827,
+          "peak": 177,
+          "flags": 7
+        },
+        {
+          "id": 29,
+          "start": 204278,
+          "duration": 6753,
+          "peak": 177,
+          "flags": 7
+        },
+        {
+          "id": 30,
+          "start": 211278,
+          "duration": 6753,
+          "peak": 177,
+          "flags": 7
+        },
+        {
+          "id": 31,
+          "start": 218277,
+          "duration": 6782,
+          "peak": 177,
+          "flags": 7
+        },
+        {
+          "id": 32,
+          "start": 225285,
+          "duration": 6820,
+          "peak": 177,
+          "flags": 7
+        },
+        {
+          "id": 33,
+          "start": 232278,
+          "duration": 6827,
+          "peak": 177,
+          "flags": 7
+        },
+        {
+          "id": 34,
+          "start": 239278,
+          "duration": 494,
+          "peak": 177,
+          "flags": 15
+        },
+        {
+          "id": 35,
+          "start": 6522,
+          "duration": 97000,
+          "peak": 177,
+          "flags": 15
+        }
+      ]
+    }
+  ],
+  "s2_nominal_health": true
+}

@@ -1,0 +1,22 @@
+{
+  "scenario": "os-heap",
+  "ELF_sha256": "3e4f3e27a0826e81a16ab9cd3d9f90e8c53eda8a7995dbbf65b844f6338ef759",
+  "capture_valid": true,
+  "checks": {
+    "identity": true,
+    "malloc_hook": true,
+    "object_creation_requested": true
+  },
+  "measured": {
+    "heap": [
+      {
+        "total": 128,
+        "free": 0,
+        "request": 1024
+      }
+    ]
+  },
+  "experiment_verified": true,
+  "result_scope": "Executeddiagnostic;expectedfaultisexperimentresult,notproductFRfailure",
+  "source_proof": "source-after.c: xQueueCreate(256,sizeof(uint32_t)), configTOTAL_HEAP_SIZE128"
+}

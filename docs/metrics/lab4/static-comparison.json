@@ -1,0 +1,24 @@
+{
+  "ELF_sha256": "4cac6368e8e87c76dd10c27d46ba0472ba570a47e11ad01fe54a34218bf65daa",
+  "baseline_ELF_sha256": "c13bbdf7ec8b076911101e758b7ba38167c3c1c3a2c8b9c6ca5dec5ca7b86dab",
+  "baseline_regions_B": {
+    "FLASH": 26512,
+    "RAM": 7000
+  },
+  "RTOS_regions_B": {
+    "RAM": 11848,
+    "FLASH": 31064
+  },
+  "delta_B": {
+    "FLASH": 4552,
+    "RAM": 4848
+  },
+  "delta_percent": {
+    "FLASH": 17.16958358479179,
+    "RAM": 69.25714285714287
+  },
+  "task_stacks_B": 3904,
+  "TCBs_B": 528,
+  "queue_controls_payloads_B": 640,
+  "stack_reserve_delta_B": 3392
+}

@@ -1,0 +1,35 @@
+{
+  "index": 26,
+  "verified": true,
+  "checks": {
+    "one_BOOT": true,
+    "identity": true,
+    "source_ELF": true,
+    "all_channels": true,
+    "native_duration": true,
+    "first_valid_deadlines": true,
+    "live_sequence": true
+  },
+  "first_ms": {
+    "ntc": 75,
+    "bmp": 188,
+    "dht": 2542
+  },
+  "native_first_sensor_tx_ms": {
+    "ntc": 78.8842,
+    "bmp": 192.0941,
+    "dht": 2545.58555
+  },
+  "native_vcd_ms": 179080.230025,
+  "MCUms": 177991,
+  "one_BOOT": true,
+  "identity": true,
+  "continuous": true,
+  "source": "Actual native UART waveform, decoded8N1; TXstart is conservative upper bound for first valid sample",
+  "files": {
+    "firmware.elf": "c13bbdf7ec8b076911101e758b7ba38167c3c1c3a2c8b9c6ca5dec5ca7b86dab",
+    "raw.vcd": "a98625f72df7deb2be2243cdd2bdf4ec4e50038065aafdc6bd1d0d36d48d0129",
+    "raw-uart-vcd.log": "b59dc6f032ccfa4b1aaf154b5265fd0f698c422f73e9684a37388f09ebef082b",
+    "journal.img": "bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8"
+  }
+}

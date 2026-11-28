@@ -1,0 +1,294 @@
+{
+  "utc": "2026-11-24T22:55:29.117372+00:00",
+  "level": "simulator UART only; native Stop/VCD/writeback unavailable",
+  "checks": {
+    "one_boot": true,
+    "build_identity": true,
+    "sequence": true,
+    "positive_bounded_mcu_deltas": true,
+    "duration_ge_3600000": true,
+    "exact_frozen_ELF": true
+  },
+  "UART_interval_verified": true,
+  "full_S2_verified": false,
+  "native_VCD_available": false,
+  "SD_writeback_verified": false,
+  "MCU_elapsed_ms": 3604991,
+  "LIVE_count": 3606,
+  "gap_ms": {
+    "n": 3605,
+    "min": 960,
+    "mean": 999.9975034674064,
+    "p99": 1008,
+    "max": 1040
+  },
+  "health": {
+    "errors": 2,
+    "ore": 0,
+    "drop": 0,
+    "sd_err": 0,
+    "lost": 0,
+    "invalid_after_5s": 6
+  },
+  "closed_commit_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "last_export": {
+    "summary": {
+      "count": 30,
+      "export_us": 194215
+    },
+    "rows": [
+      {
+        "id": 1,
+        "start": 20038,
+        "duration": 25000,
+        "peak": 177,
+        "flags": 7
+      },
+      {
+        "id": 2,
+        "start": 140039,
+        "duration": 25000,
+        "peak": 177,
+        "flags": 7
+      },
+      {
+        "id": 3,
+        "start": 260039,
+        "duration": 25000,
+        "peak": 177,
+        "flags": 7
+      },
+      {
+        "id": 4,
+        "start": 380039,
+        "duration": 25000,
+        "peak": 177,
+        "flags": 7
+      },
+      {
+        "id": 5,
+        "start": 500039,
+        "duration": 25000,
+        "peak": 177,
+        "flags": 7
+      },
+      {
+        "id": 6,
+        "start": 620039,
+        "duration": 25000,
+        "peak": 177,
+        "flags": 7
+      },
+      {
+        "id": 7,
+        "start": 740039,
+        "duration": 25000,
+        "peak": 177,
+        "flags": 7
+      },
+      {
+        "id": 8,
+        "start": 860039,
+        "duration": 25000,
+        "peak": 177,
+        "flags": 7
+      },
+      {
+        "id": 9,
+        "start": 980039,
+        "duration": 25062,
+        "peak": 177,
+        "flags": 7
+      },
+      {
+        "id": 10,
+        "start": 1100040,
+        "duration": 25061,
+        "peak": 177,
+        "flags": 7
+      },
+      {
+        "id": 11,
+        "start": 1220040,
+        "duration": 25000,
+        "peak": 177,
+        "flags": 7
+      },
+      {
+        "id": 12,
+        "start": 1340040,
+        "duration": 25061,
+        "peak": 177,
+        "flags": 7
+      },
+      {
+        "id": 13,
+        "start": 1460040,
+        "duration": 25061,
+        "peak": 177,
+        "flags": 7
+      },
+      {
+        "id": 14,
+        "start": 1580040,
+        "duration": 25000,
+        "peak": 177,
+        "flags": 7
+      },
+      {
+        "id": 15,
+        "start": 1700040,
+        "duration": 25000,
+        "peak": 177,
+        "flags": 7
+      },
+      {
+        "id": 16,
+        "start": 1820040,
+        "duration": 25000,
+        "peak": 177,
+        "flags": 7
+      },
+      {
+        "id": 17,
+        "start": 1940040,
+        "duration": 25000,
+        "peak": 177,
+        "flags": 7
+      },
+      {
+        "id": 18,
+        "start": 2060272,
+        "duration": 25000,
+        "peak": 177,
+        "flags": 7
+      },
+      {
+        "id": 19,
+        "start": 2180272,
+        "duration": 25000,
+        "peak": 177,
+        "flags": 7
+      },
+      {
+        "id": 20,
+        "start": 2300272,
+        "duration": 25000,
+        "peak": 177,
+        "flags": 7
+      },
+      {
+        "id": 21,
+        "start": 2420272,
+        "duration": 25000,
+        "peak": 177,
+        "flags": 7
+      },
+      {
+        "id": 22,
+        "start": 2540272,
+        "duration": 25000,
+        "peak": 177,
+        "flags": 7
+      },
+      {
+        "id": 23,
+        "start": 2660272,
+        "duration": 25000,
+        "peak": 177,
+        "flags": 7
+      },
+      {
+        "id": 24,
+        "start": 2780272,
+        "duration": 25000,
+        "peak": 177,
+        "flags": 7
+      },
+      {
+        "id": 25,
+        "start": 2900272,
+        "duration": 25000,
+        "peak": 177,
+        "flags": 7
+      },
+      {
+        "id": 26,
+        "start": 3020272,
+        "duration": 25000,
+        "peak": 177,
+        "flags": 7
+      },
+      {
+        "id": 27,
+        "start": 3140272,
+        "duration": 25000,
+        "peak": 177,
+        "flags": 7
+      },
+      {
+        "id": 28,
+        "start": 3260272,
+        "duration": 25000,
+        "peak": 177,
+        "flags": 7
+      },
+      {
+        "id": 29,
+        "start": 3380272,
+        "duration": 25000,
+        "peak": 177,
+        "flags": 7
+      },
+      {
+        "id": 30,
+        "start": 3500272,
+        "duration": 25000,
+        "peak": 177,
+        "flags": 7
+      }
+    ]
+  },
+  "memory": {
+    "stack": 464,
+    "reserve": 1536,
+    "heap": 0,
+    "rx": 1280,
+    "journal": 1352,
+    "export": 640
+  },
+  "raw_sha256": "725f90b1bf3161e9050387b4a9f83ea949372c4971a36322a59ac3d8ccaf3903",
+  "ELF_sha256": "c13bbdf7ec8b076911101e758b7ba38167c3c1c3a2c8b9c6ca5dec5ca7b86dab",
+  "scope": "Do not substitute UART for unsaved native capture/media; preserve live model until native export."
+}

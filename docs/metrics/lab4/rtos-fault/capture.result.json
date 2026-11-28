@@ -1,0 +1,149 @@
+{
+  "vcd_sha256": "e6d0ea6dc03201cdb0e4a2d3dd2f854790e765b9439df79ec33d4f04a6c28877",
+  "vcd_duration_ms": 243554.563725,
+  "measurement_window_ms": [
+    0,
+    195000.0
+  ],
+  "capture_mapping": {
+    "D0": "scl",
+    "D1": "sda",
+    "D2": "uart_tx",
+    "D3": "closed_write",
+    "D4": "ntc_sample",
+    "D5": "risk_led",
+    "D6": "sd_cs",
+    "D7": "uart_rx"
+  },
+  "edges": {
+    "scl": 60423,
+    "sda": 24815,
+    "uart_tx": 3555356,
+    "closed_write": 5,
+    "ntc_sample": 1561,
+    "risk_led": 127,
+    "sd_cs": 208,
+    "uart_rx": 175140
+  },
+  "adc_us": {
+    "n": 780,
+    "min": 1503.25,
+    "mean": 1535.2511217948718,
+    "p99": 1645.825,
+    "max": 1725.925
+  },
+  "adc_period_us": {
+    "n": 779,
+    "min": 249941.825,
+    "mean": 249994.7922978177,
+    "p99": 250024.15,
+    "max": 250041.3
+  },
+  "adc_to_eval_start_us": {
+    "n": 0
+  },
+  "adc_to_eval_end_us": {
+    "n": 0
+  },
+  "sd_closed_write_us": {
+    "n": 2,
+    "min": 90231.625,
+    "mean": 124911.9,
+    "p99": 159592.175,
+    "max": 159592.175
+  },
+  "uart_tx_single_bit_us": {
+    "n": 1482182,
+    "min": 8.675,
+    "mean": 8.688230443359858,
+    "p99": 8.7,
+    "max": 8.7
+  },
+  "uart_rx_rises_during_write": 2816,
+  "surface_to_led_us": {
+    "n": 0
+  },
+  "overlap_surface_to_led_us": {
+    "n": 0
+  },
+  "event_pairs": [],
+  "sd_image": {
+    "sha256": "5931abf7dfbe6ca53d7941f391facc840bc3d6a15ec3cd780b74ccf9711ef20d",
+    "bytes": 4194304,
+    "valid_slots": [
+      {
+        "sector": 2049,
+        "sequence": 7,
+        "id": 1,
+        "start": 9034,
+        "duration": 5750,
+        "peak": 177,
+        "flags": 15,
+        "crc32": "654e59fe"
+      },
+      {
+        "sector": 2051,
+        "sequence": 16,
+        "id": 2,
+        "start": 17517,
+        "duration": 7517,
+        "peak": 177,
+        "flags": 15,
+        "crc32": "fdef6d3d"
+      },
+      {
+        "sector": 2112,
+        "sequence": 15,
+        "id": 2,
+        "start": 17517,
+        "duration": 7017,
+        "peak": 177,
+        "flags": 23,
+        "crc32": "0ba6a181"
+      },
+      {
+        "sector": 2113,
+        "sequence": 14,
+        "id": 2,
+        "start": 17517,
+        "duration": 6017,
+        "peak": 177,
+        "flags": 23,
+        "crc32": "ce002377"
+      }
+    ],
+    "closed": [
+      {
+        "sector": 2049,
+        "sequence": 7,
+        "id": 1,
+        "start": 9034,
+        "duration": 5750,
+        "peak": 177,
+        "flags": 15,
+        "crc32": "654e59fe"
+      },
+      {
+        "sector": 2051,
+        "sequence": 16,
+        "id": 2,
+        "start": 17517,
+        "duration": 7517,
+        "peak": 177,
+        "flags": 15,
+        "crc32": "fdef6d3d"
+      }
+    ],
+    "latest_open": {
+      "sector": 2112,
+      "sequence": 15,
+      "id": 2,
+      "start": 17517,
+      "duration": 7017,
+      "peak": 177,
+      "flags": 23,
+      "crc32": "0ba6a181"
+    }
+  },
+  "final_export_matches_image": true
+}

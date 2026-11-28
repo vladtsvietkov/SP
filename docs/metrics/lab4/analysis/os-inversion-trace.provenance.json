@@ -1,0 +1,22 @@
+{
+  "CSV_sha256": "ff1b494836381ac4b27c095f527fa51ece5aca530367f18732e49d6bcfdcec0d",
+  "rawVCD_sha256": "d52c4459c2d5832b36536027103f14f9a8b69790d63802593d89405aedf5d624",
+  "windows_ms": [
+    [
+      108.72475,
+      198.943075
+    ],
+    [
+      7176.437115277778,
+      7415.310475
+    ]
+  ],
+  "first_mutex_low_interval": {
+    "start": 113.72475,
+    "end": 193.943075,
+    "task": "low"
+  },
+  "last_mutex_result_TX_end_ms": 7178.437115277778,
+  "first_binary_result_TX_ms": 7410.310475,
+  "scope": "StandaloneOSdiagnostic. Controller prints mutex result after medium completes; first mutex wait selected from actual first80ms low interval, not result UART offset."
+}

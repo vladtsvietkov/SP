@@ -1,0 +1,82 @@
+{
+  "vcd_sha256": "951e1a4423024eb61a87e8784d63dc39d9aff0df0d850879ff87e01022eaeb24",
+  "vcd_duration_ms": 110649.7104,
+  "measurement_window_ms": [
+    0,
+    11000.0
+  ],
+  "capture_mapping": {
+    "D0": "scl",
+    "D1": "sda",
+    "D2": "uart_tx",
+    "D3": "surface_event",
+    "D4": "ntc_sample",
+    "D5": "risk_led",
+    "D6": "evaluate",
+    "D7": "uart_rx"
+  },
+  "edges": {
+    "scl": 3367,
+    "sda": 1447,
+    "uart_tx": 19934,
+    "surface_event": 1,
+    "ntc_sample": 89,
+    "risk_led": 57,
+    "evaluate": 119,
+    "uart_rx": 250
+  },
+  "adc_us": {
+    "n": 44,
+    "min": 1503.25,
+    "mean": 1509.6181818181817,
+    "p99": 1577.875,
+    "max": 1577.875
+  },
+  "adc_period_us": {
+    "n": 43,
+    "min": 249971.45,
+    "mean": 249994.80290697675,
+    "p99": 250018.15,
+    "max": 250018.15
+  },
+  "adc_to_eval_start_us": {
+    "n": 44,
+    "min": 383.225,
+    "mean": 386.1488636363636,
+    "p99": 401.8,
+    "max": 401.8
+  },
+  "adc_to_eval_end_us": {
+    "n": 44,
+    "min": 462.225,
+    "mean": 1570.7857954545455,
+    "p99": 3272.0,
+    "max": 3272.0
+  },
+  "sd_closed_write_us": {
+    "n": 0
+  },
+  "uart_tx_single_bit_us": {
+    "n": 8149,
+    "min": 8.675,
+    "mean": 8.687802184317093,
+    "p99": 8.7,
+    "max": 8.7
+  },
+  "uart_rx_rises_during_write": 0,
+  "surface_to_led_us": {
+    "n": 0
+  },
+  "overlap_surface_to_led_us": {
+    "n": 0
+  },
+  "event_pairs": [],
+  "sd_image": {
+    "sha256": "bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8",
+    "bytes": 4194304,
+    "valid_slots": [],
+    "closed": [],
+    "latest_open": null
+  },
+  "final_export_matches_image": true
+}

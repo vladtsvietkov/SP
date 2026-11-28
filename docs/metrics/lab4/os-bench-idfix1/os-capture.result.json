@@ -1,0 +1,81 @@
+{
+  "primary_sha256": "d52c4459c2d5832b36536027103f14f9a8b69790d63802593d89405aedf5d624",
+  "primary_end_ms": 112778.587775,
+  "window_end_ms": 16000.0,
+  "clock_samples": [],
+  "clock_fit": {},
+  "os_sha256": "d52c4459c2d5832b36536027103f14f9a8b69790d63802593d89405aedf5d624",
+  "os_end_ms": 112778.587775,
+  "os_common_window_ms": 16000.0,
+  "tick_us": {
+    "n": 15987,
+    "min": 12.525,
+    "mean": 17.684160567961467,
+    "p99": 37.0,
+    "max": 58.25
+  },
+  "tick_period_us": {
+    "n": 15986,
+    "min": 921.225,
+    "mean": 999.9791661453772,
+    "p99": 1000.075,
+    "max": 1078.75
+  },
+  "tick_share": 0.01766979218749998,
+  "task_tag_time": [
+    {
+      "tag": 0,
+      "name": "control",
+      "us": 667622.55,
+      "share": 0.041726409375
+    },
+    {
+      "tag": 1,
+      "name": "low",
+      "us": 4875106.525,
+      "share": 0.3046941578125
+    },
+    {
+      "tag": 2,
+      "name": "medium",
+      "us": 9010913.025,
+      "share": 0.5631820640625
+    },
+    {
+      "tag": 3,
+      "name": "high",
+      "us": 39214.3,
+      "share": 0.00245089375
+    },
+    {
+      "tag": 4,
+      "name": "IDLE",
+      "us": 1407143.6,
+      "share": 0.087946475
+    },
+    {
+      "tag": 5,
+      "name": "unused",
+      "us": 0.0,
+      "share": 0.0
+    },
+    {
+      "tag": 6,
+      "name": "worker",
+      "us": 0.0,
+      "share": 0.0
+    },
+    {
+      "tag": 7,
+      "name": "unknown",
+      "us": 0.0,
+      "share": 0.0
+    }
+  ],
+  "task_tag_limitation": "Time between switch tags includes interrupts and scheduler; it overlaps tick ISR time.",
+  "dht_wire": {
+    "n": 0,
+    "checksum_valid": 0,
+    "frames": []
+  }
+}

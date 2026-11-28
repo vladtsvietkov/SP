@@ -1,0 +1,142 @@
+{
+  "created_utc": "2026-11-15T19:37:52.760432+00:00",
+  "scope": "Short-run interim comparison; S2 and complete FreeRTOS S3 unavailable here",
+  "hypotheses": [
+    {
+      "id": "H1",
+      "verdict": "environment-limited",
+      "values": {},
+      "evidence": [
+        "stands/lab3-S3/capture.result.json",
+        "stands/rtos-S3/host-exit-saved.json"
+      ],
+      "scope_limit": "No completed FreeRTOS S3 VCD; S1 interval error is not a substitute for S3 absolute release jitter"
+    },
+    {
+      "id": "H2",
+      "verdict": "confirmed",
+      "values": {
+        "ntc_first_ms": [
+          75,
+          33
+        ],
+        "ntc_lateness_ms": [
+          53,
+          0
+        ],
+        "journal_ready_ms": [
+          3999,
+          3596
+        ],
+        "scan_ready_difference_ms": -403
+      },
+      "evidence": [
+        "stands/lab3-S1/S1.result.json",
+        "stands/rtos-S1-fix2/S1.result.json",
+        "stands/lab3-S1/raw-uart.log",
+        "stands/rtos-S1-fix2/raw-uart.log"
+      ],
+      "scope_limit": ""
+    },
+    {
+      "id": "H3",
+      "verdict": "partly confirmed",
+      "values": {
+        "ramp20Hz": [
+          {
+            "commands_on_wire": 382,
+            "matched_status": 382,
+            "status_on_rfc2217": 382,
+            "reply_wire_us": {
+              "n": 382,
+              "min": 2431.234722229004,
+              "mean": 5915.745324323245,
+              "p99": 63779.959722229,
+              "max": 93375.109722229
+            }
+          },
+          {
+            "commands_on_wire": 382,
+            "matched_status": 382,
+            "status_on_rfc2217": 382,
+            "reply_wire_us": {
+              "n": 382,
+              "min": 2743.1347222290037,
+              "mean": 3519.611881914868,
+              "p99": 18874.409722229004,
+              "max": 118959.009722229
+            }
+          }
+        ],
+        "actual_commands_per_second": 19.1
+      },
+      "evidence": [
+        "stands/lab3-fault/uart-wire.result.json",
+        "stands/rtos-fault/uart-wire.result.json"
+      ],
+      "scope_limit": "382 actual commands in 20s; both architectures meet250ms in this window. Does not establish exactly20Hz continuously; flood/100Hz still fail"
+    },
+    {
+      "id": "H4",
+      "verdict": "refuted",
+      "values": {
+        "fault_window_ntc_max_us": [
+          265759.299999997,
+          250018.07499999925
+        ],
+        "reduction_percent": 5.923113509103139,
+        "required_reduction_percent": 20
+      },
+      "evidence": [
+        "analysis/fault-window-periods.json"
+      ],
+      "scope_limit": "Equal28+12 native intervals in SDA25..32s/SCL42..45s windows; global scenario maximum includes other loads"
+    },
+    {
+      "id": "H5",
+      "verdict": "confirmed",
+      "values": {
+        "RAM_B": [
+          7000,
+          11848
+        ],
+        "RAM_delta_B": 4848,
+        "net_stack_reserve_delta_B": 3392,
+        "RTOS_RAM_margin_B": 440
+      },
+      "evidence": [
+        "builds/static-comparison.json",
+        "builds/product-1000/static-memory.json"
+      ],
+      "scope_limit": ""
+    },
+    {
+      "id": "H6",
+      "verdict": "partly confirmed",
+      "values": {
+        "S1_adc_to_eval_end_us": [
+          {
+            "n": 1216,
+            "min": 256.75,
+            "mean": 2778.9395970394735,
+            "p99": 2804.675,
+            "max": 2805.675
+          },
+          {
+            "n": 1216,
+            "min": 462.225,
+            "mean": 3126.234950657895,
+            "p99": 3299.1,
+            "max": 3306.45
+          }
+        ],
+        "p99_increase_us": 494.4249999999997
+      },
+      "evidence": [
+        "stands/lab3-S1/capture.result.json",
+        "stands/rtos-S1-fix2/capture.result.json"
+      ],
+      "scope_limit": "S1 only; no completed FreeRTOS S3. Native conversion completion to evaluation end includes evaluation execution"
+    }
+  ]
+}

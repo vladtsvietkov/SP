@@ -1,0 +1,19 @@
+{
+  "scenario": "os-stack-ref",
+  "ELF_sha256": "789346ca7873b2f67dcbaf647fae74af83dbc59760f4f2de1df0fcc8826f83dd",
+  "capture_valid": true,
+  "checks": {
+    "identity": true,
+    "reference": true
+  },
+  "measured": {
+    "stack": {
+      "mode": 2,
+      "free_words": 71,
+      "guard_changed": 0,
+      "check": 2
+    }
+  },
+  "experiment_verified": true,
+  "result_scope": "Executeddiagnostic;expectedfaultisexperimentresult,notproductFRfailure"
+}

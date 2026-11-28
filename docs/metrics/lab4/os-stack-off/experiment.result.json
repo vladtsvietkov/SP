@@ -1,0 +1,19 @@
+{
+  "scenario": "os-stack-off",
+  "ELF_sha256": "5e96b9fed590f778092257c275fdd7cf8f594092c622ed65ac500af22bdbddef",
+  "capture_valid": true,
+  "checks": {
+    "identity": true,
+    "unchecked_corruption": true
+  },
+  "measured": {
+    "stack": {
+      "mode": 4,
+      "free_words": 0,
+      "guard_changed": 89,
+      "check": 0
+    }
+  },
+  "experiment_verified": true,
+  "result_scope": "Executeddiagnostic;expectedfaultisexperimentresult,notproductFRfailure"
+}

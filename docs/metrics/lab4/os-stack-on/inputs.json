@@ -1,0 +1,44 @@
+{
+  "scenario": "os-stack-on",
+  "rfc2217": 48509,
+  "build": {
+    "returncode": 0,
+    "build_id": "lab4-6d13910bb7d53688-os-stack-on",
+    "utc": "2026-11-15T18:40:29.161573+00:00",
+    "sha256": {
+      "firmware.elf": "8f8716b5aee51638344b0ef53d1a826f8ef04af6f3a87f1a527eecf2bc7e5b3f",
+      "firmware.hex": "07fb8d7e5d1fefacd7258c0ea9f219e3d1e9900e27f1b5ed886ca38b2f6b9f43",
+      "firmware.bin": "7925d4e52e6be8838b55ada7a331078c9dd53c0a865c9a3759f322cff921a5d3",
+      "firmware.map": "b5708c8a6af944f2298b3c08bc2eedbe5a2ab28382e6df771436bba977450971"
+    }
+  },
+  "sha256": {
+    "diagram.json": "1fdf770d6eb0d8b44a3b69557bea23095127db4e2e80db1f91f1973a2f3ddfe2",
+    "firmware.elf": "8f8716b5aee51638344b0ef53d1a826f8ef04af6f3a87f1a527eecf2bc7e5b3f",
+    "firmware.hex": "07fb8d7e5d1fefacd7258c0ea9f219e3d1e9900e27f1b5ed886ca38b2f6b9f43",
+    "firmware.bin": "7925d4e52e6be8838b55ada7a331078c9dd53c0a865c9a3759f322cff921a5d3",
+    "wokwi.toml": "17ece5b30b1563a02e0eb07c760e1b29015a5b77eb3a0a4bc3f1ae341c99f162"
+  },
+  "build_id": "lab4-6d13910bb7d53688-os-stack-on",
+  "expected_clock_hz": 48000000,
+  "expected_baud": 115200,
+  "capture": {
+    "D0": "tick",
+    "D1": "task0",
+    "D2": "task1",
+    "D3": "task2",
+    "D4": "uart_tx",
+    "D5": "uart_rx",
+    "D6": "notify_marker"
+  },
+  "task_tag_names": [
+    "control",
+    "low",
+    "medium",
+    "high",
+    "IDLE",
+    "unused",
+    "worker",
+    "unknown"
+  ]
+}

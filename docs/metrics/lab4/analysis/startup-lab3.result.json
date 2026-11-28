@@ -1,0 +1,298 @@
+{
+  "count": 30,
+  "all_native_verified": true,
+  "method": "PERIOD first_ms decoded from actual native UART/VCD; conservative native SENSOR TX deadline crosscheck in per-run result",
+  "first_ms": {
+    "ntc": {
+      "n": 30,
+      "min": 75,
+      "mean": 75.0,
+      "max": 75
+    },
+    "bmp": {
+      "n": 30,
+      "min": 188,
+      "mean": 188.0,
+      "max": 188
+    },
+    "dht": {
+      "n": 30,
+      "min": 2531,
+      "mean": 2531.0,
+      "max": 2531
+    }
+  },
+  "cases": [
+    {
+      "index": 1,
+      "PERIOD_first_ms": {
+        "ntc": 75,
+        "bmp": 188,
+        "dht": 2531
+      },
+      "source": "stands/lab3-startup30/run-01/raw-uart-vcd.log"
+    },
+    {
+      "index": 2,
+      "PERIOD_first_ms": {
+        "ntc": 75,
+        "bmp": 188,
+        "dht": 2531
+      },
+      "source": "stands/lab3-startup30/run-02/raw-uart-vcd.log"
+    },
+    {
+      "index": 3,
+      "PERIOD_first_ms": {
+        "ntc": 75,
+        "bmp": 188,
+        "dht": 2531
+      },
+      "source": "stands/lab3-startup30/run-03/raw-uart-vcd.log"
+    },
+    {
+      "index": 4,
+      "PERIOD_first_ms": {
+        "ntc": 75,
+        "bmp": 188,
+        "dht": 2531
+      },
+      "source": "stands/lab3-startup30/run-04/raw-uart-vcd.log"
+    },
+    {
+      "index": 5,
+      "PERIOD_first_ms": {
+        "ntc": 75,
+        "bmp": 188,
+        "dht": 2531
+      },
+      "source": "stands/lab3-startup30/run-05/raw-uart-vcd.log"
+    },
+    {
+      "index": 6,
+      "PERIOD_first_ms": {
+        "ntc": 75,
+        "bmp": 188,
+        "dht": 2531
+      },
+      "source": "stands/lab3-startup30/run-06/raw-uart-vcd.log"
+    },
+    {
+      "index": 7,
+      "PERIOD_first_ms": {
+        "ntc": 75,
+        "bmp": 188,
+        "dht": 2531
+      },
+      "source": "stands/lab3-startup30/run-07/raw-uart-vcd.log"
+    },
+    {
+      "index": 8,
+      "PERIOD_first_ms": {
+        "ntc": 75,
+        "bmp": 188,
+        "dht": 2531
+      },
+      "source": "stands/lab3-startup30/run-08/raw-uart-vcd.log"
+    },
+    {
+      "index": 9,
+      "PERIOD_first_ms": {
+        "ntc": 75,
+        "bmp": 188,
+        "dht": 2531
+      },
+      "source": "stands/lab3-startup30/run-09/raw-uart-vcd.log"
+    },
+    {
+      "index": 10,
+      "PERIOD_first_ms": {
+        "ntc": 75,
+        "bmp": 188,
+        "dht": 2531
+      },
+      "source": "stands/lab3-startup30/run-10/raw-uart-vcd.log"
+    },
+    {
+      "index": 11,
+      "PERIOD_first_ms": {
+        "ntc": 75,
+        "bmp": 188,
+        "dht": 2531
+      },
+      "source": "stands/lab3-startup30/run-11/raw-uart-vcd.log"
+    },
+    {
+      "index": 12,
+      "PERIOD_first_ms": {
+        "ntc": 75,
+        "bmp": 188,
+        "dht": 2531
+      },
+      "source": "stands/lab3-startup30/run-12/raw-uart-vcd.log"
+    },
+    {
+      "index": 13,
+      "PERIOD_first_ms": {
+        "ntc": 75,
+        "bmp": 188,
+        "dht": 2531
+      },
+      "source": "stands/lab3-startup30/run-13/raw-uart-vcd.log"
+    },
+    {
+      "index": 14,
+      "PERIOD_first_ms": {
+        "ntc": 75,
+        "bmp": 188,
+        "dht": 2531
+      },
+      "source": "stands/lab3-startup30/run-14/raw-uart-vcd.log"
+    },
+    {
+      "index": 15,
+      "PERIOD_first_ms": {
+        "ntc": 75,
+        "bmp": 188,
+        "dht": 2531
+      },
+      "source": "stands/lab3-startup30/run-15/raw-uart-vcd.log"
+    },
+    {
+      "index": 16,
+      "PERIOD_first_ms": {
+        "ntc": 75,
+        "bmp": 188,
+        "dht": 2531
+      },
+      "source": "stands/lab3-startup30/run-16/raw-uart-vcd.log"
+    },
+    {
+      "index": 17,
+      "PERIOD_first_ms": {
+        "ntc": 75,
+        "bmp": 188,
+        "dht": 2531
+      },
+      "source": "stands/lab3-startup30/run-17/raw-uart-vcd.log"
+    },
+    {
+      "index": 18,
+      "PERIOD_first_ms": {
+        "ntc": 75,
+        "bmp": 188,
+        "dht": 2531
+      },
+      "source": "stands/lab3-startup30/run-18/raw-uart-vcd.log"
+    },
+    {
+      "index": 19,
+      "PERIOD_first_ms": {
+        "ntc": 75,
+        "bmp": 188,
+        "dht": 2531
+      },
+      "source": "stands/lab3-startup30/run-19/raw-uart-vcd.log"
+    },
+    {
+      "index": 20,
+      "PERIOD_first_ms": {
+        "ntc": 75,
+        "bmp": 188,
+        "dht": 2531
+      },
+      "source": "stands/lab3-startup30/run-20/raw-uart-vcd.log"
+    },
+    {
+      "index": 21,
+      "PERIOD_first_ms": {
+        "ntc": 75,
+        "bmp": 188,
+        "dht": 2531
+      },
+      "source": "stands/lab3-startup30/run-21/raw-uart-vcd.log"
+    },
+    {
+      "index": 22,
+      "PERIOD_first_ms": {
+        "ntc": 75,
+        "bmp": 188,
+        "dht": 2531
+      },
+      "source": "stands/lab3-startup30/run-22/raw-uart-vcd.log"
+    },
+    {
+      "index": 23,
+      "PERIOD_first_ms": {
+        "ntc": 75,
+        "bmp": 188,
+        "dht": 2531
+      },
+      "source": "stands/lab3-startup30/run-23/raw-uart-vcd.log"
+    },
+    {
+      "index": 24,
+      "PERIOD_first_ms": {
+        "ntc": 75,
+        "bmp": 188,
+        "dht": 2531
+      },
+      "source": "stands/lab3-startup30/run-24/raw-uart-vcd.log"
+    },
+    {
+      "index": 25,
+      "PERIOD_first_ms": {
+        "ntc": 75,
+        "bmp": 188,
+        "dht": 2531
+      },
+      "source": "stands/lab3-startup30/run-25/raw-uart-vcd.log"
+    },
+    {
+      "index": 26,
+      "PERIOD_first_ms": {
+        "ntc": 75,
+        "bmp": 188,
+        "dht": 2531
+      },
+      "source": "stands/lab3-startup30/run-26/raw-uart-vcd.log"
+    },
+    {
+      "index": 27,
+      "PERIOD_first_ms": {
+        "ntc": 75,
+        "bmp": 188,
+        "dht": 2531
+      },
+      "source": "stands/lab3-startup30/run-27/raw-uart-vcd.log"
+    },
+    {
+      "index": 28,
+      "PERIOD_first_ms": {
+        "ntc": 75,
+        "bmp": 188,
+        "dht": 2531
+      },
+      "source": "stands/lab3-startup30/run-28/raw-uart-vcd.log"
+    },
+    {
+      "index": 29,
+      "PERIOD_first_ms": {
+        "ntc": 75,
+        "bmp": 188,
+        "dht": 2531
+      },
+      "source": "stands/lab3-startup30/run-29/raw-uart-vcd.log"
+    },
+    {
+      "index": 30,
+      "PERIOD_first_ms": {
+        "ntc": 75,
+        "bmp": 188,
+        "dht": 2531
+      },
+      "source": "stands/lab3-startup30/run-30/raw-uart-vcd.log"
+    }
+  ],
+  "native_result": "stands/lab3-startup30/startup30.result.json"
+}

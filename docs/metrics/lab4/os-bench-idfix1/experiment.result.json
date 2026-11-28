@@ -1,0 +1,85 @@
+{
+  "scenario": "os-bench",
+  "ELF_sha256": "02b194ef568577e8b6183c41be0c45747e1d94670ef940bc7dffed6908bc88d9",
+  "capture_valid": true,
+  "checks": {
+    "identity": true,
+    "done": true,
+    "inversion_30_each": true,
+    "starvation_and_recovery": true,
+    "queue_overflow_timeout": true,
+    "context_32": true,
+    "isr_wake_32": true,
+    "native_markers_64": true
+  },
+  "measured": {
+    "inversion_wait_us": {
+      "mutex": {
+        "n": 30,
+        "min": 80430,
+        "mean": 80453.83333333333,
+        "p99": 80486,
+        "max": 80486
+      },
+      "binary": {
+        "n": 30,
+        "min": 230668,
+        "mean": 230696.0,
+        "p99": 230732,
+        "max": 230732
+      }
+    },
+    "starve": {
+      "busy_us": 200000,
+      "low_steps": 0,
+      "low_us": 0,
+      "idle_us": 0,
+      "recovery_steps": 400
+    },
+    "queue": {
+      "produced": 100,
+      "kept": 4,
+      "lost": 96,
+      "timeout": 1,
+      "wait_us": 9712
+    },
+    "context_internal_us": {
+      "n": 32,
+      "min": 126,
+      "mean": 145.46875,
+      "p99": 173,
+      "max": 173
+    },
+    "isr_wake_internal_us": {
+      "n": 32,
+      "min": 146,
+      "mean": 146.0625,
+      "p99": 147,
+      "max": 147
+    },
+    "notify_marker_us": {
+      "n": 32,
+      "min": 124.7,
+      "mean": 144.00078125,
+      "p99": 171.4,
+      "max": 171.4
+    },
+    "isr_entry_to_task_native_us": {
+      "n": 32,
+      "min": 150.0,
+      "mean": 150.015625,
+      "p99": 150.25,
+      "max": 150.25
+    },
+    "tick_native_us": {
+      "n": 112767,
+      "min": 12.525,
+      "mean": 17.096953452694493,
+      "p99": 17.0,
+      "max": 58.25
+    },
+    "method": "PA7 immediately before referenceclock/notify, low after ulTaskNotifyTake; ISR uses priorPC6tickentry. Marker includes instrumentation. UART/internalvalues retained separately."
+  },
+  "experiment_verified": true,
+  "result_scope": "Executeddiagnostic;expectedfaultisexperimentresult,notproductFRfailure"
+}

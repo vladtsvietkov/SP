@@ -1,0 +1,85 @@
+{
+  "native": {
+    "lab3": {
+      "checks": {
+        "open35": true,
+        "recovered35": true,
+        "checkpoint_fields_preserved": true,
+        "retention32": true,
+        "idempotent_media_exact": true,
+        "export_matches": true
+      },
+      "open": {
+        "sector": 2112,
+        "sequence": 364,
+        "id": 35,
+        "start": 6522,
+        "duration": 97000,
+        "peak": 177,
+        "flags": 23,
+        "crc32": "83e9dc63"
+      },
+      "recovered": {
+        "sector": 2052,
+        "sequence": 365,
+        "id": 35,
+        "start": 6522,
+        "duration": 97000,
+        "peak": 177,
+        "flags": 15,
+        "crc32": "9761c634"
+      },
+      "image_sha256": {
+        "open": "ddb8cdffa1737e34cae5d3c798a7c2305565b58fe5e5b5b6205f4ec291f3fbff",
+        "restart": "b9d61c8e0ad512849a8265220b0e160cb8b15e910ee4b4567adc57881214844c",
+        "idempotent": "b9d61c8e0ad512849a8265220b0e160cb8b15e910ee4b4567adc57881214844c"
+      },
+      "actual_stop_vcd_ms": {
+        "open": 104197.2248,
+        "restart": 86616.76555,
+        "idempotent": 108015.27
+      }
+    },
+    "rtos": {
+      "checks": {
+        "open35": true,
+        "recovered35": true,
+        "checkpoint_fields_preserved": true,
+        "retention32": true,
+        "idempotent_media_exact": true,
+        "export_matches": true
+      },
+      "open": {
+        "sector": 2113,
+        "sequence": 369,
+        "id": 35,
+        "start": 6534,
+        "duration": 102000,
+        "peak": 177,
+        "flags": 23,
+        "crc32": "b1dc09b1"
+      },
+      "recovered": {
+        "sector": 2052,
+        "sequence": 370,
+        "id": 35,
+        "start": 6534,
+        "duration": 102000,
+        "peak": 177,
+        "flags": 15,
+        "crc32": "7c6fdfe9"
+      },
+      "image_sha256": {
+        "open": "1957cabc30b76a1bb2d3839f1b78bad476d40a3124db9cf42f3c04c54428319c",
+        "restart": "35884245662a6507427bafecdae798f67494b7b354e648cfbd3b46a1defda2dc",
+        "idempotent": "35884245662a6507427bafecdae798f67494b7b354e648cfbd3b46a1defda2dc"
+      },
+      "actual_stop_vcd_ms": {
+        "open": 108666.5547,
+        "restart": 135741.57015,
+        "idempotent": 64858.8159
+      }
+    }
+  },
+  "scope": "Actual native media/restart plus initialized-SDHC byte-bus power-cut model; host model is functional, not MCU timing or FTL measurement"
+}

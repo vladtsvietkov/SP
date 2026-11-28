@@ -1,0 +1,12 @@
+{
+  "scenario": "os-stack-on",
+  "ELF_sha256": "8f8716b5aee51638344b0ef53d1a826f8ef04af6f3a87f1a527eecf2bc7e5b3f",
+  "capture_valid": true,
+  "checks": {
+    "identity": true,
+    "overflow_hook": true
+  },
+  "measured": {},
+  "experiment_verified": true,
+  "result_scope": "Executeddiagnostic;expectedfaultisexperimentresult,notproductFRfailure"
+}

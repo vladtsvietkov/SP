@@ -1,0 +1,26 @@
+{
+  "scenario": "S2",
+  "minimum_mcu_ms": 3600000,
+  "establishes_hour_S2": true,
+  "valid": true,
+  "valid_capture": true,
+  "checks": {
+    "duration": true,
+    "single_clock_sequence": true,
+    "stable_sensor_and_io_health": true,
+    "identity": true,
+    "capture_complete": true,
+    "export_matches_media": true,
+    "expected_ids": true,
+    "plausible_episodes": true,
+    "memory": true,
+    "final_statistics": true,
+    "task_stacks": true,
+    "kernel_health": true
+  },
+  "elf_sha256": "4cac6368e8e87c76dd10c27d46ba0472ba570a47e11ad01fe54a34218bf65daa",
+  "mcu_elapsed_ms": 3605002,
+  "expected_episodes": 30,
+  "persisted_episodes": 30,
+  "native_vcd_ms": 3648304.7948
+}

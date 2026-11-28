@@ -1,0 +1,54 @@
+python3 tools/check_layers.py
+DewWindow layer dependency check: PASS
+mkdir -p build-tests
+rm -f build-tests/*.gcda build-tests/*.gcno
+cc -std=c11 -Wall -Wextra -Werror --coverage -Ifirmware/Devices -Ifirmware/App firmware/Devices/sensors.c firmware/Devices/sd.c firmware/App/dew.c tests/test_dewwindow.c -lm -o build-tests/test
+./build-tests/test
+DewWindow host: 721 assertions passed
+cc -std=c11 -Wall -Wextra -Werror -Ifirmware/App firmware/App/episode.c firmware/App/journal.c tests/test_lab3.c -o build-tests/test_lab3
+./build-tests/test_lab3
+Risk: exact thresholds, hysteresis restart, uint32 wrap and interrupted duration passed
+Journal: 40 writes, last 32 after reset, 40 torn-write cases and interrupted record passed
+cc -std=c11 -Wall -Wextra -Werror -Ifirmware/Devices -Ifirmware/App firmware/Devices/sd.c firmware/App/journal.c tests/test_storage_powercut.c -o build-tests/test_storage_powercut
+./build-tests/test_storage_powercut
+powercut phase=CMD24 repeat=1 cut_at=6 busy_model=prefix previous9_crc=valid recovered=9..40
+powercut phase=CMD24 repeat=2 cut_at=6 busy_model=prefix previous9_crc=valid recovered=9..40
+powercut phase=CMD24 repeat=3 cut_at=6 busy_model=prefix previous9_crc=valid recovered=9..40
+powercut phase=CMD24 repeat=4 cut_at=6 busy_model=prefix previous9_crc=valid recovered=9..40
+powercut phase=CMD24 repeat=5 cut_at=6 busy_model=prefix previous9_crc=valid recovered=9..40
+powercut phase=CMD24 repeat=6 cut_at=6 busy_model=prefix previous9_crc=valid recovered=9..40
+powercut phase=CMD24 repeat=7 cut_at=6 busy_model=prefix previous9_crc=valid recovered=9..40
+powercut phase=CMD24 repeat=8 cut_at=6 busy_model=prefix previous9_crc=valid recovered=9..40
+powercut phase=CMD24 repeat=9 cut_at=6 busy_model=prefix previous9_crc=valid recovered=9..40
+powercut phase=CMD24 repeat=10 cut_at=6 busy_model=prefix previous9_crc=valid recovered=9..40
+powercut phase=token repeat=1 cut_at=1 busy_model=prefix previous9_crc=valid recovered=9..40
+powercut phase=token repeat=2 cut_at=1 busy_model=prefix previous9_crc=valid recovered=9..40
+powercut phase=token repeat=3 cut_at=1 busy_model=prefix previous9_crc=valid recovered=9..40
+powercut phase=token repeat=4 cut_at=1 busy_model=prefix previous9_crc=valid recovered=9..40
+powercut phase=token repeat=5 cut_at=1 busy_model=prefix previous9_crc=valid recovered=9..40
+powercut phase=token repeat=6 cut_at=1 busy_model=prefix previous9_crc=valid recovered=9..40
+powercut phase=token repeat=7 cut_at=1 busy_model=prefix previous9_crc=valid recovered=9..40
+powercut phase=token repeat=8 cut_at=1 busy_model=prefix previous9_crc=valid recovered=9..40
+powercut phase=token repeat=9 cut_at=1 busy_model=prefix previous9_crc=valid recovered=9..40
+powercut phase=token repeat=10 cut_at=1 busy_model=prefix previous9_crc=valid recovered=9..40
+powercut phase=payload repeat=1 cut_at=1 busy_model=prefix previous9_crc=valid recovered=9..40
+powercut phase=payload repeat=2 cut_at=44 busy_model=prefix previous9_crc=valid recovered=9..40
+powercut phase=payload repeat=3 cut_at=87 busy_model=prefix previous9_crc=valid recovered=9..40
+powercut phase=payload repeat=4 cut_at=130 busy_model=prefix previous9_crc=valid recovered=9..40
+powercut phase=payload repeat=5 cut_at=173 busy_model=prefix previous9_crc=valid recovered=9..40
+powercut phase=payload repeat=6 cut_at=216 busy_model=prefix previous9_crc=valid recovered=9..40
+powercut phase=payload repeat=7 cut_at=259 busy_model=prefix previous9_crc=valid recovered=9..40
+powercut phase=payload repeat=8 cut_at=302 busy_model=prefix previous9_crc=valid recovered=9..40
+powercut phase=payload repeat=9 cut_at=345 busy_model=prefix previous9_crc=valid recovered=9..40
+powercut phase=payload repeat=10 cut_at=388 busy_model=prefix previous9_crc=valid recovered=9..40
+powercut phase=busy repeat=1 cut_at=1 busy_model=rollback previous9_crc=valid recovered=9..40
+powercut phase=busy repeat=2 cut_at=2 busy_model=fully_programmed previous9_crc=valid recovered=10..41
+powercut phase=busy repeat=3 cut_at=3 busy_model=rollback previous9_crc=valid recovered=9..40
+powercut phase=busy repeat=4 cut_at=4 busy_model=fully_programmed previous9_crc=valid recovered=10..41
+powercut phase=busy repeat=5 cut_at=5 busy_model=rollback previous9_crc=valid recovered=9..40
+powercut phase=busy repeat=6 cut_at=6 busy_model=fully_programmed previous9_crc=valid recovered=10..41
+powercut phase=busy repeat=7 cut_at=7 busy_model=rollback previous9_crc=valid recovered=9..40
+powercut phase=busy repeat=8 cut_at=8 busy_model=fully_programmed previous9_crc=valid recovered=10..41
+powercut phase=busy repeat=9 cut_at=9 busy_model=rollback previous9_crc=valid recovered=9..40
+powercut phase=busy repeat=10 cut_at=10 busy_model=fully_programmed previous9_crc=valid recovered=10..41
+Storage powercut: 40 byte-bus cuts, 10 per CMD24/token/payload/busy; previous committed sector survives

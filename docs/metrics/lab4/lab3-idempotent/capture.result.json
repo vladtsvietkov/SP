@@ -1,0 +1,783 @@
+{
+  "vcd_sha256": "4805b2b66ab34cbaa3f23d286b3901f17e209da1cc2319b736ab20a32f302762",
+  "vcd_duration_ms": 108015.27,
+  "measurement_window_ms": [
+    0,
+    11000.0
+  ],
+  "capture_mapping": {
+    "D0": "scl",
+    "D1": "sda",
+    "D2": "uart_tx",
+    "D3": "surface_event",
+    "D4": "ntc_sample",
+    "D5": "risk_led",
+    "D6": "evaluate",
+    "D7": "uart_rx"
+  },
+  "edges": {
+    "scl": 4029,
+    "sda": 1683,
+    "uart_tx": 17126,
+    "surface_event": 1,
+    "ntc_sample": 89,
+    "risk_led": 23,
+    "evaluate": 119,
+    "uart_rx": 50
+  },
+  "adc_us": {
+    "n": 44,
+    "min": 1585.45,
+    "mean": 1587.5522727272728,
+    "p99": 1589.55,
+    "max": 1589.55
+  },
+  "adc_period_us": {
+    "n": 43,
+    "min": 218832.5,
+    "mean": 248753.09069767443,
+    "p99": 303229.475,
+    "max": 303229.475
+  },
+  "adc_to_eval_start_us": {
+    "n": 44,
+    "min": 45.5,
+    "mean": 50.30056818181818,
+    "p99": 54.75,
+    "max": 54.75
+  },
+  "adc_to_eval_end_us": {
+    "n": 44,
+    "min": 247.25,
+    "mean": 2168.872727272727,
+    "p99": 2805.425,
+    "max": 2805.425
+  },
+  "sd_closed_write_us": {
+    "n": 0
+  },
+  "uart_tx_single_bit_us": {
+    "n": 6982,
+    "min": 8.675,
+    "mean": 8.687832999140648,
+    "p99": 8.7,
+    "max": 8.7
+  },
+  "uart_rx_rises_during_write": 0,
+  "surface_to_led_us": {
+    "n": 0
+  },
+  "overlap_surface_to_led_us": {
+    "n": 0
+  },
+  "event_pairs": [],
+  "sd_image": {
+    "sha256": "b9d61c8e0ad512849a8265220b0e160cb8b15e910ee4b4567adc57881214844c",
+    "bytes": 4194304,
+    "valid_slots": [
+      {
+        "sector": 2048,
+        "sequence": 264,
+        "id": 33,
+        "start": 232278,
+        "duration": 6827,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "3ec6aced"
+      },
+      {
+        "sector": 2049,
+        "sequence": 8,
+        "id": 1,
+        "start": 8046,
+        "duration": 7001,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "a8824c99"
+      },
+      {
+        "sector": 2050,
+        "sequence": 266,
+        "id": 34,
+        "start": 239278,
+        "duration": 494,
+        "peak": 177,
+        "flags": 15,
+        "crc32": "2cb40b98"
+      },
+      {
+        "sector": 2051,
+        "sequence": 16,
+        "id": 2,
+        "start": 15279,
+        "duration": 6768,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "3009ad1b"
+      },
+      {
+        "sector": 2052,
+        "sequence": 365,
+        "id": 35,
+        "start": 6522,
+        "duration": 97000,
+        "peak": 177,
+        "flags": 15,
+        "crc32": "9761c634"
+      },
+      {
+        "sector": 2053,
+        "sequence": 24,
+        "id": 3,
+        "start": 22272,
+        "duration": 6776,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "438cc1a9"
+      },
+      {
+        "sector": 2055,
+        "sequence": 32,
+        "id": 4,
+        "start": 29272,
+        "duration": 6776,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "f1700dfd"
+      },
+      {
+        "sector": 2057,
+        "sequence": 40,
+        "id": 5,
+        "start": 36272,
+        "duration": 6776,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "4ce61cb3"
+      },
+      {
+        "sector": 2059,
+        "sequence": 48,
+        "id": 6,
+        "start": 43273,
+        "duration": 6775,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "4e9a70bf"
+      },
+      {
+        "sector": 2061,
+        "sequence": 56,
+        "id": 7,
+        "start": 50281,
+        "duration": 6767,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "7495562d"
+      },
+      {
+        "sector": 2063,
+        "sequence": 64,
+        "id": 8,
+        "start": 57273,
+        "duration": 6775,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "7940e663"
+      },
+      {
+        "sector": 2065,
+        "sequence": 72,
+        "id": 9,
+        "start": 64273,
+        "duration": 6775,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "f442b3a0"
+      },
+      {
+        "sector": 2067,
+        "sequence": 80,
+        "id": 10,
+        "start": 71273,
+        "duration": 6776,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "45d428ec"
+      },
+      {
+        "sector": 2069,
+        "sequence": 88,
+        "id": 11,
+        "start": 78273,
+        "duration": 6776,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "d9ab1756"
+      },
+      {
+        "sector": 2071,
+        "sequence": 96,
+        "id": 12,
+        "start": 85282,
+        "duration": 6767,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "1c02af86"
+      },
+      {
+        "sector": 2073,
+        "sequence": 104,
+        "id": 13,
+        "start": 92274,
+        "duration": 6775,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "d2677b0d"
+      },
+      {
+        "sector": 2075,
+        "sequence": 112,
+        "id": 14,
+        "start": 99275,
+        "duration": 6775,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "727bc02b"
+      },
+      {
+        "sector": 2077,
+        "sequence": 120,
+        "id": 15,
+        "start": 106276,
+        "duration": 6774,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "b475ba5e"
+      },
+      {
+        "sector": 2079,
+        "sequence": 128,
+        "id": 16,
+        "start": 113276,
+        "duration": 6833,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "34cd35dd"
+      },
+      {
+        "sector": 2081,
+        "sequence": 136,
+        "id": 17,
+        "start": 120292,
+        "duration": 6759,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "ef596872"
+      },
+      {
+        "sector": 2083,
+        "sequence": 144,
+        "id": 18,
+        "start": 127277,
+        "duration": 6774,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "d76a8985"
+      },
+      {
+        "sector": 2085,
+        "sequence": 152,
+        "id": 19,
+        "start": 134277,
+        "duration": 6774,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "9065fa7b"
+      },
+      {
+        "sector": 2087,
+        "sequence": 160,
+        "id": 20,
+        "start": 141277,
+        "duration": 6774,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "cfea2e5a"
+      },
+      {
+        "sector": 2089,
+        "sequence": 168,
+        "id": 21,
+        "start": 148277,
+        "duration": 6835,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "6e6a591e"
+      },
+      {
+        "sector": 2091,
+        "sequence": 176,
+        "id": 22,
+        "start": 155285,
+        "duration": 6746,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "4a3715e4"
+      },
+      {
+        "sector": 2093,
+        "sequence": 184,
+        "id": 23,
+        "start": 162278,
+        "duration": 6753,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "7d8cb679"
+      },
+      {
+        "sector": 2095,
+        "sequence": 192,
+        "id": 24,
+        "start": 169277,
+        "duration": 6754,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "84d24175"
+      },
+      {
+        "sector": 2097,
+        "sequence": 200,
+        "id": 25,
+        "start": 176277,
+        "duration": 6754,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "b02bcf5e"
+      },
+      {
+        "sector": 2099,
+        "sequence": 208,
+        "id": 26,
+        "start": 183277,
+        "duration": 6782,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "cf2b316e"
+      },
+      {
+        "sector": 2101,
+        "sequence": 216,
+        "id": 27,
+        "start": 190285,
+        "duration": 6746,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "e584d7e2"
+      },
+      {
+        "sector": 2103,
+        "sequence": 224,
+        "id": 28,
+        "start": 197278,
+        "duration": 6827,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "97051534"
+      },
+      {
+        "sector": 2105,
+        "sequence": 232,
+        "id": 29,
+        "start": 204278,
+        "duration": 6753,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "c0446ca7"
+      },
+      {
+        "sector": 2107,
+        "sequence": 240,
+        "id": 30,
+        "start": 211278,
+        "duration": 6753,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "1ec40e4b"
+      },
+      {
+        "sector": 2109,
+        "sequence": 248,
+        "id": 31,
+        "start": 218277,
+        "duration": 6782,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "5675071f"
+      },
+      {
+        "sector": 2111,
+        "sequence": 256,
+        "id": 32,
+        "start": 225285,
+        "duration": 6820,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "8c86c41b"
+      },
+      {
+        "sector": 2112,
+        "sequence": 364,
+        "id": 35,
+        "start": 6522,
+        "duration": 97000,
+        "peak": 177,
+        "flags": 23,
+        "crc32": "83e9dc63"
+      },
+      {
+        "sector": 2113,
+        "sequence": 363,
+        "id": 35,
+        "start": 6522,
+        "duration": 96000,
+        "peak": 177,
+        "flags": 23,
+        "crc32": "37fcd305"
+      }
+    ],
+    "closed": [
+      {
+        "sector": 2055,
+        "sequence": 32,
+        "id": 4,
+        "start": 29272,
+        "duration": 6776,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "f1700dfd"
+      },
+      {
+        "sector": 2057,
+        "sequence": 40,
+        "id": 5,
+        "start": 36272,
+        "duration": 6776,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "4ce61cb3"
+      },
+      {
+        "sector": 2059,
+        "sequence": 48,
+        "id": 6,
+        "start": 43273,
+        "duration": 6775,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "4e9a70bf"
+      },
+      {
+        "sector": 2061,
+        "sequence": 56,
+        "id": 7,
+        "start": 50281,
+        "duration": 6767,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "7495562d"
+      },
+      {
+        "sector": 2063,
+        "sequence": 64,
+        "id": 8,
+        "start": 57273,
+        "duration": 6775,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "7940e663"
+      },
+      {
+        "sector": 2065,
+        "sequence": 72,
+        "id": 9,
+        "start": 64273,
+        "duration": 6775,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "f442b3a0"
+      },
+      {
+        "sector": 2067,
+        "sequence": 80,
+        "id": 10,
+        "start": 71273,
+        "duration": 6776,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "45d428ec"
+      },
+      {
+        "sector": 2069,
+        "sequence": 88,
+        "id": 11,
+        "start": 78273,
+        "duration": 6776,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "d9ab1756"
+      },
+      {
+        "sector": 2071,
+        "sequence": 96,
+        "id": 12,
+        "start": 85282,
+        "duration": 6767,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "1c02af86"
+      },
+      {
+        "sector": 2073,
+        "sequence": 104,
+        "id": 13,
+        "start": 92274,
+        "duration": 6775,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "d2677b0d"
+      },
+      {
+        "sector": 2075,
+        "sequence": 112,
+        "id": 14,
+        "start": 99275,
+        "duration": 6775,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "727bc02b"
+      },
+      {
+        "sector": 2077,
+        "sequence": 120,
+        "id": 15,
+        "start": 106276,
+        "duration": 6774,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "b475ba5e"
+      },
+      {
+        "sector": 2079,
+        "sequence": 128,
+        "id": 16,
+        "start": 113276,
+        "duration": 6833,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "34cd35dd"
+      },
+      {
+        "sector": 2081,
+        "sequence": 136,
+        "id": 17,
+        "start": 120292,
+        "duration": 6759,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "ef596872"
+      },
+      {
+        "sector": 2083,
+        "sequence": 144,
+        "id": 18,
+        "start": 127277,
+        "duration": 6774,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "d76a8985"
+      },
+      {
+        "sector": 2085,
+        "sequence": 152,
+        "id": 19,
+        "start": 134277,
+        "duration": 6774,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "9065fa7b"
+      },
+      {
+        "sector": 2087,
+        "sequence": 160,
+        "id": 20,
+        "start": 141277,
+        "duration": 6774,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "cfea2e5a"
+      },
+      {
+        "sector": 2089,
+        "sequence": 168,
+        "id": 21,
+        "start": 148277,
+        "duration": 6835,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "6e6a591e"
+      },
+      {
+        "sector": 2091,
+        "sequence": 176,
+        "id": 22,
+        "start": 155285,
+        "duration": 6746,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "4a3715e4"
+      },
+      {
+        "sector": 2093,
+        "sequence": 184,
+        "id": 23,
+        "start": 162278,
+        "duration": 6753,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "7d8cb679"
+      },
+      {
+        "sector": 2095,
+        "sequence": 192,
+        "id": 24,
+        "start": 169277,
+        "duration": 6754,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "84d24175"
+      },
+      {
+        "sector": 2097,
+        "sequence": 200,
+        "id": 25,
+        "start": 176277,
+        "duration": 6754,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "b02bcf5e"
+      },
+      {
+        "sector": 2099,
+        "sequence": 208,
+        "id": 26,
+        "start": 183277,
+        "duration": 6782,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "cf2b316e"
+      },
+      {
+        "sector": 2101,
+        "sequence": 216,
+        "id": 27,
+        "start": 190285,
+        "duration": 6746,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "e584d7e2"
+      },
+      {
+        "sector": 2103,
+        "sequence": 224,
+        "id": 28,
+        "start": 197278,
+        "duration": 6827,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "97051534"
+      },
+      {
+        "sector": 2105,
+        "sequence": 232,
+        "id": 29,
+        "start": 204278,
+        "duration": 6753,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "c0446ca7"
+      },
+      {
+        "sector": 2107,
+        "sequence": 240,
+        "id": 30,
+        "start": 211278,
+        "duration": 6753,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "1ec40e4b"
+      },
+      {
+        "sector": 2109,
+        "sequence": 248,
+        "id": 31,
+        "start": 218277,
+        "duration": 6782,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "5675071f"
+      },
+      {
+        "sector": 2111,
+        "sequence": 256,
+        "id": 32,
+        "start": 225285,
+        "duration": 6820,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "8c86c41b"
+      },
+      {
+        "sector": 2048,
+        "sequence": 264,
+        "id": 33,
+        "start": 232278,
+        "duration": 6827,
+        "peak": 177,
+        "flags": 7,
+        "crc32": "3ec6aced"
+      },
+      {
+        "sector": 2050,
+        "sequence": 266,
+        "id": 34,
+        "start": 239278,
+        "duration": 494,
+        "peak": 177,
+        "flags": 15,
+        "crc32": "2cb40b98"
+      },
+      {
+        "sector": 2052,
+        "sequence": 365,
+        "id": 35,
+        "start": 6522,
+        "duration": 97000,
+        "peak": 177,
+        "flags": 15,
+        "crc32": "9761c634"
+      }
+    ],
+    "latest_open": {
+      "sector": 2112,
+      "sequence": 364,
+      "id": 35,
+      "start": 6522,
+      "duration": 97000,
+      "peak": 177,
+      "flags": 23,
+      "crc32": "83e9dc63"
+    }
+  },
+  "final_export_matches_image": true
+}

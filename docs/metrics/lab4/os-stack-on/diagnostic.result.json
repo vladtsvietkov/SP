@@ -1,0 +1,16 @@
+{
+  "elf_sha256": "8f8716b5aee51638344b0ef53d1a826f8ef04af6f3a87f1a527eecf2bc7e5b3f",
+  "done": false,
+  "fatal": "FATAL stack_overflow worker",
+  "lines": [
+    "BOOT DewWindow diag=3 tick=1000 stack_check=2 id=lab4-6d13910bb7d53688-os-stack-on",
+    "FATAL stack_overflow worker"
+  ],
+  "finished_utc": "2026-11-15T18:52:47.484429+00:00",
+  "expected_build": "lab4-6d13910bb7d53688-os-stack-on",
+  "banners": [
+    "BOOT DewWindow diag=3 tick=1000 stack_check=2 id=lab4-6d13910bb7d53688-os-stack-on"
+  ],
+  "identity_ok": true,
+  "valid_capture": true
+}
