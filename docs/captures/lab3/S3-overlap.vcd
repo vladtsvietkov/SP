@@ -1,0 +1,59 @@
+$version Analysis window; original edges unchanged, see JSON origin $end
+$timescale 1ns $end
+$scope module logic $end
+$var wire 1 C EVENT $end
+$var wire 1 A WRITE $end
+$var wire 1 B SD_CS_N $end
+$var wire 1 D ADC $end
+$var wire 1 F EVAL $end
+$var wire 1 E LED $end
+$upscope $end
+$enddefinitions $end
+#0
+0A
+1B
+0C
+0D
+1E
+0F
+#12876750
+1D
+#14463500
+0D
+#14514500
+1F
+#17236400
+0E
+#17272400
+0F
+#46177250
+1A
+#46931875
+0B
+#50951250
+1C
+#102036300
+1B
+#102141900
+0A
+#153258825
+1F
+#156010775
+0F
+#176124050
+0B
+#229686275
+1B
+#259457550
+1D
+#261166075
+0D
+#261216075
+1F
+#263928025
+1E
+#263962775
+0F
+#273686925
+0B
+#304000000

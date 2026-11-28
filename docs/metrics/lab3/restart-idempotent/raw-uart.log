@@ -1,0 +1,83 @@
+BOOT DewWindow lab3 id=lab3-64b6d7488ee4ba35 ms=1 sysclk=48000000 baud=115200
+CARD ok=1 init_us=7210
+SENSOR ntc ms=76 error=0 duration_us=1629 errors=0
+SENSOR bmp ms=189 error=0 duration_us=107891 errors=0
+LIVE ms=1016 state=0 valid=6 surface=2400 dew=0 margin=0 w=0 pressure=101327 ntc_age=217 bmp_age=827 dht_age=1016 errors=0 ore=0 drop=0 n=1 sd_err=0 lost=0
+CLOCK ms=1016 us=1016128 wraps=1016 clamp=0 stack=464 heap=0 tx_err=0 busy_pm=968
+LIVE ms=2022 state=0 valid=6 surface=2400 dew=0 margin=0 w=0 pressure=101327 ntc_age=217 bmp_age=874 dht_age=2022 errors=0 ore=0 drop=0 n=2 sd_err=0 lost=0
+CLOCK ms=2022 us=2022291 wraps=2022 clamp=0 stack=464 heap=0 tx_err=0 busy_pm=982
+STATE ms=2544 us=2544168 state=1 event=0 valid=7 eval_us=2754 margin=825
+SENSOR dht ms=2555 error=0 duration_us=4988 errors=0
+LIVE ms=3053 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=274 bmp_age=898 dht_age=509 errors=0 ore=0 drop=0 n=3 sd_err=0 lost=0
+CLOCK ms=3053 us=3053302 wraps=3053 clamp=0 stack=464 heap=0 tx_err=0 busy_pm=985
+JOURNAL ready=1 ms=4019 id=35 scan_errors=0
+LIVE ms=4025 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=226 bmp_age=890 dht_age=1481 errors=0 ore=0 drop=0 n=4 sd_err=0 lost=0
+CLOCK ms=4024 us=4024530 wraps=4024 clamp=0 stack=464 heap=0 tx_err=0 busy_pm=988
+LIMITS approach=200 dry=300 risk=0 clear=100 hold_ms=5000 lf_us=4397985 reply_us=302
+LIVE ms=5009 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=237 bmp_age=902 dht_age=3 errors=0 ore=0 drop=0 n=5 sd_err=0 lost=0
+CLOCK ms=5008 us=5008920 wraps=5008 clamp=0 stack=464 heap=0 tx_err=0 busy_pm=817
+LIVE ms=6001 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=229 bmp_age=900 dht_age=995 errors=0 ore=0 drop=0 n=6 sd_err=0 lost=0
+CLOCK ms=6001 us=6001090 wraps=6001 clamp=0 stack=464 heap=0 tx_err=0 busy_pm=698
+LIVE ms=7001 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=229 bmp_age=900 dht_age=1995 errors=0 ore=0 drop=0 n=7 sd_err=0 lost=0
+CLOCK ms=7001 us=7001090 wraps=7001 clamp=0 stack=464 heap=0 tx_err=0 busy_pm=612
+LIVE ms=8001 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=229 bmp_age=900 dht_age=495 errors=0 ore=0 drop=0 n=8 sd_err=0 lost=0
+CLOCK ms=8001 us=8001090 wraps=8001 clamp=0 stack=464 heap=0 tx_err=0 busy_pm=549
+BUILD id=lab3-64b6d7488ee4ba35 lf_us=8208238 reply_us=244
+LIVE ms=9001 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=229 bmp_age=900 dht_age=1495 errors=0 ore=0 drop=0 n=9 sd_err=0 lost=0
+CLOCK ms=9001 us=9001090 wraps=9001 clamp=0 stack=464 heap=0 tx_err=0 busy_pm=499
+ACK stats lf_us=9197998 reply_us=139
+STAT ntc n=37 min=1626 avg=1634 max=1641
+STAT bmp n=10 min=50149 avg=56254 max=107891
+STAT dht n=3 min=4988 avg=4992 max=4995
+STAT eval n=50 min=205 avg=2208 max=10818
+STAT cli n=2 min=6312 avg=7656 max=9001
+STAT sd n=66 min=53808 avg=54190 max=59043
+STAT report n=9 min=26340 avg=27178 max=27531
+STAT loop n=4682 min=172 avg=1960 max=175702
+PERIOD ntc n=36 min_us=218839 max_us=303236 avg_us=248729 late_ms=59 missed=0 first_ms=76 errors=0
+PERIOD bmp n=9 min_us=971337 max_us=1016750 avg_us=996593 late_ms=54 missed=0 first_ms=189 errors=0
+PERIOD dht n=2 min_us=2461908 max_us=2500000 avg_us=2480954 late_ms=38 missed=0 first_ms=2544 errors=0
+STAT eval_latency n=50 min=212 avg=2057 max=2769
+STAT reply_latency n=3 min=139 avg=228 max=302
+STAT commit_latency n=0 min=0 avg=0 max=0
+STAT export_duration n=0 min=0 avg=0 max=0
+LIVE ms=10009 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=237 bmp_age=908 dht_age=3 errors=0 ore=0 drop=0 n=10 sd_err=0 lost=0
+CLOCK ms=10008 us=10008920 wraps=10008 clamp=0 stack=464 heap=0 tx_err=0 busy_pm=469
+ACK mem lf_us=10197845 reply_us=148
+MEM stack=464 reserve=1536 heap=0 rx=1280 journal=1352 export=640
+LIVE ms=11001 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=229 bmp_age=900 dht_age=995 errors=0 ore=0 drop=0 n=11 sd_err=0 lost=0
+CLOCK ms=11001 us=11001090 wraps=11001 clamp=0 stack=464 heap=0 tx_err=0 busy_pm=437
+EPISODES count=32 lf_us=11198126 reply_us=1012
+EP id=4 start=29272 duration=6776 peak=177 flags=7
+EP id=5 start=36272 duration=6776 peak=177 flags=7
+EP id=6 start=43273 duration=6775 peak=177 flags=7
+EP id=7 start=50281 duration=6767 peak=177 flags=7
+EP id=8 start=57273 duration=6775 peak=177 flags=7
+EP id=9 start=64273 duration=6775 peak=177 flags=7
+EP id=10 start=71273 duration=6776 peak=177 flags=7
+EP id=11 start=78273 duration=6776 peak=177 flags=7
+EP id=12 start=85282 duration=6767 peak=177 flags=7
+EP id=13 start=92274 duration=6775 peak=177 flags=7
+EP id=14 start=99275 duration=6775 peak=177 flags=7
+EP id=15 start=106276 duration=6774 peak=177 flags=7
+EP id=16 start=113276 duration=6833 peak=177 flags=7
+EP id=17 start=120292 duration=6759 peak=177 flags=7
+EP id=18 start=127277 duration=6774 peak=177 flags=7
+EP id=19 start=134277 duration=6774 peak=177 flags=7
+EP id=20 start=141277 duration=6774 peak=177 flags=7
+EP id=21 start=148277 duration=6835 peak=177 flags=7
+EP id=22 start=155285 duration=6746 peak=177 flags=7
+EP id=23 start=162278 duration=6753 peak=177 flags=7
+EP id=24 start=169277 duration=6754 peak=177 flags=7
+EP id=25 start=176277 duration=6754 peak=177 flags=7
+EP id=26 start=183277 duration=6782 peak=177 flags=7
+EP id=27 start=190285 duration=6746 peak=177 flags=7
+EP id=28 start=197278 duration=6827 peak=177 flags=7
+EP id=29 start=204278 duration=6753 peak=177 flags=7
+EP id=30 start=211278 duration=6753 peak=177 flags=7
+EP id=31 start=218277 duration=6782 peak=177 flags=7
+EP id=32 start=225285 duration=6820 peak=177 flags=7
+EP id=33 start=232278 duration=6827 peak=177 flags=7
+EP id=34 start=239278 duration=494 peak=177 flags=15
+EP id=35 start=6522 duration=10000 peak=177 flags=15
+END count=32 export_us=199129

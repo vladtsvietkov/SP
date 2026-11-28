@@ -1,0 +1,174 @@
+{
+  "main": {
+    "known_frame_bytes": 456,
+    "chain": [
+      [
+        "main",
+        56
+      ],
+      [
+        "runtime_step",
+        80
+      ],
+      [
+        "sample_bmp",
+        56
+      ],
+      [
+        "bmp_read",
+        48
+      ],
+      [
+        "bmp_init",
+        64
+      ],
+      [
+        "write_reg",
+        8
+      ],
+      [
+        "gpio_i2c_write",
+        32
+      ],
+      [
+        "put",
+        16
+      ],
+      [
+        "clock_high",
+        16
+      ],
+      [
+        "release_pin",
+        40
+      ],
+      [
+        "HAL_GPIO_Init",
+        40
+      ]
+    ]
+  },
+  "USART2_IRQHandler": {
+    "known_frame_bytes": 32,
+    "chain": [
+      [
+        "USART2_IRQHandler",
+        16
+      ],
+      [
+        "now_us",
+        16
+      ],
+      [
+        "__udivsi3",
+        null
+      ],
+      [
+        "__aeabi_idiv0",
+        null
+      ]
+    ]
+  },
+  "SysTick_Handler": {
+    "known_frame_bytes": 8,
+    "chain": [
+      [
+        "SysTick_Handler",
+        8
+      ],
+      [
+        "HAL_IncTick",
+        0
+      ]
+    ]
+  },
+  "partial_nested_estimate_bytes": 560,
+  "exception_frame_bytes_each": 32,
+  "scope": "Known .su frames in linked call graph plus two hardware frames, with registered IO callbacks supplied. Library/assembler frames without .su are not counted. Runtime stack painting measures the tested workload.",
+  "allocations_bytes": {
+    "board.o": {
+      "text": 448,
+      "bss": 200
+    },
+    "dew.o": {
+      "text": 498
+    },
+    "episode.o": {
+      "text": 216
+    },
+    "gpio_i2c.o": {
+      "text": 646
+    },
+    "journal.o": {
+      "text": 1108
+    },
+    "main.o": {
+      "text": 326,
+      "bss": 144
+    },
+    "runtime.o": {
+      "text": 4878,
+      "rodata": 1714,
+      "bss": 4587
+    },
+    "sampling.o": {
+      "text": 606,
+      "rodata": 16,
+      "data": 20,
+      "bss": 68
+    },
+    "sd.o": {
+      "text": 684
+    },
+    "sensors.o": {
+      "text": 1134
+    },
+    "startup_stm32c031xx.o": {
+      "text": 82
+    },
+    "stm32c0xx_hal.o": {
+      "text": 176,
+      "data": 8,
+      "bss": 4
+    },
+    "stm32c0xx_hal_adc.o": {
+      "text": 1908
+    },
+    "stm32c0xx_hal_adc_ex.o": {
+      "text": 284
+    },
+    "stm32c0xx_hal_cortex.o": {
+      "text": 160
+    },
+    "stm32c0xx_hal_gpio.o": {
+      "text": 440
+    },
+    "stm32c0xx_hal_msp.o": {
+      "text": 140
+    },
+    "stm32c0xx_hal_rcc.o": {
+      "text": 1128
+    },
+    "stm32c0xx_hal_spi.o": {
+      "text": 1308
+    },
+    "stm32c0xx_hal_uart.o": {
+      "text": 1240,
+      "rodata": 27
+    },
+    "stm32c0xx_it.o": {
+      "text": 28
+    },
+    "system_stm32c0xx.o": {
+      "text": 16,
+      "rodata": 96,
+      "data": 4
+    },
+    "toolchain libraries": {
+      "text": 7552,
+      "rodata": 149,
+      "data": 80,
+      "bss": 344
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "commit": "8e151da0b171c3ec70b3601d5bf76a73f7264926",
+  "build_id": "lab3-64b6d7488ee4ba35",
+  "sha256": {
+    "elf": "c13bbdf7ec8b076911101e758b7ba38167c3c1c3a2c8b9c6ca5dec5ca7b86dab",
+    "hex": "7826a15b67de6b1da9c61d26476cc94ad92b3f3c3e38dbec847a68181a910da5",
+    "bin": "4b42989f165db4de5337202486db9783817c5d7be5e069d02370412d1dee327f"
+  },
+  "archive": "dd15d4afa183f1d4388d0b3f872b0cac89a3666ae4fc06af6a8ad34934f98854",
+  "files": 155
+}

@@ -1,0 +1,16 @@
+[wokwi]
+version = 1
+firmware = 'firmware.hex'
+elf = 'firmware.elf'
+vcdFile = 'raw.vcd'
+rfc2217ServerPort = 4459
+
+[[sdcard]]
+part = 'storage'
+image = 'journal.img'
+size = '4M'
+writeback = true
+
+[[chip]]
+name = 'dew-stimulus'
+binary = 'dew-stimulus.chip.wasm'

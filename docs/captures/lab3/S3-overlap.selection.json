@@ -1,0 +1,10 @@
+{
+  "input_sha256": "af5da80f4c31a86bb3240df86ae9933317ee3c8d008fd2e416cc06daa5214bf8",
+  "origin_ms": 197016,
+  "window_ms": 304,
+  "event_relative_ms": 50.951250000012806,
+  "led_relative_ms": 263.92802500000107,
+  "latency_us_native": 212976.775,
+  "display_sample_hz": 1000000,
+  "sigrok_sha256": "eab26a7ec73bd48dca5bd5825db008363dd54a88aa58c2749b16e2d26ccf62f8"
+}

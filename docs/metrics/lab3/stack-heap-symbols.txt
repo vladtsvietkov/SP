@@ -1,0 +1,2 @@
+00000600 A _Min_Stack_Size
+20003000 R _estack

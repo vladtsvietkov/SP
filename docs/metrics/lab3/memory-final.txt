@@ -1,0 +1,51 @@
+firmware/build/firmware.elf  :
+section               size        addr
+.isr_vector            192   134217728
+.text                25044   134217920
+.rodata               1148   134242964
+.ARM                     8   134244112
+.init_array              4   134244120
+.fini_array              4   134244124
+.data                  112   536870912
+.bss                  5352   536871024
+._user_heap_stack     1536   536876376
+.ARM.attributes         40           0
+.comment                38           0
+.debug_info         128096           0
+.debug_abbrev        24132           0
+.debug_loc           58238           0
+.debug_aranges        4272           0
+.debug_ranges         5928           0
+.debug_line          86342           0
+.debug_str           20916           0
+.debug_frame          9792           0
+.debug_loclists      16158           0
+.debug_line_str        312           0
+.debug_rnglists       1617           0
+Total               389281
+
+
+080059fc 00000164 T HAL_RCC_ClockConfig
+08005b88 00000174 T HAL_GPIO_Init
+20000a64 00000180 b output
+08005d40 00000184 T UART_SetConfig
+08000bd0 00000198 T __udivmoddi4
+08004470 0000019c T board_init
+0800233c 000001b0 t evaluate
+08003d64 000001e0 T dew_compute
+08001c5c 000001e2 T __divdi3
+080037d4 00000210 T bmp_compensate
+080010e4 00000224 T __aeabi_fdiv
+08000678 00000244 T __ieee754_expf
+08004950 00000248 T HAL_ADC_ConfigChannel
+0800463c 0000024c T HAL_ADC_Init
+0800518c 00000254 T HAL_SPI_TransmitReceive
+0800147c 00000280 T __aeabi_fmul
+200007c0 00000280 b export_copy
+080003ec 0000028c T __ieee754_logf
+08005720 00000294 T HAL_RCC_OscConfig
+08000da4 00000340 T __aeabi_fadd
+080016fc 0000038c T __aeabi_fsub
+20000c24 00000400 b rx_lf
+200001f0 00000548 b disk
+0800268c 00000ac4 T runtime_step
