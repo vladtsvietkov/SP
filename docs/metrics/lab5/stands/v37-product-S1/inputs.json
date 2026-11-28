@@ -1,0 +1,28 @@
+{
+  "scenario": "S1",
+  "board": "Nucleo-C031C6/48MHz",
+  "capture": {
+    "D0": "closed_write",
+    "D1": "sd_cs",
+    "D2": "uart_rx",
+    "D3": "surface_event",
+    "D4": "ntc_sample",
+    "D5": "risk_led",
+    "D6": "evaluate",
+    "D7": "uart_tx"
+  },
+  "duration_ms": 304000,
+  "initial_image_zero": true,
+  "expected_baud": 115200,
+  "elf_sha256": "ae996a97ba3886e4e8f5c5ea5f3c429b7c6a94e0838c377a257f8446c31baa7a",
+  "input_files": {
+    "diagram.json": "docs/metrics/lab5/stands/v37-product-S1/diagram.json",
+    "dew-stimulus.chip.json": "docs/metrics/lab5/stands/v37-product-S1/dew-stimulus.chip.json",
+    "dew-stimulus.chip.wasm": "docs/metrics/lab5/stands/v37-product-S1/dew-stimulus.chip.wasm",
+    "journal.initial.img": "docs/metrics/lab5/stands/v37-product-S1/journal.initial.img.gz",
+    "journal.img": "docs/metrics/lab5/stands/v37-product-S1/journal.img.gz",
+    "raw-uart.log": "docs/metrics/lab5/stands/v37-product-S1/raw-uart.log",
+    "native-uart.log": "docs/metrics/lab5/stands/v37-product-S1/native-uart.log",
+    "raw.vcd": "docs/captures/lab5/v37-product-S1.vcd.gz"
+  }
+}

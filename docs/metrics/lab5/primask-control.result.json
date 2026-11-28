@@ -1,0 +1,39 @@
+{
+  "board": "STM32C031C6, Nucleo-C031C6",
+  "core_hz": 48000000,
+  "wokwi": "4.1.0",
+  "date": "2026-11-26",
+  "hardware_exception": "ADC1 IRQ12 (IPSR=28), configurable priority 3",
+  "nominal_reference": "full-v37-staged-sd-nominal",
+  "diagnostic_build": "builds/primask-control-v1",
+  "source_archive_sha256": "87fc222911cadd1ab90843476d86a6b40a4f5cc9b87a3d545831d533fd08d4f2",
+  "stand": "stands/masked-adc-control",
+  "hashes": {
+    "raw.vcd": "6796b94633796c96c35237a3e131799f3cd5a34bcbf4e2c3420d091f2a8d30f5",
+    "raw-uart.log": "b45986bc558fdf53e8eb38d425c2305394f5103a4e6391f955ff098a1d6ebfeb",
+    "native-uart.log": "b45986bc558fdf53e8eb38d425c2305394f5103a4e6391f955ff098a1d6ebfeb",
+    "firmware.elf": "b5833b5fd7bef7dc95109ef31cb7dbe8d582fed02708bc100de4c78aa29def20",
+    "firmware.hex": "8977b6162f1dbd00a39026aa88c1ea7da85f396b64563a9d5525e9fde4f75b8b",
+    "diagram.json": "d5403ceab61daffe7bbfdbdfa0ccc770195ca9792ed161244e3206339414b6ee"
+  },
+  "unmasked_positive_controls": 30,
+  "masked_activations": 30,
+  "pin_activations_inside_window": 30,
+  "pulse_width_us": {
+    "n": 30,
+    "min": 1010.875,
+    "mean": 1012.0616666666666,
+    "p99": 1014.625,
+    "max": 1014.625
+  },
+  "gate_to_isr_us": {
+    "n": 30,
+    "min": 5.0,
+    "mean": 5.0,
+    "p99": 5.0,
+    "max": 5.0
+  },
+  "observed": "All 30 separately pended ADC interrupts dispatched within the CPSID window with handler entry PRIMASK=1. Both native pins and UART agree. Positive controls also dispatched.",
+  "scope": "Software-pended ADC1 vector before RTOS startup. The product has separate qf_mem:342 failures. This probe shows that this simulated configuration cannot validate PRIMASK-based mutual exclusion; the cause of the original pool corruption is unproven.",
+  "result": "environment-limited"
+}

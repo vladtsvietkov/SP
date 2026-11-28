@@ -1,12 +1,16 @@
 [wokwi]
 version = 1
-firmware = 'firmware/build-product-1000/firmware.hex'
-elf = 'firmware/build-product-1000/firmware.elf'
+firmware = 'docs/firmware/lab5/v37/firmware.hex'
+elf = 'docs/firmware/lab5/v37/firmware.elf'
 vcdFile = 'wokwi.vcd'
-rfc2217ServerPort = 48509
+rfc2217ServerPort = 48536
 
 [[sdcard]]
 part = 'storage'
-image = 'media/dew-lab4-demo.img'
+image = 'media/dew-demo.img'
 size = '4M'
 writeback = true
+
+[[chip]]
+name = 'dew-stimulus'
+binary = 'sim/chips/s3.chip.wasm'

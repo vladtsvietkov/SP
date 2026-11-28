@@ -1,0 +1,28 @@
+{
+  "scenario": "PRIMASK ADC NVIC control",
+  "board": "Nucleo-C031C6/48MHz",
+  "capture": {
+    "D0": "masked_window",
+    "D1": "sd_cs",
+    "D2": "uart_rx",
+    "D3": "surface",
+    "D4": "adc_unused",
+    "D5": "led",
+    "D6": "ADC_ISR",
+    "D7": "uart_tx"
+  },
+  "duration_ms": 1000,
+  "initial_image_zero": true,
+  "expected_baud": 115200,
+  "elf_sha256": "b5833b5fd7bef7dc95109ef31cb7dbe8d582fed02708bc100de4c78aa29def20",
+  "input_files": {
+    "diagram.json": "docs/metrics/lab5/stands/masked-adc-control/diagram.json",
+    "dew-stimulus.chip.json": "docs/metrics/lab5/stands/masked-adc-control/dew-stimulus.chip.json",
+    "dew-stimulus.chip.wasm": "docs/metrics/lab5/stands/masked-adc-control/dew-stimulus.chip.wasm",
+    "journal.initial.img": "docs/metrics/lab5/stands/masked-adc-control/journal.initial.img.gz",
+    "journal.img": "docs/metrics/lab5/stands/masked-adc-control/journal.img.gz",
+    "raw-uart.log": "docs/metrics/lab5/stands/masked-adc-control/raw-uart.log",
+    "native-uart.log": "docs/metrics/lab5/stands/masked-adc-control/native-uart.log",
+    "raw.vcd": "docs/captures/lab5/masked-adc-control.vcd.gz"
+  }
+}

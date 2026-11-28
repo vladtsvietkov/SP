@@ -1,0 +1,27 @@
+{
+  "scenario": "QP-02 Logger: first closed SD record, 45 ms modeled busy interval",
+  "board": "Nucleo-C031C6/48MHz",
+  "capture": {
+    "D0": "closed-write",
+    "D1": "SD-CS",
+    "D2": "UART-RX",
+    "D3": "surface-event",
+    "D4": "ADC marker",
+    "D5": "LED",
+    "D6": "modeled hold marker",
+    "D7": "UART-TX"
+  },
+  "duration_ms": 26000,
+  "initial_image_zero": true,
+  "elf_sha256": "e0ba50e2f5a527dd6437ece7342ddff91c6906b59b2c08e94728f9d78318157b",
+  "input_files": {
+    "diagram.json": "docs/metrics/lab5/stands/v31-qp02-logger-block/diagram.json",
+    "dew-stimulus.chip.json": "docs/metrics/lab5/stands/v31-qp02-logger-block/dew-stimulus.chip.json",
+    "dew-stimulus.chip.wasm": "docs/metrics/lab5/stands/v31-qp02-logger-block/dew-stimulus.chip.wasm",
+    "journal.initial.img": "docs/metrics/lab5/stands/v31-qp02-logger-block/journal.initial.img.gz",
+    "journal.img": "docs/metrics/lab5/stands/v31-qp02-logger-block/journal.img.gz",
+    "raw-uart.log": "docs/metrics/lab5/stands/v31-qp02-logger-block/raw-uart.log",
+    "native-uart.log": "docs/metrics/lab5/stands/v31-qp02-logger-block/native-uart.log",
+    "raw.vcd": "docs/captures/lab5/v31-qp02-logger-block.vcd.gz"
+  }
+}

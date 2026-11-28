@@ -1,0 +1,32 @@
+BOOT DewWindow mask-test id=lab5-f36f9c6836261f67 baud=115200
+MASK round=1 control=1 mask=1 during=1 pending=0 total=1 entrymask=1 ipsr=28
+MASK round=2 control=1 mask=1 during=1 pending=0 total=1 entrymask=1 ipsr=28
+MASK round=3 control=1 mask=1 during=1 pending=0 total=1 entrymask=1 ipsr=28
+MASK round=4 control=1 mask=1 during=1 pending=0 total=1 entrymask=1 ipsr=28
+MASK round=5 control=1 mask=1 during=1 pending=0 total=1 entrymask=1 ipsr=28
+MASK round=6 control=1 mask=1 during=1 pending=0 total=1 entrymask=1 ipsr=28
+MASK round=7 control=1 mask=1 during=1 pending=0 total=1 entrymask=1 ipsr=28
+MASK round=8 control=1 mask=1 during=1 pending=0 total=1 entrymask=1 ipsr=28
+MASK round=9 control=1 mask=1 during=1 pending=0 total=1 entrymask=1 ipsr=28
+MASK round=10 control=1 mask=1 during=1 pending=0 total=1 entrymask=1 ipsr=28
+MASK round=11 control=1 mask=1 during=1 pending=0 total=1 entrymask=1 ipsr=28
+MASK round=12 control=1 mask=1 during=1 pending=0 total=1 entrymask=1 ipsr=28
+MASK round=13 control=1 mask=1 during=1 pending=0 total=1 entrymask=1 ipsr=28
+MASK round=14 control=1 mask=1 during=1 pending=0 total=1 entrymask=1 ipsr=28
+MASK round=15 control=1 mask=1 during=1 pending=0 total=1 entrymask=1 ipsr=28
+MASK round=16 control=1 mask=1 during=1 pending=0 total=1 entrymask=1 ipsr=28
+MASK round=17 control=1 mask=1 during=1 pending=0 total=1 entrymask=1 ipsr=28
+MASK round=18 control=1 mask=1 during=1 pending=0 total=1 entrymask=1 ipsr=28
+MASK round=19 control=1 mask=1 during=1 pending=0 total=1 entrymask=1 ipsr=28
+MASK round=20 control=1 mask=1 during=1 pending=0 total=1 entrymask=1 ipsr=28
+MASK round=21 control=1 mask=1 during=1 pending=0 total=1 entrymask=1 ipsr=28
+MASK round=22 control=1 mask=1 during=1 pending=0 total=1 entrymask=1 ipsr=28
+MASK round=23 control=1 mask=1 during=1 pending=0 total=1 entrymask=1 ipsr=28
+MASK round=24 control=1 mask=1 during=1 pending=0 total=1 entrymask=1 ipsr=28
+MASK round=25 control=1 mask=1 during=1 pending=0 total=1 entrymask=1 ipsr=28
+MASK round=26 control=1 mask=1 during=1 pending=0 total=1 entrymask=1 ipsr=28
+MASK round=27 control=1 mask=1 during=1 pending=0 total=1 entrymask=1 ipsr=28
+MASK round=28 control=1 mask=1 during=1 pending=0 total=1 entrymask=1 ipsr=28
+MASK round=29 control=1 mask=1 during=1 pending=0 total=1 entrymask=1 ipsr=28
+MASK round=30 control=1 mask=1 during=1 pending=0 total=1 entrymask=1 ipsr=28
+DONE primask test

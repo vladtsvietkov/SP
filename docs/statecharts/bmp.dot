@@ -1,0 +1,5 @@
+digraph G {
+graph [bgcolor="white",pad="0.04",nodesep="0.27",ranksep="0.33"]; node [shape=box,style="rounded",fontname="Helvetica",fontsize=12,margin="0.09,0.05"]; edge [fontname="Helvetica",fontsize=10,arrowsize=.7];
+subgraph cluster_sensor {label="sensor"; fontname="Helvetica"; idle; transfer; converting; fault; }
+init [label="",shape=point]; init->idle; idle->transfer [label="SAMPLE"]; transfer->converting [label="I2C_DONE: команда"]; converting->transfer [label="BMP_WAKE: читання"]; transfer->idle [label="I2C_DONE: результат,\nпомилка ID / даних"]; transfer->fault [label="I2C_DONE: помилка шини\nабо BMP_WAKE: тайм-аут"]; fault->transfer [label="SAMPLE: SDA і SCL у HIGH"]; cmd [shape=plaintext,label="sensor: UART_LINE"]; cmd->idle [label="поза fault"];
+}

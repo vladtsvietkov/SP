@@ -1,0 +1,4548 @@
+{
+  "status": "verified",
+  "scope": "Isolated priority inversion with emulated 80 ms program-busy interval and GPIO bus transfers. No product S3 or persistent write is exercised.",
+  "simulator": "Wokwi 4.1.0",
+  "board": "Nucleo-C031C6 @ 48 MHz",
+  "tick_hz": 1000,
+  "source_builds": [
+    "builds/qp01-inversion-v3/result.json",
+    "builds/qp01-inversion-v3-rebuild/result.json"
+  ],
+  "source_sha256": "c2474297b02a4bdcd480e0367a183412439e5f4c616575cbdba9c46e05dc01a8",
+  "burst_period_us": 20000,
+  "rounds_per_variant": 30,
+  "reads_per_round": 7,
+  "medium_iterations_per_round": 50000,
+  "ao": {
+    "stand": "stands/inversion-qp01-event",
+    "boot": "BOOT DewWindow lab5 id=lab5-c2474297b02a4bdc QP/C8.1.6 FreeRTOS11.1.0 qp01 tick=1000",
+    "boot_in_rfc2217": true,
+    "end_vcd_ms": 16724.86495,
+    "metrics": {
+      "bus_wait_us": {
+        "n": 210,
+        "min": 149.25,
+        "median": 150.5,
+        "max": 151.75
+      },
+      "launch_delay_us": {
+        "n": 210,
+        "min": 155.75,
+        "median": 161.25,
+        "max": 164.5
+      },
+      "absolute_launch_interval_jitter_us": {
+        "n": 180,
+        "min": 0.0750000000007276,
+        "median": 2.087499999999636,
+        "max": 11.075000000000728
+      },
+      "owner_queue_peak": 1,
+      "reads_during_busy": 120,
+      "missed_samples": 0,
+      "service_over_period": 0
+    },
+    "rounds": [
+      {
+        "round": 1,
+        "mcu": {
+          "n": 1,
+          "qpeak": 1,
+          "ownerq": 1,
+          "drop": 0,
+          "logger_prio": 1,
+          "log0": 800252,
+          "log1": 880171,
+          "med0": 810099,
+          "med1": 933129,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          803641900,
+          803668650
+        ],
+        "reads_during_busy": 4,
+        "medium_start_vcd_ns": null,
+        "medium_end_vcd_ns": 936543375,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 808631800,
+            "grant_vcd_ns": 808782050,
+            "launch_delay_us": 164.5,
+            "bus_wait_us": 150.25
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 828629875,
+            "grant_vcd_ns": 828780125,
+            "launch_delay_us": 162.75,
+            "bus_wait_us": 150.25
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 848638200,
+            "grant_vcd_ns": 848788700,
+            "launch_delay_us": 162.75,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 868637550,
+            "grant_vcd_ns": 868788550,
+            "launch_delay_us": 162.5,
+            "bus_wait_us": 151.0
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 888630875,
+            "grant_vcd_ns": 888781125,
+            "launch_delay_us": 156.25,
+            "bus_wait_us": 150.25
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 908630200,
+            "grant_vcd_ns": 908780950,
+            "launch_delay_us": 156.0,
+            "bus_wait_us": 150.75
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 928630800,
+            "grant_vcd_ns": 928780550,
+            "launch_delay_us": 156.0,
+            "bus_wait_us": 149.75
+          }
+        ]
+      },
+      {
+        "round": 2,
+        "mcu": {
+          "n": 2,
+          "qpeak": 1,
+          "ownerq": 1,
+          "drop": 0,
+          "logger_prio": 1,
+          "log0": 1300250,
+          "log1": 1380170,
+          "med0": 1310099,
+          "med1": 1433096,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          1303629975,
+          1303656725
+        ],
+        "reads_during_busy": 4,
+        "medium_start_vcd_ns": 1313526775,
+        "medium_end_vcd_ns": 1436500200,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 1308621375,
+            "grant_vcd_ns": 1308772125,
+            "launch_delay_us": 164.0,
+            "bus_wait_us": 150.75
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 1328619200,
+            "grant_vcd_ns": 1328768950,
+            "launch_delay_us": 163.25,
+            "bus_wait_us": 149.75
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 1348627300,
+            "grant_vcd_ns": 1348777550,
+            "launch_delay_us": 162.0,
+            "bus_wait_us": 150.25
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 1368625375,
+            "grant_vcd_ns": 1368775375,
+            "launch_delay_us": 161.75,
+            "bus_wait_us": 150.0
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 1388620200,
+            "grant_vcd_ns": 1388770950,
+            "launch_delay_us": 155.75,
+            "bus_wait_us": 150.75
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 1408620800,
+            "grant_vcd_ns": 1408770550,
+            "launch_delay_us": 158.0,
+            "bus_wait_us": 149.75
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 1428621125,
+            "grant_vcd_ns": 1428770875,
+            "launch_delay_us": 156.5,
+            "bus_wait_us": 149.75
+          }
+        ]
+      },
+      {
+        "round": 3,
+        "mcu": {
+          "n": 3,
+          "qpeak": 1,
+          "ownerq": 1,
+          "drop": 0,
+          "logger_prio": 1,
+          "log0": 1800259,
+          "log1": 1880176,
+          "med0": 1810104,
+          "med1": 1933651,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          1803628575,
+          1803655325
+        ],
+        "reads_during_busy": 4,
+        "medium_start_vcd_ns": 1813521100,
+        "medium_end_vcd_ns": 1937044800,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 1808612450,
+            "grant_vcd_ns": 1808761950,
+            "launch_delay_us": 161.25,
+            "bus_wait_us": 149.5
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 1828613050,
+            "grant_vcd_ns": 1828762800,
+            "launch_delay_us": 162.25,
+            "bus_wait_us": 149.75
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 1848621125,
+            "grant_vcd_ns": 1848771625,
+            "launch_delay_us": 163.25,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 1868618700,
+            "grant_vcd_ns": 1868769200,
+            "launch_delay_us": 161.25,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 1888613800,
+            "grant_vcd_ns": 1888764300,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 1908613125,
+            "grant_vcd_ns": 1908763375,
+            "launch_delay_us": 156.5,
+            "bus_wait_us": 150.25
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 1928613700,
+            "grant_vcd_ns": 1928763700,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 150.0
+          }
+        ]
+      },
+      {
+        "round": 4,
+        "mcu": {
+          "n": 4,
+          "qpeak": 1,
+          "ownerq": 1,
+          "drop": 0,
+          "logger_prio": 1,
+          "log0": 2300259,
+          "log1": 2380175,
+          "med0": 2310103,
+          "med1": 2433620,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          2303617650,
+          2303644400
+        ],
+        "reads_during_busy": 4,
+        "medium_start_vcd_ns": 2313510700,
+        "medium_end_vcd_ns": 2437002875,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 2308602800,
+            "grant_vcd_ns": 2308752550,
+            "launch_delay_us": 161.75,
+            "bus_wait_us": 149.75
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 2328600625,
+            "grant_vcd_ns": 2328750875,
+            "launch_delay_us": 161.25,
+            "bus_wait_us": 150.25
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 2348610450,
+            "grant_vcd_ns": 2348760700,
+            "launch_delay_us": 162.75,
+            "bus_wait_us": 150.25
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 2368608550,
+            "grant_vcd_ns": 2368759050,
+            "launch_delay_us": 162.25,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 2388603375,
+            "grant_vcd_ns": 2388753625,
+            "launch_delay_us": 156.5,
+            "bus_wait_us": 150.25
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 2408601950,
+            "grant_vcd_ns": 2408751950,
+            "launch_delay_us": 156.5,
+            "bus_wait_us": 150.0
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 2428603300,
+            "grant_vcd_ns": 2428753800,
+            "launch_delay_us": 156.25,
+            "bus_wait_us": 150.5
+          }
+        ]
+      },
+      {
+        "round": 5,
+        "mcu": {
+          "n": 5,
+          "qpeak": 1,
+          "ownerq": 1,
+          "drop": 0,
+          "logger_prio": 1,
+          "log0": 2800259,
+          "log1": 2880175,
+          "med0": 2810104,
+          "med1": 2933649,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          2803607725,
+          2803634475
+        ],
+        "reads_during_busy": 4,
+        "medium_start_vcd_ns": 2813500275,
+        "medium_end_vcd_ns": 2937021700,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 2808591625,
+            "grant_vcd_ns": 2808741125,
+            "launch_delay_us": 161.25,
+            "bus_wait_us": 149.5
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 2828590700,
+            "grant_vcd_ns": 2828740700,
+            "launch_delay_us": 160.75,
+            "bus_wait_us": 150.0
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 2848598550,
+            "grant_vcd_ns": 2848749050,
+            "launch_delay_us": 161.5,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 2868598625,
+            "grant_vcd_ns": 2868749375,
+            "launch_delay_us": 162.0,
+            "bus_wait_us": 150.75
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 2888593300,
+            "grant_vcd_ns": 2888743050,
+            "launch_delay_us": 157.25,
+            "bus_wait_us": 149.75
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 2908592300,
+            "grant_vcd_ns": 2908742550,
+            "launch_delay_us": 156.5,
+            "bus_wait_us": 150.25
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 2928592875,
+            "grant_vcd_ns": 2928742875,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 150.0
+          }
+        ]
+      },
+      {
+        "round": 6,
+        "mcu": {
+          "n": 6,
+          "qpeak": 1,
+          "ownerq": 1,
+          "drop": 0,
+          "logger_prio": 1,
+          "log0": 3300259,
+          "log1": 3380175,
+          "med0": 3310103,
+          "med1": 3433619,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          3303596800,
+          3303623550
+        ],
+        "reads_during_busy": 4,
+        "medium_start_vcd_ns": 3313489850,
+        "medium_end_vcd_ns": 3436981300,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 3308581950,
+            "grant_vcd_ns": 3308731700,
+            "launch_delay_us": 161.75,
+            "bus_wait_us": 149.75
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 3328579800,
+            "grant_vcd_ns": 3328730050,
+            "launch_delay_us": 161.25,
+            "bus_wait_us": 150.25
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 3348588125,
+            "grant_vcd_ns": 3348739125,
+            "launch_delay_us": 161.25,
+            "bus_wait_us": 151.0
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 3368587200,
+            "grant_vcd_ns": 3368737450,
+            "launch_delay_us": 161.75,
+            "bus_wait_us": 150.25
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 3388583050,
+            "grant_vcd_ns": 3388733550,
+            "launch_delay_us": 157.0,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 3408581625,
+            "grant_vcd_ns": 3408731375,
+            "launch_delay_us": 157.0,
+            "bus_wait_us": 149.75
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 3428582450,
+            "grant_vcd_ns": 3428732950,
+            "launch_delay_us": 156.25,
+            "bus_wait_us": 150.5
+          }
+        ]
+      },
+      {
+        "round": 7,
+        "mcu": {
+          "n": 7,
+          "qpeak": 1,
+          "ownerq": 1,
+          "drop": 0,
+          "logger_prio": 1,
+          "log0": 3800260,
+          "log1": 3880175,
+          "med0": 3810104,
+          "med1": 3933710,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          3803587900,
+          3803614650
+        ],
+        "reads_during_busy": 4,
+        "medium_start_vcd_ns": 3813479925,
+        "medium_end_vcd_ns": 3937062050,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 3808572050,
+            "grant_vcd_ns": 3808722800,
+            "launch_delay_us": 162.0,
+            "bus_wait_us": 150.75
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 3828571125,
+            "grant_vcd_ns": 3828721375,
+            "launch_delay_us": 161.5,
+            "bus_wait_us": 150.25
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 3848577950,
+            "grant_vcd_ns": 3848727950,
+            "launch_delay_us": 161.5,
+            "bus_wait_us": 150.0
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 3868577550,
+            "grant_vcd_ns": 3868728050,
+            "launch_delay_us": 161.25,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 3888572375,
+            "grant_vcd_ns": 3888722125,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 149.75
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 3908572450,
+            "grant_vcd_ns": 3908722950,
+            "launch_delay_us": 157.0,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 3928572800,
+            "grant_vcd_ns": 3928722550,
+            "launch_delay_us": 157.0,
+            "bus_wait_us": 149.75
+          }
+        ]
+      },
+      {
+        "round": 8,
+        "mcu": {
+          "n": 8,
+          "qpeak": 1,
+          "ownerq": 1,
+          "drop": 0,
+          "logger_prio": 1,
+          "log0": 4300260,
+          "log1": 4380175,
+          "med0": 4310104,
+          "med1": 4433681,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          4303577725,
+          4303604475
+        ],
+        "reads_during_busy": 4,
+        "medium_start_vcd_ns": 4313469275,
+        "medium_end_vcd_ns": 4437022200,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 4308561625,
+            "grant_vcd_ns": 4308712625,
+            "launch_delay_us": 161.75,
+            "bus_wait_us": 151.0
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 4328559450,
+            "grant_vcd_ns": 4328708950,
+            "launch_delay_us": 161.0,
+            "bus_wait_us": 149.5
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 4348567800,
+            "grant_vcd_ns": 4348718300,
+            "launch_delay_us": 161.25,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 4368566875,
+            "grant_vcd_ns": 4368716875,
+            "launch_delay_us": 161.75,
+            "bus_wait_us": 150.0
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 4388562200,
+            "grant_vcd_ns": 4388712700,
+            "launch_delay_us": 156.5,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 4408560800,
+            "grant_vcd_ns": 4408710550,
+            "launch_delay_us": 156.5,
+            "bus_wait_us": 149.75
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 4428563375,
+            "grant_vcd_ns": 4428715125,
+            "launch_delay_us": 157.75,
+            "bus_wait_us": 151.75
+          }
+        ]
+      },
+      {
+        "round": 9,
+        "mcu": {
+          "n": 9,
+          "qpeak": 1,
+          "ownerq": 1,
+          "drop": 0,
+          "logger_prio": 1,
+          "log0": 4800260,
+          "log1": 4880175,
+          "med0": 4810104,
+          "med1": 4933648,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          4803566550,
+          4803593300
+        ],
+        "reads_during_busy": 4,
+        "medium_start_vcd_ns": 4813458600,
+        "medium_end_vcd_ns": 4936979300,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 4808551200,
+            "grant_vcd_ns": 4808700450,
+            "launch_delay_us": 162.5,
+            "bus_wait_us": 149.25
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 4828549050,
+            "grant_vcd_ns": 4828699050,
+            "launch_delay_us": 160.75,
+            "bus_wait_us": 150.0
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 4848556875,
+            "grant_vcd_ns": 4848706875,
+            "launch_delay_us": 161.5,
+            "bus_wait_us": 150.0
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 4868556200,
+            "grant_vcd_ns": 4868706700,
+            "launch_delay_us": 161.25,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 4888551300,
+            "grant_vcd_ns": 4888701050,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 149.75
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 4908550625,
+            "grant_vcd_ns": 4908701875,
+            "launch_delay_us": 156.5,
+            "bus_wait_us": 151.25
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 4928551200,
+            "grant_vcd_ns": 4928701700,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 150.5
+          }
+        ]
+      },
+      {
+        "round": 10,
+        "mcu": {
+          "n": 10,
+          "qpeak": 1,
+          "ownerq": 1,
+          "drop": 0,
+          "logger_prio": 1,
+          "log0": 5300259,
+          "log1": 5380175,
+          "med0": 5310103,
+          "med1": 5433619,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          5303555150,
+          5303581900
+        ],
+        "reads_during_busy": 4,
+        "medium_start_vcd_ns": 5313448200,
+        "medium_end_vcd_ns": 5436939625,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 5308541050,
+            "grant_vcd_ns": 5308691550,
+            "launch_delay_us": 162.5,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 5328538375,
+            "grant_vcd_ns": 5328688625,
+            "launch_delay_us": 161.5,
+            "bus_wait_us": 150.25
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 5348546450,
+            "grant_vcd_ns": 5348696950,
+            "launch_delay_us": 161.25,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 5368545550,
+            "grant_vcd_ns": 5368695800,
+            "launch_delay_us": 161.75,
+            "bus_wait_us": 150.25
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 5388540875,
+            "grant_vcd_ns": 5388692125,
+            "launch_delay_us": 156.5,
+            "bus_wait_us": 151.25
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 5408539450,
+            "grant_vcd_ns": 5408689700,
+            "launch_delay_us": 156.5,
+            "bus_wait_us": 150.25
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 5428540800,
+            "grant_vcd_ns": 5428691300,
+            "launch_delay_us": 156.25,
+            "bus_wait_us": 150.5
+          }
+        ]
+      },
+      {
+        "round": 11,
+        "mcu": {
+          "n": 11,
+          "qpeak": 1,
+          "ownerq": 1,
+          "drop": 0,
+          "logger_prio": 1,
+          "log0": 5800260,
+          "log1": 5880176,
+          "med0": 5810104,
+          "med1": 5933711,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          5803546225,
+          5803572975
+        ],
+        "reads_during_busy": 4,
+        "medium_start_vcd_ns": 5813438275,
+        "medium_end_vcd_ns": 5937021200,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 5808530375,
+            "grant_vcd_ns": 5808679625,
+            "launch_delay_us": 162.0,
+            "bus_wait_us": 149.25
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 5828530200,
+            "grant_vcd_ns": 5828680700,
+            "launch_delay_us": 162.25,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 5848536800,
+            "grant_vcd_ns": 5848686550,
+            "launch_delay_us": 162.0,
+            "bus_wait_us": 149.75
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 5868535875,
+            "grant_vcd_ns": 5868686375,
+            "launch_delay_us": 161.25,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 5888530700,
+            "grant_vcd_ns": 5888681200,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 5908530300,
+            "grant_vcd_ns": 5908680550,
+            "launch_delay_us": 156.5,
+            "bus_wait_us": 150.25
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 5928530625,
+            "grant_vcd_ns": 5928680625,
+            "launch_delay_us": 156.5,
+            "bus_wait_us": 150.0
+          }
+        ]
+      },
+      {
+        "round": 12,
+        "mcu": {
+          "n": 12,
+          "qpeak": 1,
+          "ownerq": 1,
+          "drop": 0,
+          "logger_prio": 1,
+          "log0": 6300260,
+          "log1": 6380176,
+          "med0": 6310104,
+          "med1": 6433680,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          6303535325,
+          6303562075
+        ],
+        "reads_during_busy": 4,
+        "medium_start_vcd_ns": 6313427600,
+        "medium_end_vcd_ns": 6436980300,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 6308519950,
+            "grant_vcd_ns": 6308669700,
+            "launch_delay_us": 161.75,
+            "bus_wait_us": 149.75
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 6328517800,
+            "grant_vcd_ns": 6328667300,
+            "launch_delay_us": 161.0,
+            "bus_wait_us": 149.5
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 6348527875,
+            "grant_vcd_ns": 6348678875,
+            "launch_delay_us": 163.0,
+            "bus_wait_us": 151.0
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 6368525450,
+            "grant_vcd_ns": 6368675950,
+            "launch_delay_us": 162.0,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 6388520550,
+            "grant_vcd_ns": 6388671050,
+            "launch_delay_us": 156.5,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 6408519125,
+            "grant_vcd_ns": 6408668875,
+            "launch_delay_us": 156.5,
+            "bus_wait_us": 149.75
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 6428520200,
+            "grant_vcd_ns": 6428670700,
+            "launch_delay_us": 156.25,
+            "bus_wait_us": 150.5
+          }
+        ]
+      },
+      {
+        "round": 13,
+        "mcu": {
+          "n": 13,
+          "qpeak": 1,
+          "ownerq": 1,
+          "drop": 0,
+          "logger_prio": 1,
+          "log0": 6800260,
+          "log1": 6880175,
+          "med0": 6810104,
+          "med1": 6933712,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          6803525400,
+          6803552150
+        ],
+        "reads_during_busy": 4,
+        "medium_start_vcd_ns": 6813417450,
+        "medium_end_vcd_ns": 6937001875,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 6808509550,
+            "grant_vcd_ns": 6808658800,
+            "launch_delay_us": 162.0,
+            "bus_wait_us": 149.25
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 6828508625,
+            "grant_vcd_ns": 6828658375,
+            "launch_delay_us": 161.5,
+            "bus_wait_us": 149.75
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 6848515450,
+            "grant_vcd_ns": 6848665950,
+            "launch_delay_us": 161.5,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 6868516550,
+            "grant_vcd_ns": 6868668050,
+            "launch_delay_us": 162.75,
+            "bus_wait_us": 151.5
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 6888510375,
+            "grant_vcd_ns": 6888660375,
+            "launch_delay_us": 157.25,
+            "bus_wait_us": 150.0
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 6908509450,
+            "grant_vcd_ns": 6908659700,
+            "launch_delay_us": 156.5,
+            "bus_wait_us": 150.25
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 6928509800,
+            "grant_vcd_ns": 6928659800,
+            "launch_delay_us": 156.5,
+            "bus_wait_us": 150.0
+          }
+        ]
+      },
+      {
+        "round": 14,
+        "mcu": {
+          "n": 14,
+          "qpeak": 1,
+          "ownerq": 1,
+          "drop": 0,
+          "logger_prio": 1,
+          "log0": 7300260,
+          "log1": 7380175,
+          "med0": 7310104,
+          "med1": 7433680,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          7303514475,
+          7303541225
+        ],
+        "reads_during_busy": 4,
+        "medium_start_vcd_ns": 7313406775,
+        "medium_end_vcd_ns": 7436958950,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 7308499125,
+            "grant_vcd_ns": 7308648875,
+            "launch_delay_us": 161.75,
+            "bus_wait_us": 149.75
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 7328496950,
+            "grant_vcd_ns": 7328647200,
+            "launch_delay_us": 161.0,
+            "bus_wait_us": 150.25
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 7348505300,
+            "grant_vcd_ns": 7348656050,
+            "launch_delay_us": 161.25,
+            "bus_wait_us": 150.75
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 7368504375,
+            "grant_vcd_ns": 7368654375,
+            "launch_delay_us": 161.75,
+            "bus_wait_us": 150.0
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 7388500200,
+            "grant_vcd_ns": 7388650700,
+            "launch_delay_us": 157.0,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 7408499050,
+            "grant_vcd_ns": 7408648800,
+            "launch_delay_us": 157.25,
+            "bus_wait_us": 149.75
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 7428499375,
+            "grant_vcd_ns": 7428649875,
+            "launch_delay_us": 156.25,
+            "bus_wait_us": 150.5
+          }
+        ]
+      },
+      {
+        "round": 15,
+        "mcu": {
+          "n": 15,
+          "qpeak": 1,
+          "ownerq": 1,
+          "drop": 0,
+          "logger_prio": 1,
+          "log0": 7800261,
+          "log1": 7880176,
+          "med0": 7810105,
+          "med1": 7933773,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          7803505575,
+          7803532325
+        ],
+        "reads_during_busy": 4,
+        "medium_start_vcd_ns": 7813396850,
+        "medium_end_vcd_ns": 7937041550,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 7808488950,
+            "grant_vcd_ns": 7808639700,
+            "launch_delay_us": 162.0,
+            "bus_wait_us": 150.75
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 7828488050,
+            "grant_vcd_ns": 7828639050,
+            "launch_delay_us": 161.5,
+            "bus_wait_us": 151.0
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 7848495125,
+            "grant_vcd_ns": 7848644875,
+            "launch_delay_us": 161.5,
+            "bus_wait_us": 149.75
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 7868494450,
+            "grant_vcd_ns": 7868644950,
+            "launch_delay_us": 161.25,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 7888489550,
+            "grant_vcd_ns": 7888639550,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 150.0
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 7908489375,
+            "grant_vcd_ns": 7908639875,
+            "launch_delay_us": 157.0,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 7928491200,
+            "grant_vcd_ns": 7928641700,
+            "launch_delay_us": 157.5,
+            "bus_wait_us": 150.5
+          }
+        ]
+      },
+      {
+        "round": 16,
+        "mcu": {
+          "n": 16,
+          "qpeak": 1,
+          "ownerq": 1,
+          "drop": 0,
+          "logger_prio": 1,
+          "log0": 8300261,
+          "log1": 8380176,
+          "med0": 8310104,
+          "med1": 8433741,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          8303495400,
+          8303522150
+        ],
+        "reads_during_busy": 4,
+        "medium_start_vcd_ns": 8313386450,
+        "medium_end_vcd_ns": 8436998875,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 8308478550,
+            "grant_vcd_ns": 8308629550,
+            "launch_delay_us": 161.75,
+            "bus_wait_us": 151.0
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 8328476625,
+            "grant_vcd_ns": 8328626125,
+            "launch_delay_us": 161.0,
+            "bus_wait_us": 149.5
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 8348485450,
+            "grant_vcd_ns": 8348635700,
+            "launch_delay_us": 162.0,
+            "bus_wait_us": 150.25
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 8368483550,
+            "grant_vcd_ns": 8368633550,
+            "launch_delay_us": 161.5,
+            "bus_wait_us": 150.0
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 8388478875,
+            "grant_vcd_ns": 8388629375,
+            "launch_delay_us": 156.25,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 8408477950,
+            "grant_vcd_ns": 8408627700,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 149.75
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 8428480550,
+            "grant_vcd_ns": 8428632050,
+            "launch_delay_us": 157.75,
+            "bus_wait_us": 151.5
+          }
+        ]
+      },
+      {
+        "round": 17,
+        "mcu": {
+          "n": 17,
+          "qpeak": 1,
+          "ownerq": 1,
+          "drop": 0,
+          "logger_prio": 1,
+          "log0": 8800269,
+          "log1": 8880180,
+          "med0": 8810108,
+          "med1": 8934294,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          8803492725,
+          8803519475
+        ],
+        "reads_during_busy": 4,
+        "medium_start_vcd_ns": 8813380525,
+        "medium_end_vcd_ns": 8937542200,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 8808471125,
+            "grant_vcd_ns": 8808620875,
+            "launch_delay_us": 162.25,
+            "bus_wait_us": 149.75
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 8828469950,
+            "grant_vcd_ns": 8828620450,
+            "launch_delay_us": 161.25,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 8848480300,
+            "grant_vcd_ns": 8848631050,
+            "launch_delay_us": 163.25,
+            "bus_wait_us": 150.75
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 8868479125,
+            "grant_vcd_ns": 8868630625,
+            "launch_delay_us": 162.5,
+            "bus_wait_us": 151.5
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 8888472700,
+            "grant_vcd_ns": 8888622700,
+            "launch_delay_us": 156.5,
+            "bus_wait_us": 150.0
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 8908472050,
+            "grant_vcd_ns": 8908623300,
+            "launch_delay_us": 156.25,
+            "bus_wait_us": 151.25
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 8928473625,
+            "grant_vcd_ns": 8928624625,
+            "launch_delay_us": 157.25,
+            "bus_wait_us": 151.0
+          }
+        ]
+      },
+      {
+        "round": 18,
+        "mcu": {
+          "n": 18,
+          "qpeak": 1,
+          "ownerq": 1,
+          "drop": 0,
+          "logger_prio": 1,
+          "log0": 9300268,
+          "log1": 9380179,
+          "med0": 9310108,
+          "med1": 9434263,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          9303481325,
+          9303508075
+        ],
+        "reads_during_busy": 4,
+        "medium_start_vcd_ns": 9313369850,
+        "medium_end_vcd_ns": 9437500025,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 9308461950,
+            "grant_vcd_ns": 9308612950,
+            "launch_delay_us": 163.0,
+            "bus_wait_us": 151.0
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 9328459550,
+            "grant_vcd_ns": 9328609550,
+            "launch_delay_us": 162.0,
+            "bus_wait_us": 150.0
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 9348469375,
+            "grant_vcd_ns": 9348620875,
+            "launch_delay_us": 162.5,
+            "bus_wait_us": 151.5
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 9368467700,
+            "grant_vcd_ns": 9368617950,
+            "launch_delay_us": 162.0,
+            "bus_wait_us": 150.25
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 9388462300,
+            "grant_vcd_ns": 9388613300,
+            "launch_delay_us": 156.25,
+            "bus_wait_us": 151.0
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 9408461625,
+            "grant_vcd_ns": 9408612125,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 9428463200,
+            "grant_vcd_ns": 9428614200,
+            "launch_delay_us": 157.0,
+            "bus_wait_us": 151.0
+          }
+        ]
+      },
+      {
+        "round": 19,
+        "mcu": {
+          "n": 19,
+          "qpeak": 1,
+          "ownerq": 1,
+          "drop": 0,
+          "logger_prio": 1,
+          "log0": 9800270,
+          "log1": 9880181,
+          "med0": 9810109,
+          "med1": 9934358,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          9803472400,
+          9803499150
+        ],
+        "reads_during_busy": 4,
+        "medium_start_vcd_ns": 9813359950,
+        "medium_end_vcd_ns": 9937584850,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 9808450300,
+            "grant_vcd_ns": 9808600050,
+            "launch_delay_us": 161.75,
+            "bus_wait_us": 149.75
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 9828450875,
+            "grant_vcd_ns": 9828601875,
+            "launch_delay_us": 162.75,
+            "bus_wait_us": 151.0
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 9848459700,
+            "grant_vcd_ns": 9848610450,
+            "launch_delay_us": 163.0,
+            "bus_wait_us": 150.75
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 9868458800,
+            "grant_vcd_ns": 9868610300,
+            "launch_delay_us": 162.5,
+            "bus_wait_us": 151.5
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 9888452375,
+            "grant_vcd_ns": 9888602625,
+            "launch_delay_us": 156.5,
+            "bus_wait_us": 150.25
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 9908451700,
+            "grant_vcd_ns": 9908602200,
+            "launch_delay_us": 156.25,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 9928453800,
+            "grant_vcd_ns": 9928604050,
+            "launch_delay_us": 157.0,
+            "bus_wait_us": 150.25
+          }
+        ]
+      },
+      {
+        "round": 20,
+        "mcu": {
+          "n": 20,
+          "qpeak": 1,
+          "ownerq": 1,
+          "drop": 0,
+          "logger_prio": 1,
+          "log0": 10300269,
+          "log1": 10380180,
+          "med0": 10310109,
+          "med1": 10434326,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          10303461475,
+          10303488225
+        ],
+        "reads_during_busy": 4,
+        "medium_start_vcd_ns": 10313349275,
+        "medium_end_vcd_ns": 10437542675,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 10308440625,
+            "grant_vcd_ns": 10308590875,
+            "launch_delay_us": 162.25,
+            "bus_wait_us": 150.25
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 10328438700,
+            "grant_vcd_ns": 10328588700,
+            "launch_delay_us": 161.75,
+            "bus_wait_us": 150.0
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 10348449300,
+            "grant_vcd_ns": 10348600550,
+            "launch_delay_us": 162.75,
+            "bus_wait_us": 151.25
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 10368448375,
+            "grant_vcd_ns": 10368599875,
+            "launch_delay_us": 163.25,
+            "bus_wait_us": 151.5
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 10388441950,
+            "grant_vcd_ns": 10388592450,
+            "launch_delay_us": 156.25,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 10408441050,
+            "grant_vcd_ns": 10408591050,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 150.0
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 10428443375,
+            "grant_vcd_ns": 10428594125,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 150.75
+          }
+        ]
+      },
+      {
+        "round": 21,
+        "mcu": {
+          "n": 21,
+          "qpeak": 1,
+          "ownerq": 1,
+          "drop": 0,
+          "logger_prio": 1,
+          "log0": 10800270,
+          "log1": 10880180,
+          "med0": 10810109,
+          "med1": 10934358,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          10803451550,
+          10803478300
+        ],
+        "reads_during_busy": 4,
+        "medium_start_vcd_ns": 10813339100,
+        "medium_end_vcd_ns": 10937564275,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 10808429450,
+            "grant_vcd_ns": 10808579200,
+            "launch_delay_us": 161.75,
+            "bus_wait_us": 149.75
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 10828428550,
+            "grant_vcd_ns": 10828579050,
+            "launch_delay_us": 161.25,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 10848438625,
+            "grant_vcd_ns": 10848590125,
+            "launch_delay_us": 162.75,
+            "bus_wait_us": 151.5
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 10868438450,
+            "grant_vcd_ns": 10868590200,
+            "launch_delay_us": 163.0,
+            "bus_wait_us": 151.75
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 10888432800,
+            "grant_vcd_ns": 10888583300,
+            "launch_delay_us": 157.75,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 10908430875,
+            "grant_vcd_ns": 10908581375,
+            "launch_delay_us": 156.25,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 10928432950,
+            "grant_vcd_ns": 10928583200,
+            "launch_delay_us": 157.0,
+            "bus_wait_us": 150.25
+          }
+        ]
+      },
+      {
+        "round": 22,
+        "mcu": {
+          "n": 22,
+          "qpeak": 1,
+          "ownerq": 1,
+          "drop": 0,
+          "logger_prio": 1,
+          "log0": 11300269,
+          "log1": 11380180,
+          "med0": 11310109,
+          "med1": 11434326,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          11303440650,
+          11303467400
+        ],
+        "reads_during_busy": 4,
+        "medium_start_vcd_ns": 11313328425,
+        "medium_end_vcd_ns": 11437521850,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 11308419800,
+            "grant_vcd_ns": 11308570050,
+            "launch_delay_us": 162.25,
+            "bus_wait_us": 150.25
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 11328417875,
+            "grant_vcd_ns": 11328568375,
+            "launch_delay_us": 161.75,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 11348428200,
+            "grant_vcd_ns": 11348579950,
+            "launch_delay_us": 162.5,
+            "bus_wait_us": 151.75
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 11368426300,
+            "grant_vcd_ns": 11368576550,
+            "launch_delay_us": 162.0,
+            "bus_wait_us": 150.25
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 11388422625,
+            "grant_vcd_ns": 11388573625,
+            "launch_delay_us": 157.75,
+            "bus_wait_us": 151.0
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 11408420450,
+            "grant_vcd_ns": 11408570450,
+            "launch_delay_us": 157.0,
+            "bus_wait_us": 150.0
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 11428422550,
+            "grant_vcd_ns": 11428573300,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 150.75
+          }
+        ]
+      },
+      {
+        "round": 23,
+        "mcu": {
+          "n": 23,
+          "qpeak": 1,
+          "ownerq": 1,
+          "drop": 0,
+          "logger_prio": 1,
+          "log0": 11800271,
+          "log1": 11880181,
+          "med0": 11810109,
+          "med1": 11934424,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          11803431725,
+          11803458475
+        ],
+        "reads_during_busy": 4,
+        "medium_start_vcd_ns": 11813318775,
+        "medium_end_vcd_ns": 11937608925,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 11808410375,
+            "grant_vcd_ns": 11808561375,
+            "launch_delay_us": 162.25,
+            "bus_wait_us": 151.0
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 11828408950,
+            "grant_vcd_ns": 11828560450,
+            "launch_delay_us": 162.0,
+            "bus_wait_us": 151.5
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 11848418800,
+            "grant_vcd_ns": 11848568300,
+            "launch_delay_us": 162.5,
+            "bus_wait_us": 149.5
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 11868417875,
+            "grant_vcd_ns": 11868569125,
+            "launch_delay_us": 162.0,
+            "bus_wait_us": 151.25
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 11888412700,
+            "grant_vcd_ns": 11888563200,
+            "launch_delay_us": 157.25,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 11908412550,
+            "grant_vcd_ns": 11908563300,
+            "launch_delay_us": 157.5,
+            "bus_wait_us": 150.75
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 11928413375,
+            "grant_vcd_ns": 11928563875,
+            "launch_delay_us": 157.75,
+            "bus_wait_us": 150.5
+          }
+        ]
+      },
+      {
+        "round": 24,
+        "mcu": {
+          "n": 24,
+          "qpeak": 1,
+          "ownerq": 1,
+          "drop": 0,
+          "logger_prio": 1,
+          "log0": 12300271,
+          "log1": 12380180,
+          "med0": 12310109,
+          "med1": 12434389,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          12303421550,
+          12303448300
+        ],
+        "reads_during_busy": 4,
+        "medium_start_vcd_ns": 12313308100,
+        "medium_end_vcd_ns": 12437564275,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 12308399450,
+            "grant_vcd_ns": 12308550950,
+            "launch_delay_us": 162.25,
+            "bus_wait_us": 151.5
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 12328397300,
+            "grant_vcd_ns": 12328547300,
+            "launch_delay_us": 161.5,
+            "bus_wait_us": 150.0
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 12348407625,
+            "grant_vcd_ns": 12348558875,
+            "launch_delay_us": 161.5,
+            "bus_wait_us": 151.25
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 12368406700,
+            "grant_vcd_ns": 12368557700,
+            "launch_delay_us": 162.75,
+            "bus_wait_us": 151.0
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 12388402050,
+            "grant_vcd_ns": 12388553050,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 151.0
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 12408399625,
+            "grant_vcd_ns": 12408549625,
+            "launch_delay_us": 156.5,
+            "bus_wait_us": 150.0
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 12428403200,
+            "grant_vcd_ns": 12428554700,
+            "launch_delay_us": 157.75,
+            "bus_wait_us": 151.5
+          }
+        ]
+      },
+      {
+        "round": 25,
+        "mcu": {
+          "n": 25,
+          "qpeak": 1,
+          "ownerq": 1,
+          "drop": 0,
+          "logger_prio": 1,
+          "log0": 12800270,
+          "log1": 12880180,
+          "med0": 12810109,
+          "med1": 12934356,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          12803410400,
+          12803437150
+        ],
+        "reads_during_busy": 4,
+        "medium_start_vcd_ns": 12813297425,
+        "medium_end_vcd_ns": 12937520600,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 12808389050,
+            "grant_vcd_ns": 12808539550,
+            "launch_delay_us": 163.0,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 12828386875,
+            "grant_vcd_ns": 12828537375,
+            "launch_delay_us": 161.25,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 12848396950,
+            "grant_vcd_ns": 12848547700,
+            "launch_delay_us": 162.75,
+            "bus_wait_us": 150.75
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 12868396300,
+            "grant_vcd_ns": 12868547800,
+            "launch_delay_us": 162.5,
+            "bus_wait_us": 151.5
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 12888389875,
+            "grant_vcd_ns": 12888539875,
+            "launch_delay_us": 156.5,
+            "bus_wait_us": 150.0
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 12908389200,
+            "grant_vcd_ns": 12908540200,
+            "launch_delay_us": 156.25,
+            "bus_wait_us": 151.0
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 12928391300,
+            "grant_vcd_ns": 12928542050,
+            "launch_delay_us": 157.0,
+            "bus_wait_us": 150.75
+          }
+        ]
+      },
+      {
+        "round": 26,
+        "mcu": {
+          "n": 26,
+          "qpeak": 1,
+          "ownerq": 1,
+          "drop": 0,
+          "logger_prio": 1,
+          "log0": 13300269,
+          "log1": 13380180,
+          "med0": 13310109,
+          "med1": 13434324,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          13303398975,
+          13303425725
+        ],
+        "reads_during_busy": 4,
+        "medium_start_vcd_ns": 13313286775,
+        "medium_end_vcd_ns": 13437478175,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 13308378875,
+            "grant_vcd_ns": 13308529875,
+            "launch_delay_us": 163.0,
+            "bus_wait_us": 151.0
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 13328376450,
+            "grant_vcd_ns": 13328526450,
+            "launch_delay_us": 162.0,
+            "bus_wait_us": 150.0
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 13348386550,
+            "grant_vcd_ns": 13348537800,
+            "launch_delay_us": 162.5,
+            "bus_wait_us": 151.25
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 13368384625,
+            "grant_vcd_ns": 13368534875,
+            "launch_delay_us": 162.0,
+            "bus_wait_us": 150.25
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 13388379450,
+            "grant_vcd_ns": 13388530450,
+            "launch_delay_us": 156.25,
+            "bus_wait_us": 151.0
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 13408378550,
+            "grant_vcd_ns": 13408529050,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 13428380875,
+            "grant_vcd_ns": 13428531625,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 150.75
+          }
+        ]
+      },
+      {
+        "round": 27,
+        "mcu": {
+          "n": 27,
+          "qpeak": 1,
+          "ownerq": 1,
+          "drop": 0,
+          "logger_prio": 1,
+          "log0": 13800271,
+          "log1": 13880181,
+          "med0": 13810109,
+          "med1": 13934425,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          13803390050,
+          13803416800
+        ],
+        "reads_during_busy": 4,
+        "medium_start_vcd_ns": 13813277100,
+        "medium_end_vcd_ns": 13937568525,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 13808368700,
+            "grant_vcd_ns": 13808519200,
+            "launch_delay_us": 162.25,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 13828368050,
+            "grant_vcd_ns": 13828519050,
+            "launch_delay_us": 162.75,
+            "bus_wait_us": 151.0
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 13848376875,
+            "grant_vcd_ns": 13848527625,
+            "launch_delay_us": 162.25,
+            "bus_wait_us": 150.75
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 13868376450,
+            "grant_vcd_ns": 13868527700,
+            "launch_delay_us": 162.25,
+            "bus_wait_us": 151.25
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 13888371050,
+            "grant_vcd_ns": 13888521800,
+            "launch_delay_us": 157.25,
+            "bus_wait_us": 150.75
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 13908370375,
+            "grant_vcd_ns": 13908521375,
+            "launch_delay_us": 157.0,
+            "bus_wait_us": 151.0
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 13928370950,
+            "grant_vcd_ns": 13928521200,
+            "launch_delay_us": 157.0,
+            "bus_wait_us": 150.25
+          }
+        ]
+      },
+      {
+        "round": 28,
+        "mcu": {
+          "n": 28,
+          "qpeak": 1,
+          "ownerq": 1,
+          "drop": 0,
+          "logger_prio": 1,
+          "log0": 14300270,
+          "log1": 14380181,
+          "med0": 14310109,
+          "med1": 14434387,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          14303379150,
+          14303405900
+        ],
+        "reads_during_busy": 4,
+        "medium_start_vcd_ns": 14313266425,
+        "medium_end_vcd_ns": 14437520600,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 14308357800,
+            "grant_vcd_ns": 14308508800,
+            "launch_delay_us": 162.25,
+            "bus_wait_us": 151.0
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 14328355625,
+            "grant_vcd_ns": 14328505625,
+            "launch_delay_us": 161.5,
+            "bus_wait_us": 150.0
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 14348366700,
+            "grant_vcd_ns": 14348516700,
+            "launch_delay_us": 162.25,
+            "bus_wait_us": 150.0
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 14368365550,
+            "grant_vcd_ns": 14368515800,
+            "launch_delay_us": 163.25,
+            "bus_wait_us": 150.25
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 14388360375,
+            "grant_vcd_ns": 14388511375,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 151.0
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 14408357950,
+            "grant_vcd_ns": 14408507950,
+            "launch_delay_us": 156.5,
+            "bus_wait_us": 150.0
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 14428360800,
+            "grant_vcd_ns": 14428511550,
+            "launch_delay_us": 157.0,
+            "bus_wait_us": 150.75
+          }
+        ]
+      },
+      {
+        "round": 29,
+        "mcu": {
+          "n": 29,
+          "qpeak": 1,
+          "ownerq": 1,
+          "drop": 0,
+          "logger_prio": 1,
+          "log0": 14800271,
+          "log1": 14880181,
+          "med0": 14810109,
+          "med1": 14934421,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          14803369225,
+          14803395975
+        ],
+        "reads_during_busy": 4,
+        "medium_start_vcd_ns": 14813256275,
+        "medium_end_vcd_ns": 14937543925,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 14808347875,
+            "grant_vcd_ns": 14808498375,
+            "launch_delay_us": 162.25,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 14828346450,
+            "grant_vcd_ns": 14828496700,
+            "launch_delay_us": 162.0,
+            "bus_wait_us": 150.25
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 14848356300,
+            "grant_vcd_ns": 14848506550,
+            "launch_delay_us": 162.5,
+            "bus_wait_us": 150.25
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 14868355625,
+            "grant_vcd_ns": 14868506125,
+            "launch_delay_us": 162.25,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 14888350450,
+            "grant_vcd_ns": 14888500700,
+            "launch_delay_us": 157.5,
+            "bus_wait_us": 150.25
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 14908349550,
+            "grant_vcd_ns": 14908500550,
+            "launch_delay_us": 157.0,
+            "bus_wait_us": 151.0
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 14928350125,
+            "grant_vcd_ns": 14928500375,
+            "launch_delay_us": 157.0,
+            "bus_wait_us": 150.25
+          }
+        ]
+      },
+      {
+        "round": 30,
+        "mcu": {
+          "n": 30,
+          "qpeak": 1,
+          "ownerq": 1,
+          "drop": 0,
+          "logger_prio": 1,
+          "log0": 15300270,
+          "log1": 15380180,
+          "med0": 15310109,
+          "med1": 15434390,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          15303358300,
+          15303385050
+        ],
+        "reads_during_busy": 4,
+        "medium_start_vcd_ns": 15313245600,
+        "medium_end_vcd_ns": 15437502275,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 15308336950,
+            "grant_vcd_ns": 15308487950,
+            "launch_delay_us": 162.25,
+            "bus_wait_us": 151.0
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 15328334800,
+            "grant_vcd_ns": 15328485300,
+            "launch_delay_us": 161.5,
+            "bus_wait_us": 150.5
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 15348345125,
+            "grant_vcd_ns": 15348496875,
+            "launch_delay_us": 161.5,
+            "bus_wait_us": 151.75
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 15368344200,
+            "grant_vcd_ns": 15368495200,
+            "launch_delay_us": 162.75,
+            "bus_wait_us": 151.0
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 15388340300,
+            "grant_vcd_ns": 15388491050,
+            "launch_delay_us": 157.5,
+            "bus_wait_us": 150.75
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 15408337625,
+            "grant_vcd_ns": 15408487375,
+            "launch_delay_us": 157.0,
+            "bus_wait_us": 149.75
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 15428339950,
+            "grant_vcd_ns": 15428490700,
+            "launch_delay_us": 157.0,
+            "bus_wait_us": 150.75
+          }
+        ]
+      }
+    ],
+    "sha256": {
+      "inputs.json": "92fc9c8afcc31a4504c72b0f5893ee0c6cb42f0029aa0252b6785edc53325206",
+      "firmware.elf": "710c251862b43816d11d9e752282609150f48b6d0d98957974953f3cf8242fb6",
+      "firmware.hex": "6bc7d99e04da95823a601df35a914490175e17622f409482a7c128a946c880e8",
+      "firmware.bin": "55fe2eb65ee6199e82a32591f2a815f80e7781ed742047e6cc7abb10c113b00f",
+      "dew-stimulus.chip.wasm": "150787a450d6aed877f8c3a93ebc96664b681e25122cd148e6f6c3676c3e48c4",
+      "diagram.json": "d6c22e65aa14ab2f3fedd3ad9ac682f60df9cbe9c98e645280ea863bd383b11b",
+      "wokwi.toml": "6677704c99dd0750d5824ff1b34d067512fa6eed7b38f1cb30cbd6a1916bbf5c",
+      "preflight.json": "2a59d6e2183051f49b1cebfc3dc83fa77459e2360637b910dd537340a93d9373",
+      "raw.vcd": "50ce1de6484a54edda42acfd178904ee0981cbd713c6ef6301a4004aa4ac666e",
+      "raw-uart.log": "46f9edee4e7dcaa0e41e61a40ac9c91f376457892c7bd167959fd28d9db01c3a",
+      "native-uart.log": "46f9edee4e7dcaa0e41e61a40ac9c91f376457892c7bd167959fd28d9db01c3a",
+      "vscode-control.events.jsonl": "380d58d9cae077238130aeb6eccb190f7b18b4b64d9164cd098ca001dd5a5cb2"
+    }
+  },
+  "mutex": {
+    "stand": "stands/inversion-qp01-block",
+    "boot": "BOOT DewWindow lab5 id=lab5-c2474297b02a4bdc QP/C8.1.6 FreeRTOS11.1.0 qp01 tick=1000",
+    "boot_in_rfc2217": false,
+    "end_vcd_ms": 16616.73495,
+    "metrics": {
+      "bus_wait_us": {
+        "n": 210,
+        "min": 50.75,
+        "median": 55.75,
+        "max": 75147.95
+      },
+      "launch_delay_us": {
+        "n": 210,
+        "min": 155.75,
+        "median": 157.5,
+        "max": 55441.85
+      },
+      "absolute_launch_interval_jitter_us": {
+        "n": 180,
+        "min": 0.0750000000007276,
+        "median": 17733.425,
+        "max": 55283.7
+      },
+      "owner_queue_peak": 0,
+      "reads_during_busy": 0,
+      "missed_samples": 0,
+      "service_over_period": 90
+    },
+    "rounds": [
+      {
+        "round": 1,
+        "mcu": {
+          "n": 1,
+          "qpeak": 3,
+          "ownerq": 0,
+          "drop": 0,
+          "logger_prio": 4,
+          "log0": 800157,
+          "log1": 880185,
+          "med0": 881153,
+          "med1": 1000142,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          803547400,
+          803574150
+        ],
+        "reads_during_busy": 0,
+        "medium_start_vcd_ns": null,
+        "medium_end_vcd_ns": 1003555725,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 808626050,
+            "grant_vcd_ns": 883743975,
+            "launch_delay_us": 158.25,
+            "bus_wait_us": 75117.925
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 883877975,
+            "grant_vcd_ns": 883934975,
+            "launch_delay_us": 55410.35,
+            "bus_wait_us": 57.0
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 884069475,
+            "grant_vcd_ns": 884125725,
+            "launch_delay_us": 35593.525,
+            "bus_wait_us": 56.25
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 884260725,
+            "grant_vcd_ns": 884317975,
+            "launch_delay_us": 15785.175,
+            "bus_wait_us": 57.25
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 888631375,
+            "grant_vcd_ns": 888682125,
+            "launch_delay_us": 156.25,
+            "bus_wait_us": 50.75
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 908630450,
+            "grant_vcd_ns": 908681700,
+            "launch_delay_us": 155.75,
+            "bus_wait_us": 51.25
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 928632300,
+            "grant_vcd_ns": 928683550,
+            "launch_delay_us": 157.0,
+            "bus_wait_us": 51.25
+          }
+        ]
+      },
+      {
+        "round": 2,
+        "mcu": {
+          "n": 2,
+          "qpeak": 3,
+          "ownerq": 0,
+          "drop": 0,
+          "logger_prio": 4,
+          "log0": 1300156,
+          "log1": 1380199,
+          "med0": 1381163,
+          "med1": 1500125,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          1303535975,
+          1303562725
+        ],
+        "reads_during_busy": 0,
+        "medium_start_vcd_ns": 1384589300,
+        "medium_end_vcd_ns": 1503528075,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 1308615625,
+            "grant_vcd_ns": 1383747825,
+            "launch_delay_us": 157.75,
+            "bus_wait_us": 75132.2
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 1383882325,
+            "grant_vcd_ns": 1383939575,
+            "launch_delay_us": 55425.875,
+            "bus_wait_us": 57.25
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 1384075075,
+            "grant_vcd_ns": 1384132325,
+            "launch_delay_us": 35609.275,
+            "bus_wait_us": 57.25
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 1384266325,
+            "grant_vcd_ns": 1384323575,
+            "launch_delay_us": 15802.2,
+            "bus_wait_us": 57.25
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 1388620700,
+            "grant_vcd_ns": 1388671950,
+            "launch_delay_us": 155.75,
+            "bus_wait_us": 51.25
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 1408621050,
+            "grant_vcd_ns": 1408672550,
+            "launch_delay_us": 157.75,
+            "bus_wait_us": 51.5
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 1428621875,
+            "grant_vcd_ns": 1428673625,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 51.75
+          }
+        ]
+      },
+      {
+        "round": 3,
+        "mcu": {
+          "n": 3,
+          "qpeak": 3,
+          "ownerq": 0,
+          "drop": 0,
+          "logger_prio": 4,
+          "log0": 1800165,
+          "log1": 1880214,
+          "med0": 1881181,
+          "med1": 2000676,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          1803534575,
+          1803561325
+        ],
+        "reads_during_busy": 0,
+        "medium_start_vcd_ns": 1884597625,
+        "medium_end_vcd_ns": 2004068650,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 1808609700,
+            "grant_vcd_ns": 1883752150,
+            "launch_delay_us": 158.0,
+            "bus_wait_us": 75142.45
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 1883887400,
+            "grant_vcd_ns": 1883943400,
+            "launch_delay_us": 55436.1,
+            "bus_wait_us": 56.0
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 1884078900,
+            "grant_vcd_ns": 1884135400,
+            "launch_delay_us": 35620.525,
+            "bus_wait_us": 56.5
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 1884270650,
+            "grant_vcd_ns": 1884326900,
+            "launch_delay_us": 15812.7,
+            "bus_wait_us": 56.25
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 1888614550,
+            "grant_vcd_ns": 1888665800,
+            "launch_delay_us": 157.0,
+            "bus_wait_us": 51.25
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 1908613875,
+            "grant_vcd_ns": 1908665625,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 51.75
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 1928613950,
+            "grant_vcd_ns": 1928665950,
+            "launch_delay_us": 156.5,
+            "bus_wait_us": 52.0
+          }
+        ]
+      },
+      {
+        "round": 4,
+        "mcu": {
+          "n": 4,
+          "qpeak": 3,
+          "ownerq": 0,
+          "drop": 0,
+          "logger_prio": 4,
+          "log0": 2300164,
+          "log1": 2380212,
+          "med0": 2381174,
+          "med1": 2500640,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          2303523650,
+          2303550400
+        ],
+        "reads_during_busy": 0,
+        "medium_start_vcd_ns": 2384581200,
+        "medium_end_vcd_ns": 2504022225,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 2308599050,
+            "grant_vcd_ns": 2383739975,
+            "launch_delay_us": 157.5,
+            "bus_wait_us": 75140.925
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 2383874725,
+            "grant_vcd_ns": 2383929725,
+            "launch_delay_us": 55434.85,
+            "bus_wait_us": 55.0
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 2384063975,
+            "grant_vcd_ns": 2384119725,
+            "launch_delay_us": 35615.775,
+            "bus_wait_us": 55.75
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 2384254475,
+            "grant_vcd_ns": 2384309975,
+            "launch_delay_us": 15807.675,
+            "bus_wait_us": 55.5
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 2388603625,
+            "grant_vcd_ns": 2388655375,
+            "launch_delay_us": 156.25,
+            "bus_wait_us": 51.75
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 2408602200,
+            "grant_vcd_ns": 2408653700,
+            "launch_delay_us": 156.25,
+            "bus_wait_us": 51.5
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 2428603550,
+            "grant_vcd_ns": 2428656050,
+            "launch_delay_us": 156.0,
+            "bus_wait_us": 52.5
+          }
+        ]
+      },
+      {
+        "round": 5,
+        "mcu": {
+          "n": 5,
+          "qpeak": 3,
+          "ownerq": 0,
+          "drop": 0,
+          "logger_prio": 4,
+          "log0": 2800165,
+          "log1": 2880214,
+          "med0": 2881179,
+          "med1": 3000674,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          2803513725,
+          2803540475
+        ],
+        "reads_during_busy": 0,
+        "medium_start_vcd_ns": 2884575300,
+        "medium_end_vcd_ns": 3004045800,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 2808588875,
+            "grant_vcd_ns": 2883731300,
+            "launch_delay_us": 158.0,
+            "bus_wait_us": 75142.425
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 2883866550,
+            "grant_vcd_ns": 2883922550,
+            "launch_delay_us": 55436.1,
+            "bus_wait_us": 56.0
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 2884057550,
+            "grant_vcd_ns": 2884113300,
+            "launch_delay_us": 35620.0,
+            "bus_wait_us": 55.75
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 2884248050,
+            "grant_vcd_ns": 2884304550,
+            "launch_delay_us": 15810.925,
+            "bus_wait_us": 56.5
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 2888593550,
+            "grant_vcd_ns": 2888644800,
+            "launch_delay_us": 157.0,
+            "bus_wait_us": 51.25
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 2908592300,
+            "grant_vcd_ns": 2908644300,
+            "launch_delay_us": 156.0,
+            "bus_wait_us": 52.0
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 2928593125,
+            "grant_vcd_ns": 2928645125,
+            "launch_delay_us": 156.5,
+            "bus_wait_us": 52.0
+          }
+        ]
+      },
+      {
+        "round": 6,
+        "mcu": {
+          "n": 6,
+          "qpeak": 3,
+          "ownerq": 0,
+          "drop": 0,
+          "logger_prio": 4,
+          "log0": 3300164,
+          "log1": 3380212,
+          "med0": 3381176,
+          "med1": 3500643,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          3303502800,
+          3303529550
+        ],
+        "reads_during_busy": 0,
+        "medium_start_vcd_ns": 3384561375,
+        "medium_end_vcd_ns": 3504004650,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 3308578200,
+            "grant_vcd_ns": 3383719150,
+            "launch_delay_us": 157.5,
+            "bus_wait_us": 75140.95
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 3383853900,
+            "grant_vcd_ns": 3383908900,
+            "launch_delay_us": 55434.85,
+            "bus_wait_us": 55.0
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 3384043150,
+            "grant_vcd_ns": 3384098900,
+            "launch_delay_us": 35615.775,
+            "bus_wait_us": 55.75
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 3384233400,
+            "grant_vcd_ns": 3384291150,
+            "launch_delay_us": 15807.45,
+            "bus_wait_us": 57.75
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 3388583550,
+            "grant_vcd_ns": 3388636050,
+            "launch_delay_us": 157.0,
+            "bus_wait_us": 52.5
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 3408581875,
+            "grant_vcd_ns": 3408633375,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 51.5
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 3428582700,
+            "grant_vcd_ns": 3428635200,
+            "launch_delay_us": 156.0,
+            "bus_wait_us": 52.5
+          }
+        ]
+      },
+      {
+        "round": 7,
+        "mcu": {
+          "n": 7,
+          "qpeak": 3,
+          "ownerq": 0,
+          "drop": 0,
+          "logger_prio": 4,
+          "log0": 3800166,
+          "log1": 3880196,
+          "med0": 3881171,
+          "med1": 4000727,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          3803493900,
+          3803520650
+        ],
+        "reads_during_busy": 0,
+        "medium_start_vcd_ns": 3884546450,
+        "medium_end_vcd_ns": 4004077975,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 3808568300,
+            "grant_vcd_ns": 3883691975,
+            "launch_delay_us": 157.75,
+            "bus_wait_us": 75123.675
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 3883827225,
+            "grant_vcd_ns": 3883884725,
+            "launch_delay_us": 55417.1,
+            "bus_wait_us": 57.5
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 3884019975,
+            "grant_vcd_ns": 3884076475,
+            "launch_delay_us": 35603.025,
+            "bus_wait_us": 56.5
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 3884211725,
+            "grant_vcd_ns": 3884269225,
+            "launch_delay_us": 15794.925,
+            "bus_wait_us": 57.5
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 3888572625,
+            "grant_vcd_ns": 3888623875,
+            "launch_delay_us": 156.5,
+            "bus_wait_us": 51.25
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 3908572700,
+            "grant_vcd_ns": 3908625200,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 52.5
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 3928574300,
+            "grant_vcd_ns": 3928625800,
+            "launch_delay_us": 158.0,
+            "bus_wait_us": 51.5
+          }
+        ]
+      },
+      {
+        "round": 8,
+        "mcu": {
+          "n": 8,
+          "qpeak": 3,
+          "ownerq": 0,
+          "drop": 0,
+          "logger_prio": 4,
+          "log0": 4300165,
+          "log1": 4380214,
+          "med0": 4381179,
+          "med1": 4500705,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          4303482975,
+          4303509725
+        ],
+        "reads_during_busy": 0,
+        "medium_start_vcd_ns": 4384543300,
+        "medium_end_vcd_ns": 4504045300,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 4308557875,
+            "grant_vcd_ns": 4383700550,
+            "launch_delay_us": 157.5,
+            "bus_wait_us": 75142.675
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 4383835800,
+            "grant_vcd_ns": 4383891050,
+            "launch_delay_us": 55436.85,
+            "bus_wait_us": 55.25
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 4384025050,
+            "grant_vcd_ns": 4384081550,
+            "launch_delay_us": 35618.0,
+            "bus_wait_us": 56.5
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 4384216550,
+            "grant_vcd_ns": 4384272300,
+            "launch_delay_us": 15810.925,
+            "bus_wait_us": 55.75
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 4388562450,
+            "grant_vcd_ns": 4388614200,
+            "launch_delay_us": 156.25,
+            "bus_wait_us": 51.75
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 4408561050,
+            "grant_vcd_ns": 4408612550,
+            "launch_delay_us": 156.25,
+            "bus_wait_us": 51.5
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 4428564125,
+            "grant_vcd_ns": 4428616125,
+            "launch_delay_us": 158.0,
+            "bus_wait_us": 52.0
+          }
+        ]
+      },
+      {
+        "round": 9,
+        "mcu": {
+          "n": 9,
+          "qpeak": 3,
+          "ownerq": 0,
+          "drop": 0,
+          "logger_prio": 4,
+          "log0": 4800165,
+          "log1": 4880214,
+          "med0": 4881179,
+          "med1": 5000673,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          4803472050,
+          4803498800
+        ],
+        "reads_during_busy": 0,
+        "medium_start_vcd_ns": 4884533625,
+        "medium_end_vcd_ns": 5004003400,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 4808547450,
+            "grant_vcd_ns": 4883689650,
+            "launch_delay_us": 158.25,
+            "bus_wait_us": 75142.2
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 4883824900,
+            "grant_vcd_ns": 4883880900,
+            "launch_delay_us": 55436.1,
+            "bus_wait_us": 56.0
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 4884015900,
+            "grant_vcd_ns": 4884071650,
+            "launch_delay_us": 35620.025,
+            "bus_wait_us": 55.75
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 4884206400,
+            "grant_vcd_ns": 4884262900,
+            "launch_delay_us": 15810.95,
+            "bus_wait_us": 56.5
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 4888551300,
+            "grant_vcd_ns": 4888602550,
+            "launch_delay_us": 156.25,
+            "bus_wait_us": 51.25
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 4908550625,
+            "grant_vcd_ns": 4908602625,
+            "launch_delay_us": 156.0,
+            "bus_wait_us": 52.0
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 4928551450,
+            "grant_vcd_ns": 4928603450,
+            "launch_delay_us": 156.5,
+            "bus_wait_us": 52.0
+          }
+        ]
+      },
+      {
+        "round": 10,
+        "mcu": {
+          "n": 10,
+          "qpeak": 3,
+          "ownerq": 0,
+          "drop": 0,
+          "logger_prio": 4,
+          "log0": 5300164,
+          "log1": 5380212,
+          "med0": 5381176,
+          "med1": 5500641,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          5303461150,
+          5303487900
+        ],
+        "reads_during_busy": 0,
+        "medium_start_vcd_ns": 5384519700,
+        "medium_end_vcd_ns": 5503960975,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 5308537300,
+            "grant_vcd_ns": 5383677475,
+            "launch_delay_us": 158.25,
+            "bus_wait_us": 75140.175
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 5383812725,
+            "grant_vcd_ns": 5383867725,
+            "launch_delay_us": 55435.35,
+            "bus_wait_us": 55.0
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 5384001725,
+            "grant_vcd_ns": 5384057475,
+            "launch_delay_us": 35616.025,
+            "bus_wait_us": 55.75
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 5384191725,
+            "grant_vcd_ns": 5384249475,
+            "launch_delay_us": 15807.425,
+            "bus_wait_us": 57.75
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 5388541125,
+            "grant_vcd_ns": 5388592875,
+            "launch_delay_us": 156.25,
+            "bus_wait_us": 51.75
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 5408539700,
+            "grant_vcd_ns": 5408591200,
+            "launch_delay_us": 156.25,
+            "bus_wait_us": 51.5
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 5428541050,
+            "grant_vcd_ns": 5428593550,
+            "launch_delay_us": 156.0,
+            "bus_wait_us": 52.5
+          }
+        ]
+      },
+      {
+        "round": 11,
+        "mcu": {
+          "n": 11,
+          "qpeak": 3,
+          "ownerq": 0,
+          "drop": 0,
+          "logger_prio": 4,
+          "log0": 5800166,
+          "log1": 5880196,
+          "med0": 5881171,
+          "med1": 6000725,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          5803452225,
+          5803478975
+        ],
+        "reads_during_busy": 0,
+        "medium_start_vcd_ns": 5884504800,
+        "medium_end_vcd_ns": 6004034075,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 5808526625,
+            "grant_vcd_ns": 5883650325,
+            "launch_delay_us": 157.75,
+            "bus_wait_us": 75123.7
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 5883785575,
+            "grant_vcd_ns": 5883843075,
+            "launch_delay_us": 55417.125,
+            "bus_wait_us": 57.5
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 5883978825,
+            "grant_vcd_ns": 5884035075,
+            "launch_delay_us": 35603.525,
+            "bus_wait_us": 56.25
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 5884170075,
+            "grant_vcd_ns": 5884227575,
+            "launch_delay_us": 15794.95,
+            "bus_wait_us": 57.5
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 5888530950,
+            "grant_vcd_ns": 5888582200,
+            "launch_delay_us": 156.5,
+            "bus_wait_us": 51.25
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 5908530550,
+            "grant_vcd_ns": 5908582300,
+            "launch_delay_us": 156.25,
+            "bus_wait_us": 51.75
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 5928530875,
+            "grant_vcd_ns": 5928582875,
+            "launch_delay_us": 156.25,
+            "bus_wait_us": 52.0
+          }
+        ]
+      },
+      {
+        "round": 12,
+        "mcu": {
+          "n": 12,
+          "qpeak": 3,
+          "ownerq": 0,
+          "drop": 0,
+          "logger_prio": 4,
+          "log0": 6300165,
+          "log1": 6380214,
+          "med0": 6381179,
+          "med1": 6500704,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          6303441325,
+          6303468075
+        ],
+        "reads_during_busy": 0,
+        "medium_start_vcd_ns": 6384502375,
+        "medium_end_vcd_ns": 6504002650,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 6308516200,
+            "grant_vcd_ns": 6383658900,
+            "launch_delay_us": 157.5,
+            "bus_wait_us": 75142.7
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 6383794150,
+            "grant_vcd_ns": 6383849400,
+            "launch_delay_us": 55436.85,
+            "bus_wait_us": 55.25
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 6383983400,
+            "grant_vcd_ns": 6384039900,
+            "launch_delay_us": 35618.025,
+            "bus_wait_us": 56.5
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 6384175400,
+            "grant_vcd_ns": 6384231400,
+            "launch_delay_us": 15811.45,
+            "bus_wait_us": 56.0
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 6388520800,
+            "grant_vcd_ns": 6388572550,
+            "launch_delay_us": 156.25,
+            "bus_wait_us": 51.75
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 6408519375,
+            "grant_vcd_ns": 6408570875,
+            "launch_delay_us": 156.25,
+            "bus_wait_us": 51.5
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 6428520450,
+            "grant_vcd_ns": 6428572950,
+            "launch_delay_us": 156.0,
+            "bus_wait_us": 52.5
+          }
+        ]
+      },
+      {
+        "round": 13,
+        "mcu": {
+          "n": 13,
+          "qpeak": 3,
+          "ownerq": 0,
+          "drop": 0,
+          "logger_prio": 4,
+          "log0": 6800166,
+          "log1": 6880196,
+          "med0": 6881171,
+          "med1": 7000726,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          6803431400,
+          6803458150
+        ],
+        "reads_during_busy": 0,
+        "medium_start_vcd_ns": 6884483950,
+        "medium_end_vcd_ns": 7004014475,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 6808505800,
+            "grant_vcd_ns": 6883629475,
+            "launch_delay_us": 157.75,
+            "bus_wait_us": 75123.675
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 6883764725,
+            "grant_vcd_ns": 6883822225,
+            "launch_delay_us": 55417.1,
+            "bus_wait_us": 57.5
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 6883957475,
+            "grant_vcd_ns": 6884013975,
+            "launch_delay_us": 35603.025,
+            "bus_wait_us": 56.5
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 6884149225,
+            "grant_vcd_ns": 6884206725,
+            "launch_delay_us": 15794.925,
+            "bus_wait_us": 57.5
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 6888510625,
+            "grant_vcd_ns": 6888562625,
+            "launch_delay_us": 157.0,
+            "bus_wait_us": 52.0
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 6908509700,
+            "grant_vcd_ns": 6908561450,
+            "launch_delay_us": 156.25,
+            "bus_wait_us": 51.75
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 6928510050,
+            "grant_vcd_ns": 6928562050,
+            "launch_delay_us": 156.25,
+            "bus_wait_us": 52.0
+          }
+        ]
+      },
+      {
+        "round": 14,
+        "mcu": {
+          "n": 14,
+          "qpeak": 3,
+          "ownerq": 0,
+          "drop": 0,
+          "logger_prio": 4,
+          "log0": 7300165,
+          "log1": 7380214,
+          "med0": 7381179,
+          "med1": 7500705,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          7303420475,
+          7303447225
+        ],
+        "reads_during_busy": 0,
+        "medium_start_vcd_ns": 7384480800,
+        "medium_end_vcd_ns": 7503982825,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 7308495375,
+            "grant_vcd_ns": 7383638075,
+            "launch_delay_us": 157.5,
+            "bus_wait_us": 75142.7
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 7383773325,
+            "grant_vcd_ns": 7383828575,
+            "launch_delay_us": 55436.875,
+            "bus_wait_us": 55.25
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 7383962575,
+            "grant_vcd_ns": 7384019075,
+            "launch_delay_us": 35618.025,
+            "bus_wait_us": 56.5
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 7384154075,
+            "grant_vcd_ns": 7384209825,
+            "launch_delay_us": 15810.95,
+            "bus_wait_us": 55.75
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 7388500450,
+            "grant_vcd_ns": 7388552950,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 52.5
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 7408499300,
+            "grant_vcd_ns": 7408550550,
+            "launch_delay_us": 157.0,
+            "bus_wait_us": 51.25
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 7428499625,
+            "grant_vcd_ns": 7428552125,
+            "launch_delay_us": 156.0,
+            "bus_wait_us": 52.5
+          }
+        ]
+      },
+      {
+        "round": 15,
+        "mcu": {
+          "n": 15,
+          "qpeak": 3,
+          "ownerq": 0,
+          "drop": 0,
+          "logger_prio": 4,
+          "log0": 7800167,
+          "log1": 7880196,
+          "med0": 7881172,
+          "med1": 8000788,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          7803411575,
+          7803438325
+        ],
+        "reads_during_busy": 0,
+        "medium_start_vcd_ns": 7884463875,
+        "medium_end_vcd_ns": 8004055650,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 7808485200,
+            "grant_vcd_ns": 7883608650,
+            "launch_delay_us": 157.75,
+            "bus_wait_us": 75123.45
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 7883743900,
+            "grant_vcd_ns": 7883801400,
+            "launch_delay_us": 55416.85,
+            "bus_wait_us": 57.5
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 7883936650,
+            "grant_vcd_ns": 7883993150,
+            "launch_delay_us": 35602.525,
+            "bus_wait_us": 56.5
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 7884128400,
+            "grant_vcd_ns": 7884185900,
+            "launch_delay_us": 15794.7,
+            "bus_wait_us": 57.5
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 7888489800,
+            "grant_vcd_ns": 7888541800,
+            "launch_delay_us": 156.5,
+            "bus_wait_us": 52.0
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 7908489625,
+            "grant_vcd_ns": 7908542125,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 52.5
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 7928491700,
+            "grant_vcd_ns": 7928543200,
+            "launch_delay_us": 157.5,
+            "bus_wait_us": 51.5
+          }
+        ]
+      },
+      {
+        "round": 16,
+        "mcu": {
+          "n": 16,
+          "qpeak": 3,
+          "ownerq": 0,
+          "drop": 0,
+          "logger_prio": 4,
+          "log0": 8300166,
+          "log1": 8380196,
+          "med0": 8381171,
+          "med1": 8500756,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          8303400650,
+          8303427400
+        ],
+        "reads_during_busy": 0,
+        "medium_start_vcd_ns": 8384452700,
+        "medium_end_vcd_ns": 8504013475,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 8308474800,
+            "grant_vcd_ns": 8383598725,
+            "launch_delay_us": 157.5,
+            "bus_wait_us": 75123.925
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 8383734225,
+            "grant_vcd_ns": 8383791225,
+            "launch_delay_us": 55418.1,
+            "bus_wait_us": 57.0
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 8383926225,
+            "grant_vcd_ns": 8383983225,
+            "launch_delay_us": 35602.275,
+            "bus_wait_us": 57.0
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 8384118475,
+            "grant_vcd_ns": 8384175225,
+            "launch_delay_us": 15795.925,
+            "bus_wait_us": 56.75
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 8388479375,
+            "grant_vcd_ns": 8388531875,
+            "launch_delay_us": 156.25,
+            "bus_wait_us": 52.5
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 8408477950,
+            "grant_vcd_ns": 8408529200,
+            "launch_delay_us": 156.25,
+            "bus_wait_us": 51.25
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 8428480800,
+            "grant_vcd_ns": 8428532800,
+            "launch_delay_us": 157.5,
+            "bus_wait_us": 52.0
+          }
+        ]
+      },
+      {
+        "round": 17,
+        "mcu": {
+          "n": 17,
+          "qpeak": 3,
+          "ownerq": 0,
+          "drop": 0,
+          "logger_prio": 4,
+          "log0": 8800174,
+          "log1": 8880215,
+          "med0": 8881186,
+          "med1": 9001299,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          8803398225,
+          8803424975
+        ],
+        "reads_during_busy": 0,
+        "medium_start_vcd_ns": 8884457300,
+        "medium_end_vcd_ns": 9004546300,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 8808466375,
+            "grant_vcd_ns": 8883607325,
+            "launch_delay_us": 157.0,
+            "bus_wait_us": 75140.95
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 8883742325,
+            "grant_vcd_ns": 8883798075,
+            "launch_delay_us": 55433.125,
+            "bus_wait_us": 55.75
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 8883933075,
+            "grant_vcd_ns": 8883989575,
+            "launch_delay_us": 35615.525,
+            "bus_wait_us": 56.5
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 8884124825,
+            "grant_vcd_ns": 8884181075,
+            "launch_delay_us": 15807.7,
+            "bus_wait_us": 56.25
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 8888473450,
+            "grant_vcd_ns": 8888525450,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 52.0
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 8908472550,
+            "grant_vcd_ns": 8908525050,
+            "launch_delay_us": 156.25,
+            "bus_wait_us": 52.5
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 8928474375,
+            "grant_vcd_ns": 8928526375,
+            "launch_delay_us": 157.5,
+            "bus_wait_us": 52.0
+          }
+        ]
+      },
+      {
+        "round": 18,
+        "mcu": {
+          "n": 18,
+          "qpeak": 3,
+          "ownerq": 0,
+          "drop": 0,
+          "logger_prio": 4,
+          "log0": 9300174,
+          "log1": 9380221,
+          "med0": 9381194,
+          "med1": 9501276,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          9303387325,
+          9303414075
+        ],
+        "reads_during_busy": 0,
+        "medium_start_vcd_ns": 9384454625,
+        "medium_end_vcd_ns": 9504512875,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 9308456200,
+            "grant_vcd_ns": 9383604150,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 75147.95
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 9383739900,
+            "grant_vcd_ns": 9383795650,
+            "launch_delay_us": 55441.85,
+            "bus_wait_us": 55.75
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 9383930400,
+            "grant_vcd_ns": 9383987150,
+            "launch_delay_us": 35623.025,
+            "bus_wait_us": 56.75
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 9384122650,
+            "grant_vcd_ns": 9384179650,
+            "launch_delay_us": 15816.45,
+            "bus_wait_us": 57.0
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 9388462550,
+            "grant_vcd_ns": 9388515050,
+            "launch_delay_us": 156.0,
+            "bus_wait_us": 52.5
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 9408461875,
+            "grant_vcd_ns": 9408513125,
+            "launch_delay_us": 156.5,
+            "bus_wait_us": 51.25
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 9428463450,
+            "grant_vcd_ns": 9428515700,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 52.25
+          }
+        ]
+      },
+      {
+        "round": 19,
+        "mcu": {
+          "n": 19,
+          "qpeak": 3,
+          "ownerq": 0,
+          "drop": 0,
+          "logger_prio": 4,
+          "log0": 9800175,
+          "log1": 9880209,
+          "med0": 9881181,
+          "med1": 10001354,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          9803378400,
+          9803405150
+        ],
+        "reads_during_busy": 0,
+        "medium_start_vcd_ns": 9884431450,
+        "medium_end_vcd_ns": 10004579950,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 9808445550,
+            "grant_vcd_ns": 9883578725,
+            "launch_delay_us": 156.5,
+            "bus_wait_us": 75133.175
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 9883712975,
+            "grant_vcd_ns": 9883771475,
+            "launch_delay_us": 55424.35,
+            "bus_wait_us": 58.5
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 9883905725,
+            "grant_vcd_ns": 9883962975,
+            "launch_delay_us": 35608.525,
+            "bus_wait_us": 57.25
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 9884097225,
+            "grant_vcd_ns": 9884155475,
+            "launch_delay_us": 15800.425,
+            "bus_wait_us": 58.25
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 9888452625,
+            "grant_vcd_ns": 9888504625,
+            "launch_delay_us": 156.25,
+            "bus_wait_us": 52.0
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 9908451950,
+            "grant_vcd_ns": 9908504450,
+            "launch_delay_us": 156.0,
+            "bus_wait_us": 52.5
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 9928454550,
+            "grant_vcd_ns": 9928506300,
+            "launch_delay_us": 157.25,
+            "bus_wait_us": 51.75
+          }
+        ]
+      },
+      {
+        "round": 20,
+        "mcu": {
+          "n": 20,
+          "qpeak": 3,
+          "ownerq": 0,
+          "drop": 0,
+          "logger_prio": 4,
+          "log0": 10300175,
+          "log1": 10380209,
+          "med0": 10381181,
+          "med1": 10501325,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          10303367475,
+          10303394225
+        ],
+        "reads_during_busy": 0,
+        "medium_start_vcd_ns": 10384421050,
+        "medium_end_vcd_ns": 10504540550,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 10308434875,
+            "grant_vcd_ns": 10383568800,
+            "launch_delay_us": 156.0,
+            "bus_wait_us": 75133.925
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 10383703300,
+            "grant_vcd_ns": 10383761050,
+            "launch_delay_us": 55425.85,
+            "bus_wait_us": 57.75
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 10383894800,
+            "grant_vcd_ns": 10383952550,
+            "launch_delay_us": 35607.75,
+            "bus_wait_us": 57.75
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 10384087550,
+            "grant_vcd_ns": 10384145300,
+            "launch_delay_us": 15801.925,
+            "bus_wait_us": 57.75
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 10388442200,
+            "grant_vcd_ns": 10388494700,
+            "launch_delay_us": 156.0,
+            "bus_wait_us": 52.5
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 10408441300,
+            "grant_vcd_ns": 10408493300,
+            "launch_delay_us": 156.5,
+            "bus_wait_us": 52.0
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 10428443625,
+            "grant_vcd_ns": 10428496125,
+            "launch_delay_us": 156.5,
+            "bus_wait_us": 52.5
+          }
+        ]
+      },
+      {
+        "round": 21,
+        "mcu": {
+          "n": 21,
+          "qpeak": 3,
+          "ownerq": 0,
+          "drop": 0,
+          "logger_prio": 4,
+          "log0": 10800175,
+          "log1": 10880209,
+          "med0": 10881181,
+          "med1": 11001354,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          10803357550,
+          10803384300
+        ],
+        "reads_during_busy": 0,
+        "medium_start_vcd_ns": 10884410625,
+        "medium_end_vcd_ns": 11004559375,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 10808424700,
+            "grant_vcd_ns": 10883557900,
+            "launch_delay_us": 156.5,
+            "bus_wait_us": 75133.2
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 10883692150,
+            "grant_vcd_ns": 10883750650,
+            "launch_delay_us": 55424.35,
+            "bus_wait_us": 58.5
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 10883884575,
+            "grant_vcd_ns": 10883941825,
+            "launch_delay_us": 35608.2,
+            "bus_wait_us": 57.25
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 10884076325,
+            "grant_vcd_ns": 10884134825,
+            "launch_delay_us": 15800.375,
+            "bus_wait_us": 58.5
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 10888432300,
+            "grant_vcd_ns": 10888484050,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 51.75
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 10908431125,
+            "grant_vcd_ns": 10908483625,
+            "launch_delay_us": 156.0,
+            "bus_wait_us": 52.5
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 10928433200,
+            "grant_vcd_ns": 10928485200,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 52.0
+          }
+        ]
+      },
+      {
+        "round": 22,
+        "mcu": {
+          "n": 22,
+          "qpeak": 3,
+          "ownerq": 0,
+          "drop": 0,
+          "logger_prio": 4,
+          "log0": 11300175,
+          "log1": 11380209,
+          "med0": 11381181,
+          "med1": 11501326,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          11303346650,
+          11303373400
+        ],
+        "reads_during_busy": 0,
+        "medium_start_vcd_ns": 11384399700,
+        "medium_end_vcd_ns": 11504520700,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 11308414050,
+            "grant_vcd_ns": 11383547975,
+            "launch_delay_us": 156.0,
+            "bus_wait_us": 75133.925
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 11383682475,
+            "grant_vcd_ns": 11383740225,
+            "launch_delay_us": 55425.85,
+            "bus_wait_us": 57.75
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 11383873975,
+            "grant_vcd_ns": 11383931725,
+            "launch_delay_us": 35607.775,
+            "bus_wait_us": 57.75
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 11384066225,
+            "grant_vcd_ns": 11384123975,
+            "launch_delay_us": 15801.425,
+            "bus_wait_us": 57.75
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 11388422875,
+            "grant_vcd_ns": 11388475375,
+            "launch_delay_us": 157.5,
+            "bus_wait_us": 52.5
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 11408420700,
+            "grant_vcd_ns": 11408472700,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 52.0
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 11428422800,
+            "grant_vcd_ns": 11428475300,
+            "launch_delay_us": 156.5,
+            "bus_wait_us": 52.5
+          }
+        ]
+      },
+      {
+        "round": 23,
+        "mcu": {
+          "n": 23,
+          "qpeak": 3,
+          "ownerq": 0,
+          "drop": 0,
+          "logger_prio": 4,
+          "log0": 11800176,
+          "log1": 11880220,
+          "med0": 11881190,
+          "med1": 12001429,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          11803337725,
+          11803364475
+        ],
+        "reads_during_busy": 0,
+        "medium_start_vcd_ns": 11884400050,
+        "medium_end_vcd_ns": 12004613300,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 11808405625,
+            "grant_vcd_ns": 11883550050,
+            "launch_delay_us": 157.0,
+            "bus_wait_us": 75144.425
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 11883684550,
+            "grant_vcd_ns": 11883740550,
+            "launch_delay_us": 55437.1,
+            "bus_wait_us": 56.0
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 11883874800,
+            "grant_vcd_ns": 11883931300,
+            "launch_delay_us": 35618.0,
+            "bus_wait_us": 56.5
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 11884066050,
+            "grant_vcd_ns": 11884122300,
+            "launch_delay_us": 15809.675,
+            "bus_wait_us": 56.25
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 11888412950,
+            "grant_vcd_ns": 11888464950,
+            "launch_delay_us": 157.0,
+            "bus_wait_us": 52.0
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 11908412800,
+            "grant_vcd_ns": 11908465300,
+            "launch_delay_us": 157.25,
+            "bus_wait_us": 52.5
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 11928413625,
+            "grant_vcd_ns": 11928466125,
+            "launch_delay_us": 157.5,
+            "bus_wait_us": 52.5
+          }
+        ]
+      },
+      {
+        "round": 24,
+        "mcu": {
+          "n": 24,
+          "qpeak": 3,
+          "ownerq": 0,
+          "drop": 0,
+          "logger_prio": 4,
+          "log0": 12300176,
+          "log1": 12380207,
+          "med0": 12381181,
+          "med1": 12501387,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          12303326800,
+          12303353550
+        ],
+        "reads_during_busy": 0,
+        "medium_start_vcd_ns": 12384379125,
+        "medium_end_vcd_ns": 12504561375,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 12308393700,
+            "grant_vcd_ns": 12383526150,
+            "launch_delay_us": 156.0,
+            "bus_wait_us": 75132.45
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 12383660900,
+            "grant_vcd_ns": 12383718900,
+            "launch_delay_us": 55424.6,
+            "bus_wait_us": 58.0
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 12383852650,
+            "grant_vcd_ns": 12383910650,
+            "launch_delay_us": 35606.025,
+            "bus_wait_us": 58.0
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 12384045150,
+            "grant_vcd_ns": 12384102900,
+            "launch_delay_us": 15800.7,
+            "bus_wait_us": 57.75
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 12388402550,
+            "grant_vcd_ns": 12388455050,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 52.5
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 12408399875,
+            "grant_vcd_ns": 12408451875,
+            "launch_delay_us": 156.25,
+            "bus_wait_us": 52.0
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 12428403700,
+            "grant_vcd_ns": 12428456700,
+            "launch_delay_us": 157.75,
+            "bus_wait_us": 53.0
+          }
+        ]
+      },
+      {
+        "round": 25,
+        "mcu": {
+          "n": 25,
+          "qpeak": 3,
+          "ownerq": 0,
+          "drop": 0,
+          "logger_prio": 4,
+          "log0": 12800175,
+          "log1": 12880209,
+          "med0": 12881181,
+          "med1": 13001354,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          12803315900,
+          12803342650
+        ],
+        "reads_during_busy": 0,
+        "medium_start_vcd_ns": 12884368950,
+        "medium_end_vcd_ns": 13004517450,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 12808383300,
+            "grant_vcd_ns": 12883516225,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 75132.925
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 12883650475,
+            "grant_vcd_ns": 12883708975,
+            "launch_delay_us": 55424.35,
+            "bus_wait_us": 58.5
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 12883842975,
+            "grant_vcd_ns": 12883900225,
+            "launch_delay_us": 35608.275,
+            "bus_wait_us": 57.25
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 12884034475,
+            "grant_vcd_ns": 12884092975,
+            "launch_delay_us": 15800.175,
+            "bus_wait_us": 58.5
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 12888390125,
+            "grant_vcd_ns": 12888442125,
+            "launch_delay_us": 156.25,
+            "bus_wait_us": 52.0
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 12908389450,
+            "grant_vcd_ns": 12908441950,
+            "launch_delay_us": 156.0,
+            "bus_wait_us": 52.5
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 12928391550,
+            "grant_vcd_ns": 12928443550,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 52.0
+          }
+        ]
+      },
+      {
+        "round": 26,
+        "mcu": {
+          "n": 26,
+          "qpeak": 3,
+          "ownerq": 0,
+          "drop": 0,
+          "logger_prio": 4,
+          "log0": 13300175,
+          "log1": 13380220,
+          "med0": 13381193,
+          "med1": 13501336,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          13303304975,
+          13303331725
+        ],
+        "reads_during_busy": 0,
+        "medium_start_vcd_ns": 13384369300,
+        "medium_end_vcd_ns": 13504488800,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 13308373125,
+            "grant_vcd_ns": 13383520300,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 75147.175
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 13383656050,
+            "grant_vcd_ns": 13383712050,
+            "launch_delay_us": 55441.1,
+            "bus_wait_us": 56.0
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 13383846800,
+            "grant_vcd_ns": 13383903550,
+            "launch_delay_us": 35622.25,
+            "bus_wait_us": 56.75
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 13384038300,
+            "grant_vcd_ns": 13384094550,
+            "launch_delay_us": 15815.175,
+            "bus_wait_us": 56.25
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 13388379700,
+            "grant_vcd_ns": 13388432200,
+            "launch_delay_us": 156.0,
+            "bus_wait_us": 52.5
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 13408378800,
+            "grant_vcd_ns": 13408430800,
+            "launch_delay_us": 156.5,
+            "bus_wait_us": 52.0
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 13428381125,
+            "grant_vcd_ns": 13428433625,
+            "launch_delay_us": 156.5,
+            "bus_wait_us": 52.5
+          }
+        ]
+      },
+      {
+        "round": 27,
+        "mcu": {
+          "n": 27,
+          "qpeak": 3,
+          "ownerq": 0,
+          "drop": 0,
+          "logger_prio": 4,
+          "log0": 13800176,
+          "log1": 13880220,
+          "med0": 13881192,
+          "med1": 14001426,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          13803296050,
+          13803322800
+        ],
+        "reads_during_busy": 0,
+        "medium_start_vcd_ns": 13884357625,
+        "medium_end_vcd_ns": 14004568875,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 13808363950,
+            "grant_vcd_ns": 13883508400,
+            "launch_delay_us": 157.0,
+            "bus_wait_us": 75144.45
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 13883642900,
+            "grant_vcd_ns": 13883698900,
+            "launch_delay_us": 55437.1,
+            "bus_wait_us": 56.0
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 13883833900,
+            "grant_vcd_ns": 13883890150,
+            "launch_delay_us": 35618.775,
+            "bus_wait_us": 56.25
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 13884024900,
+            "grant_vcd_ns": 13884081900,
+            "launch_delay_us": 15810.2,
+            "bus_wait_us": 57.0
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 13888371300,
+            "grant_vcd_ns": 13888423300,
+            "launch_delay_us": 157.0,
+            "bus_wait_us": 52.0
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 13908370625,
+            "grant_vcd_ns": 13908423125,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 52.5
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 13928371200,
+            "grant_vcd_ns": 13928422950,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 51.75
+          }
+        ]
+      },
+      {
+        "round": 28,
+        "mcu": {
+          "n": 28,
+          "qpeak": 3,
+          "ownerq": 0,
+          "drop": 0,
+          "logger_prio": 4,
+          "log0": 14300176,
+          "log1": 14380217,
+          "med0": 14381188,
+          "med1": 14501393,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          14303285150,
+          14303311900
+        ],
+        "reads_during_busy": 0,
+        "medium_start_vcd_ns": 14384345200,
+        "medium_end_vcd_ns": 14504525700,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 14308352050,
+            "grant_vcd_ns": 14383494975,
+            "launch_delay_us": 156.0,
+            "bus_wait_us": 75142.925
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 14383629975,
+            "grant_vcd_ns": 14383684725,
+            "launch_delay_us": 55435.35,
+            "bus_wait_us": 54.75
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 14383819225,
+            "grant_vcd_ns": 14383876225,
+            "launch_delay_us": 35614.275,
+            "bus_wait_us": 57.0
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 14384011975,
+            "grant_vcd_ns": 14384068225,
+            "launch_delay_us": 15809.175,
+            "bus_wait_us": 56.25
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 14388360875,
+            "grant_vcd_ns": 14388413375,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 52.5
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 14408358200,
+            "grant_vcd_ns": 14408410200,
+            "launch_delay_us": 156.25,
+            "bus_wait_us": 52.0
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 14428360800,
+            "grant_vcd_ns": 14428413050,
+            "launch_delay_us": 156.5,
+            "bus_wait_us": 52.25
+          }
+        ]
+      },
+      {
+        "round": 29,
+        "mcu": {
+          "n": 29,
+          "qpeak": 3,
+          "ownerq": 0,
+          "drop": 0,
+          "logger_prio": 4,
+          "log0": 14800176,
+          "log1": 14880220,
+          "med0": 14881190,
+          "med1": 15001427,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          14803275225,
+          14803301975
+        ],
+        "reads_during_busy": 0,
+        "medium_start_vcd_ns": 14884337550,
+        "medium_end_vcd_ns": 15004549050,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 14808343125,
+            "grant_vcd_ns": 14883487550,
+            "launch_delay_us": 157.0,
+            "bus_wait_us": 75144.425
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 14883622050,
+            "grant_vcd_ns": 14883678050,
+            "launch_delay_us": 55437.1,
+            "bus_wait_us": 56.0
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 14883812300,
+            "grant_vcd_ns": 14883868800,
+            "launch_delay_us": 35618.0,
+            "bus_wait_us": 56.5
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 14884003550,
+            "grant_vcd_ns": 14884059800,
+            "launch_delay_us": 15809.675,
+            "bus_wait_us": 56.25
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 14888350700,
+            "grant_vcd_ns": 14888402700,
+            "launch_delay_us": 157.25,
+            "bus_wait_us": 52.0
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 14908349800,
+            "grant_vcd_ns": 14908402300,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 52.5
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 14928350375,
+            "grant_vcd_ns": 14928402125,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 51.75
+          }
+        ]
+      },
+      {
+        "round": 30,
+        "mcu": {
+          "n": 30,
+          "qpeak": 3,
+          "ownerq": 0,
+          "drop": 0,
+          "logger_prio": 4,
+          "log0": 15300176,
+          "log1": 15380207,
+          "med0": 15381181,
+          "med1": 15501386,
+          "work": 50000,
+          "hash": 1540135342
+        },
+        "logger_transfer_vcd_ns": [
+          15303264300,
+          15303291050
+        ],
+        "reads_during_busy": 0,
+        "medium_start_vcd_ns": 15384316625,
+        "medium_end_vcd_ns": 15504497875,
+        "samples": [
+          {
+            "index": 0,
+            "launch_vcd_ns": 15308331200,
+            "grant_vcd_ns": 15383463650,
+            "launch_delay_us": 156.0,
+            "bus_wait_us": 75132.45
+          },
+          {
+            "index": 1,
+            "launch_vcd_ns": 15383598400,
+            "grant_vcd_ns": 15383656400,
+            "launch_delay_us": 55424.6,
+            "bus_wait_us": 58.0
+          },
+          {
+            "index": 2,
+            "launch_vcd_ns": 15383790150,
+            "grant_vcd_ns": 15383848150,
+            "launch_delay_us": 35606.025,
+            "bus_wait_us": 58.0
+          },
+          {
+            "index": 3,
+            "launch_vcd_ns": 15383982650,
+            "grant_vcd_ns": 15384040400,
+            "launch_delay_us": 15800.7,
+            "bus_wait_us": 57.75
+          },
+          {
+            "index": 4,
+            "launch_vcd_ns": 15388340550,
+            "grant_vcd_ns": 15388392800,
+            "launch_delay_us": 157.25,
+            "bus_wait_us": 52.25
+          },
+          {
+            "index": 5,
+            "launch_vcd_ns": 15408337875,
+            "grant_vcd_ns": 15408389875,
+            "launch_delay_us": 156.75,
+            "bus_wait_us": 52.0
+          },
+          {
+            "index": 6,
+            "launch_vcd_ns": 15428339950,
+            "grant_vcd_ns": 15428392200,
+            "launch_delay_us": 156.5,
+            "bus_wait_us": 52.25
+          }
+        ]
+      }
+    ],
+    "sha256": {
+      "inputs.json": "d33279feb1df4ff0f14eacd06fd6866b6d2a5be8da34ce43bc72f92360656531",
+      "firmware.elf": "710c251862b43816d11d9e752282609150f48b6d0d98957974953f3cf8242fb6",
+      "firmware.hex": "6bc7d99e04da95823a601df35a914490175e17622f409482a7c128a946c880e8",
+      "firmware.bin": "55fe2eb65ee6199e82a32591f2a815f80e7781ed742047e6cc7abb10c113b00f",
+      "dew-stimulus.chip.wasm": "150787a450d6aed877f8c3a93ebc96664b681e25122cd148e6f6c3676c3e48c4",
+      "diagram.json": "317db9735878ea7c4870e9eb58ed2d118a31a2e0509018b4c0473820754c899d",
+      "wokwi.toml": "6677704c99dd0750d5824ff1b34d067512fa6eed7b38f1cb30cbd6a1916bbf5c",
+      "preflight.json": "099fdc1d11bc2f2eb4c57fce6e1e4f408106d6112bf1c38ef88599c381a9ea13",
+      "raw.vcd": "d6ee561e94ecf291f297f983d0864a5d22108627e61452b8281f7b65cb09d682",
+      "raw-uart.log": "4237b949079fc98fabdae7f0640f30abecd7ced1c58e8fabc9e002b3dc790fc5",
+      "native-uart.log": "dd25aa47815c9162bab04de16022a01d267cb6cae8daf871ede8b37dadbdb572",
+      "vscode-control.events.jsonl": "7e4ec516ab0bb0211d3ab1e6b77fe93c1d3e26688716c786e6e4b9745230e2dd"
+    }
+  }
+}

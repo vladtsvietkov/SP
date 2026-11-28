@@ -1,0 +1,1166 @@
+{
+  "status": "verified",
+  "experiment": "bus",
+  "scope": "BMP180 I2C owner only. UART IRQ posts a diagnostic request to its queue; measured service does not issue a second I2C transaction. SPI disabled in both modes.",
+  "engine": "Wokwi 4.1.0",
+  "board": "Nucleo-C031C6 @ 48 MHz, 1000 Hz tick",
+  "build_id": "lab5-a22343e17d588aa2",
+  "build": "builds/full-v32-qp02-bmp-wait/result.json",
+  "diagram_difference": "stimulus mode only",
+  "event_driven": {
+    "stand": "stands/bus-qp02-event",
+    "mode": "event",
+    "end_vcd_ms": 33882.195925,
+    "last_live_mcu_ms": 33043,
+    "rfc2217_lines_corresponding": 120,
+    "sha256": {
+      "inputs.json": "b7e3ac902793edf44d55ef6e24583fdd7b0d96367a5b6476e1dda9c869c22753",
+      "firmware.elf": "e174c0eeccdb64f2d1aaf4c7652f921e60a81f9a0784bcccdf2ba91d64e49c8c",
+      "firmware.hex": "5dbef421815026b244f173c5b7c7825e13b79784e854a7b32c0fe1eb7234b839",
+      "diagram.json": "e9c874df595cbd6d39b6d19ebb5c57e868664e80d90130979ba0082a70d05a14",
+      "dew-stimulus.chip.wasm": "4e4d9442a1d4c4ecaf85ccab987ff705fcbe374238ceae60ff5fe4a381193b16",
+      "wokwi.toml": "518b211b875cfcdb17dbd707cd11e574427e24819e8e1c70d86e669633f1f7fb",
+      "journal.initial.img": "bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8",
+      "journal.img": "bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8",
+      "preflight.json": "ea09137af0872841bfa50e5e5b40c3fc46b09f47213f6dbb8c5fbccee12486e0",
+      "raw.vcd": "e0b378715684dfabb9e0b5ac31fae2e9f3e94b7025b27e700af2ba5d3f002e79",
+      "raw-uart.log": "ed2c37bee767d98693bba80dee77f2a88f8c598a87c7d089ae05da5e0ffaca43",
+      "native-uart.log": "ed2c37bee767d98693bba80dee77f2a88f8c598a87c7d089ae05da5e0ffaca43",
+      "vscode-control.events.jsonl": "06cdecf600c573e5efed1229bb018ad5dc15378e74d333d6a57d0b34e8647c72"
+    },
+    "windows": [
+      {
+        "index": 1,
+        "hold_vcd_ns": [
+          1040745125,
+          1045845975
+        ],
+        "rx_stop_vcd_ns": 1042327590.2777778,
+        "service_vcd_ns": 1042624600,
+        "bmp_uart_vcd_ns": 1168290975,
+        "bmp_mcu_ms": 1161,
+        "bmp_duration_mcu_us": 152077,
+        "wait_vcd_us": 5100.85,
+        "probe_from_hold_us": 1582.465277777791,
+        "rx_to_service_us": 297.00972222220895,
+        "served_during_hold": true
+      },
+      {
+        "index": 2,
+        "hold_vcd_ns": [
+          2040762800,
+          2045831875
+        ],
+        "rx_stop_vcd_ns": 2042345265.2777777,
+        "service_vcd_ns": 2042634250,
+        "bmp_uart_vcd_ns": 2168454400,
+        "bmp_mcu_ms": 2161,
+        "bmp_duration_mcu_us": 152141,
+        "wait_vcd_us": 5069.075,
+        "probe_from_hold_us": 1582.4652777776719,
+        "rx_to_service_us": 288.9847222223282,
+        "served_during_hold": true
+      },
+      {
+        "index": 3,
+        "hold_vcd_ns": [
+          3048202825,
+          3052786975
+        ],
+        "rx_stop_vcd_ns": 3049785290.2777777,
+        "service_vcd_ns": 3050024650,
+        "bmp_uart_vcd_ns": 3194267025,
+        "bmp_mcu_ms": 3185,
+        "bmp_duration_mcu_us": 170480,
+        "wait_vcd_us": 4584.15,
+        "probe_from_hold_us": 1582.4652777776719,
+        "rx_to_service_us": 239.35972222232817,
+        "served_during_hold": true
+      },
+      {
+        "index": 4,
+        "hold_vcd_ns": [
+          4048054225,
+          4052766875
+        ],
+        "rx_stop_vcd_ns": 4049636690.2777777,
+        "service_vcd_ns": 4049869300,
+        "bmp_uart_vcd_ns": 4193994200,
+        "bmp_mcu_ms": 4184,
+        "bmp_duration_mcu_us": 170312,
+        "wait_vcd_us": 4712.65,
+        "probe_from_hold_us": 1582.4652777776719,
+        "rx_to_service_us": 232.60972222232817,
+        "served_during_hold": true
+      },
+      {
+        "index": 5,
+        "hold_vcd_ns": [
+          5054352275,
+          5058745925
+        ],
+        "rx_stop_vcd_ns": 5055934740.277778,
+        "service_vcd_ns": 5056171850,
+        "bmp_uart_vcd_ns": 5196773550,
+        "bmp_mcu_ms": 5187,
+        "bmp_duration_mcu_us": 166770,
+        "wait_vcd_us": 4393.65,
+        "probe_from_hold_us": 1582.4652777776719,
+        "rx_to_service_us": 237.10972222232817,
+        "served_during_hold": true
+      },
+      {
+        "index": 6,
+        "hold_vcd_ns": [
+          6048015825,
+          6052724475
+        ],
+        "rx_stop_vcd_ns": 6049598290.277778,
+        "service_vcd_ns": 6049831150,
+        "bmp_uart_vcd_ns": 6193938775,
+        "bmp_mcu_ms": 6184,
+        "bmp_duration_mcu_us": 170296,
+        "wait_vcd_us": 4708.65,
+        "probe_from_hold_us": 1582.4652777776719,
+        "rx_to_service_us": 232.85972222232817,
+        "served_during_hold": true
+      },
+      {
+        "index": 7,
+        "hold_vcd_ns": [
+          7047979000,
+          7052703625
+        ],
+        "rx_stop_vcd_ns": 7049561465.277778,
+        "service_vcd_ns": 7049792575,
+        "bmp_uart_vcd_ns": 7193953950,
+        "bmp_mcu_ms": 7184,
+        "bmp_duration_mcu_us": 170328,
+        "wait_vcd_us": 4724.625,
+        "probe_from_hold_us": 1582.4652777776719,
+        "rx_to_service_us": 231.10972222232817,
+        "served_during_hold": true
+      },
+      {
+        "index": 8,
+        "hold_vcd_ns": [
+          8047986150,
+          8052682800
+        ],
+        "rx_stop_vcd_ns": 8049568615.277778,
+        "service_vcd_ns": 8049800975,
+        "bmp_uart_vcd_ns": 8193930625,
+        "bmp_mcu_ms": 8184,
+        "bmp_duration_mcu_us": 170327,
+        "wait_vcd_us": 4696.65,
+        "probe_from_hold_us": 1582.4652777776719,
+        "rx_to_service_us": 232.35972222232817,
+        "served_during_hold": true
+      },
+      {
+        "index": 9,
+        "hold_vcd_ns": [
+          9047944825,
+          9052661975
+        ],
+        "rx_stop_vcd_ns": 9049527290.277779,
+        "service_vcd_ns": 9049759150,
+        "bmp_uart_vcd_ns": 9193913025,
+        "bmp_mcu_ms": 9184,
+        "bmp_duration_mcu_us": 170338,
+        "wait_vcd_us": 4717.15,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 231.8597222213745,
+        "served_during_hold": true
+      },
+      {
+        "index": 10,
+        "hold_vcd_ns": [
+          10054230125,
+          10058642000
+        ],
+        "rx_stop_vcd_ns": 10055812590.277779,
+        "service_vcd_ns": 10056049700,
+        "bmp_uart_vcd_ns": 10197879375,
+        "bmp_mcu_ms": 10188,
+        "bmp_duration_mcu_us": 167984,
+        "wait_vcd_us": 4411.875,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 237.1097222213745,
+        "served_during_hold": true
+      },
+      {
+        "index": 11,
+        "hold_vcd_ns": [
+          11047923150,
+          11052620300
+        ],
+        "rx_stop_vcd_ns": 11049505640.277779,
+        "service_vcd_ns": 11049737725,
+        "bmp_uart_vcd_ns": 11193890100,
+        "bmp_mcu_ms": 11184,
+        "bmp_duration_mcu_us": 170340,
+        "wait_vcd_us": 4697.15,
+        "probe_from_hold_us": 1582.4902777786256,
+        "rx_to_service_us": 232.0847222213745,
+        "served_during_hold": true
+      },
+      {
+        "index": 12,
+        "hold_vcd_ns": [
+          12047887575,
+          12052600225
+        ],
+        "rx_stop_vcd_ns": 12049470065.277779,
+        "service_vcd_ns": 12049702650,
+        "bmp_uart_vcd_ns": 12193876025,
+        "bmp_mcu_ms": 12184,
+        "bmp_duration_mcu_us": 170347,
+        "wait_vcd_us": 4712.65,
+        "probe_from_hold_us": 1582.4902777786256,
+        "rx_to_service_us": 232.5847222213745,
+        "served_during_hold": true
+      },
+      {
+        "index": 13,
+        "hold_vcd_ns": [
+          13047865225,
+          13052579375
+        ],
+        "rx_stop_vcd_ns": 13049447690.277779,
+        "service_vcd_ns": 13049679800,
+        "bmp_uart_vcd_ns": 13193892700,
+        "bmp_mcu_ms": 13184,
+        "bmp_duration_mcu_us": 170373,
+        "wait_vcd_us": 4714.15,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 232.1097222213745,
+        "served_during_hold": true
+      },
+      {
+        "index": 14,
+        "hold_vcd_ns": [
+          14047849150,
+          14052557800
+        ],
+        "rx_stop_vcd_ns": 14049431615.277779,
+        "service_vcd_ns": 14049664475,
+        "bmp_uart_vcd_ns": 14193925350,
+        "bmp_mcu_ms": 14184,
+        "bmp_duration_mcu_us": 170344,
+        "wait_vcd_us": 4708.65,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 232.8597222213745,
+        "served_during_hold": true
+      },
+      {
+        "index": 15,
+        "hold_vcd_ns": [
+          15054135450,
+          15058537850
+        ],
+        "rx_stop_vcd_ns": 15055717915.277779,
+        "service_vcd_ns": 15055954775,
+        "bmp_uart_vcd_ns": 15197754200,
+        "bmp_mcu_ms": 15188,
+        "bmp_duration_mcu_us": 167952,
+        "wait_vcd_us": 4402.4,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 236.8597222213745,
+        "served_during_hold": true
+      },
+      {
+        "index": 16,
+        "hold_vcd_ns": [
+          16047819475,
+          16052516125
+        ],
+        "rx_stop_vcd_ns": 16049401940.277779,
+        "service_vcd_ns": 16049634300,
+        "bmp_uart_vcd_ns": 16193904950,
+        "bmp_mcu_ms": 16184,
+        "bmp_duration_mcu_us": 170360,
+        "wait_vcd_us": 4696.65,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 232.3597222213745,
+        "served_during_hold": true
+      },
+      {
+        "index": 17,
+        "hold_vcd_ns": [
+          17047778150,
+          17052495300
+        ],
+        "rx_stop_vcd_ns": 17049360615.277779,
+        "service_vcd_ns": 17049592475,
+        "bmp_uart_vcd_ns": 17193818850,
+        "bmp_mcu_ms": 17184,
+        "bmp_duration_mcu_us": 170372,
+        "wait_vcd_us": 4717.15,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 231.8597222213745,
+        "served_during_hold": true
+      },
+      {
+        "index": 18,
+        "hold_vcd_ns": [
+          18047769325,
+          18052474475
+        ],
+        "rx_stop_vcd_ns": 18049351790.27778,
+        "service_vcd_ns": 18049584650,
+        "bmp_uart_vcd_ns": 18193867025,
+        "bmp_mcu_ms": 18184,
+        "bmp_duration_mcu_us": 170361,
+        "wait_vcd_us": 4705.15,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 232.8597222213745,
+        "served_during_hold": true
+      },
+      {
+        "index": 19,
+        "hold_vcd_ns": [
+          19047756475,
+          19052453625
+        ],
+        "rx_stop_vcd_ns": 19049338940.27778,
+        "service_vcd_ns": 19049571050,
+        "bmp_uart_vcd_ns": 19193800200,
+        "bmp_mcu_ms": 19184,
+        "bmp_duration_mcu_us": 170382,
+        "wait_vcd_us": 4697.15,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 232.1097222213745,
+        "served_during_hold": true
+      },
+      {
+        "index": 20,
+        "hold_vcd_ns": [
+          20054031275,
+          20058434175
+        ],
+        "rx_stop_vcd_ns": 20055613740.27778,
+        "service_vcd_ns": 20055851600,
+        "bmp_uart_vcd_ns": 20197811025,
+        "bmp_mcu_ms": 20188,
+        "bmp_duration_mcu_us": 168104,
+        "wait_vcd_us": 4402.9,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 237.8597222213745,
+        "served_during_hold": true
+      },
+      {
+        "index": 21,
+        "hold_vcd_ns": [
+          21047698575,
+          21052412725
+        ],
+        "rx_stop_vcd_ns": 21049281040.27778,
+        "service_vcd_ns": 21049513150,
+        "bmp_uart_vcd_ns": 21193746775,
+        "bmp_mcu_ms": 21184,
+        "bmp_duration_mcu_us": 170374,
+        "wait_vcd_us": 4714.15,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 232.1097222213745,
+        "served_during_hold": true
+      },
+      {
+        "index": 22,
+        "hold_vcd_ns": [
+          22047669750,
+          22052391125
+        ],
+        "rx_stop_vcd_ns": 22049252215.27778,
+        "service_vcd_ns": 22049484325,
+        "bmp_uart_vcd_ns": 22193797200,
+        "bmp_mcu_ms": 22184,
+        "bmp_duration_mcu_us": 170364,
+        "wait_vcd_us": 4721.375,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 232.1097222213745,
+        "served_during_hold": true
+      },
+      {
+        "index": 23,
+        "hold_vcd_ns": [
+          23047645650,
+          23052370300
+        ],
+        "rx_stop_vcd_ns": 23049228115.27778,
+        "service_vcd_ns": 23049459225,
+        "bmp_uart_vcd_ns": 23193758125,
+        "bmp_mcu_ms": 23184,
+        "bmp_duration_mcu_us": 170342,
+        "wait_vcd_us": 4724.65,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 231.1097222213745,
+        "served_during_hold": true
+      },
+      {
+        "index": 24,
+        "hold_vcd_ns": [
+          24047652825,
+          24052349475
+        ],
+        "rx_stop_vcd_ns": 24049235290.27778,
+        "service_vcd_ns": 24049467650,
+        "bmp_uart_vcd_ns": 24193750525,
+        "bmp_mcu_ms": 24184,
+        "bmp_duration_mcu_us": 170358,
+        "wait_vcd_us": 4696.65,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 232.3597222213745,
+        "served_during_hold": true
+      },
+      {
+        "index": 25,
+        "hold_vcd_ns": [
+          25053912125,
+          25058329500
+        ],
+        "rx_stop_vcd_ns": 25055494590.27778,
+        "service_vcd_ns": 25055732450,
+        "bmp_uart_vcd_ns": 25197354375,
+        "bmp_mcu_ms": 25188,
+        "bmp_duration_mcu_us": 167748,
+        "wait_vcd_us": 4417.375,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 237.8597222213745,
+        "served_during_hold": true
+      },
+      {
+        "index": 26,
+        "hold_vcd_ns": [
+          26047602650,
+          26052307800
+        ],
+        "rx_stop_vcd_ns": 26049185115.27778,
+        "service_vcd_ns": 26049417975,
+        "bmp_uart_vcd_ns": 26193712125,
+        "bmp_mcu_ms": 26184,
+        "bmp_duration_mcu_us": 170357,
+        "wait_vcd_us": 4705.15,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 232.8597222213745,
+        "served_during_hold": true
+      },
+      {
+        "index": 27,
+        "hold_vcd_ns": [
+          27047589825,
+          27052286975
+        ],
+        "rx_stop_vcd_ns": 27049172290.27778,
+        "service_vcd_ns": 27049404400,
+        "bmp_uart_vcd_ns": 27193649525,
+        "bmp_mcu_ms": 27184,
+        "bmp_duration_mcu_us": 170386,
+        "wait_vcd_us": 4697.15,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 232.1097222213745,
+        "served_during_hold": true
+      },
+      {
+        "index": 28,
+        "hold_vcd_ns": [
+          28047557500,
+          28052266875
+        ],
+        "rx_stop_vcd_ns": 28049139965.27778,
+        "service_vcd_ns": 28049373825,
+        "bmp_uart_vcd_ns": 28193571200,
+        "bmp_mcu_ms": 28184,
+        "bmp_duration_mcu_us": 170344,
+        "wait_vcd_us": 4709.375,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 233.8597222213745,
+        "served_during_hold": true
+      },
+      {
+        "index": 29,
+        "hold_vcd_ns": [
+          29047531900,
+          29052246050
+        ],
+        "rx_stop_vcd_ns": 29049114365.27778,
+        "service_vcd_ns": 29049346475,
+        "bmp_uart_vcd_ns": 29193591875,
+        "bmp_mcu_ms": 29184,
+        "bmp_duration_mcu_us": 170373,
+        "wait_vcd_us": 4714.15,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 232.1097222213745,
+        "served_during_hold": true
+      },
+      {
+        "index": 30,
+        "hold_vcd_ns": [
+          30053829950,
+          30058225350
+        ],
+        "rx_stop_vcd_ns": 30055412415.27778,
+        "service_vcd_ns": 30055650775,
+        "bmp_uart_vcd_ns": 30197281200,
+        "bmp_mcu_ms": 30188,
+        "bmp_duration_mcu_us": 167765,
+        "wait_vcd_us": 4395.4,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 238.3597222213745,
+        "served_during_hold": true
+      },
+      {
+        "index": 31,
+        "hold_vcd_ns": [
+          31047490250,
+          31052203625
+        ],
+        "rx_stop_vcd_ns": 31049072715.27778,
+        "service_vcd_ns": 31049304825,
+        "bmp_uart_vcd_ns": 31193621200,
+        "bmp_mcu_ms": 31184,
+        "bmp_duration_mcu_us": 170362,
+        "wait_vcd_us": 4713.375,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 232.1097222213745,
+        "served_during_hold": true
+      },
+      {
+        "index": 32,
+        "hold_vcd_ns": [
+          32047486150,
+          32052182800
+        ],
+        "rx_stop_vcd_ns": 32049068615.27778,
+        "service_vcd_ns": 32049300975,
+        "bmp_uart_vcd_ns": 32193590125,
+        "bmp_mcu_ms": 32184,
+        "bmp_duration_mcu_us": 170360,
+        "wait_vcd_us": 4696.65,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 232.3597222213745,
+        "served_during_hold": true
+      },
+      {
+        "index": 33,
+        "hold_vcd_ns": [
+          33047444825,
+          33052161975
+        ],
+        "rx_stop_vcd_ns": 33049027290.27778,
+        "service_vcd_ns": 33049259150,
+        "bmp_uart_vcd_ns": 33193505025,
+        "bmp_mcu_ms": 33184,
+        "bmp_duration_mcu_us": 170372,
+        "wait_vcd_us": 4717.15,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 231.8597222213745,
+        "served_during_hold": true
+      }
+    ],
+    "samples": 33,
+    "wait_vcd_us": {
+      "n": 33,
+      "min": 4393.65,
+      "median": 4708.65,
+      "max": 5100.85
+    },
+    "rx_to_service_us": {
+      "n": 33,
+      "min": 231.1097222213745,
+      "median": 232.35972222232817,
+      "max": 297.00972222220895
+    },
+    "bmp_duration_mcu_us": {
+      "n": 33,
+      "min": 152077,
+      "median": 170344,
+      "max": 170480
+    },
+    "bmp_completion_gap_ms": {
+      "n": 32,
+      "min": 996,
+      "median": 1000.0,
+      "max": 1024
+    },
+    "served_during_hold": 33
+  },
+  "blocking": {
+    "stand": "stands/bus-qp02-block",
+    "mode": "block",
+    "end_vcd_ms": 33590.324,
+    "last_live_mcu_ms": 33043,
+    "rfc2217_lines_corresponding": 118,
+    "sha256": {
+      "inputs.json": "e71c199c8be7f8cfccb45a239069007ba9e8d7b7ca505a48fc8e7cb679156dfc",
+      "firmware.elf": "e174c0eeccdb64f2d1aaf4c7652f921e60a81f9a0784bcccdf2ba91d64e49c8c",
+      "firmware.hex": "5dbef421815026b244f173c5b7c7825e13b79784e854a7b32c0fe1eb7234b839",
+      "diagram.json": "998ffb13ad0f73e697c369b2b518daebbec1c0f2c89999eb31b4ca1a2d540267",
+      "dew-stimulus.chip.wasm": "4e4d9442a1d4c4ecaf85ccab987ff705fcbe374238ceae60ff5fe4a381193b16",
+      "wokwi.toml": "518b211b875cfcdb17dbd707cd11e574427e24819e8e1c70d86e669633f1f7fb",
+      "journal.initial.img": "bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8",
+      "journal.img": "bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8",
+      "preflight.json": "1e79a6b7c23e196f0ee50148b08fca71fbd0f4e0eabcf46759e3b2c1f5d02a39",
+      "raw.vcd": "9f093c1d3eb98b8bd0ca3e5063c45d987cce1c9579d6ea9f88ab60b80234569f",
+      "raw-uart.log": "1431daee6dc3cf0fe8ef54d303b88d6b03c638f089a53e42d7a95922d7fac5fd",
+      "native-uart.log": "546474755e06965fff4338ba41bbfaec9572fd7bd54e245b9daeda56ee4240f0",
+      "vscode-control.events.jsonl": "c1b08f4dbe10598ec00b6bfd9e76fc8c5229f03876126b122dc79eb98c5f9829"
+    },
+    "windows": [
+      {
+        "index": 1,
+        "hold_vcd_ns": [
+          1040745125,
+          1045719725
+        ],
+        "rx_stop_vcd_ns": 1042327590.2777778,
+        "service_vcd_ns": 1045971025,
+        "bmp_uart_vcd_ns": 1168350975,
+        "bmp_mcu_ms": 1161,
+        "bmp_duration_mcu_us": 152070,
+        "wait_vcd_us": 4974.6,
+        "probe_from_hold_us": 1582.465277777791,
+        "rx_to_service_us": 3643.434722222209,
+        "served_during_hold": false
+      },
+      {
+        "index": 2,
+        "hold_vcd_ns": [
+          2040744300,
+          2045699450
+        ],
+        "rx_stop_vcd_ns": 2042326765.2777777,
+        "service_vcd_ns": 2045958025,
+        "bmp_uart_vcd_ns": 2266047375,
+        "bmp_mcu_ms": 2161,
+        "bmp_duration_mcu_us": 152053,
+        "wait_vcd_us": 4955.15,
+        "probe_from_hold_us": 1582.4652777776719,
+        "rx_to_service_us": 3631.259722222328,
+        "served_during_hold": false
+      },
+      {
+        "index": 3,
+        "hold_vcd_ns": [
+          3048172825,
+          3052666975
+        ],
+        "rx_stop_vcd_ns": 3049755290.2777777,
+        "service_vcd_ns": 3052928050,
+        "bmp_uart_vcd_ns": 3194819000,
+        "bmp_mcu_ms": 3185,
+        "bmp_duration_mcu_us": 170980,
+        "wait_vcd_us": 4494.15,
+        "probe_from_hold_us": 1582.4652777776719,
+        "rx_to_service_us": 3172.759722222328,
+        "served_during_hold": false
+      },
+      {
+        "index": 4,
+        "hold_vcd_ns": [
+          4048041475,
+          4052744325
+        ],
+        "rx_stop_vcd_ns": 4049623940.2777777,
+        "service_vcd_ns": 4053009350,
+        "bmp_uart_vcd_ns": 4194557925,
+        "bmp_mcu_ms": 4185,
+        "bmp_duration_mcu_us": 170973,
+        "wait_vcd_us": 4702.85,
+        "probe_from_hold_us": 1582.4652777776719,
+        "rx_to_service_us": 3385.409722222328,
+        "served_during_hold": false
+      },
+      {
+        "index": 5,
+        "hold_vcd_ns": [
+          5054345775,
+          5058615425
+        ],
+        "rx_stop_vcd_ns": 5055928240.277778,
+        "service_vcd_ns": 5058855425,
+        "bmp_uart_vcd_ns": 5197032050,
+        "bmp_mcu_ms": 5187,
+        "bmp_duration_mcu_us": 167051,
+        "wait_vcd_us": 4269.65,
+        "probe_from_hold_us": 1582.4652777776719,
+        "rx_to_service_us": 2927.184722222328,
+        "served_during_hold": false
+      },
+      {
+        "index": 6,
+        "hold_vcd_ns": [
+          6048027325,
+          6052653900
+        ],
+        "rx_stop_vcd_ns": 6049609790.277778,
+        "service_vcd_ns": 6052912475,
+        "bmp_uart_vcd_ns": 6194551250,
+        "bmp_mcu_ms": 6185,
+        "bmp_duration_mcu_us": 170999,
+        "wait_vcd_us": 4626.575,
+        "probe_from_hold_us": 1582.4652777776719,
+        "rx_to_service_us": 3302.684722222328,
+        "served_during_hold": false
+      },
+      {
+        "index": 7,
+        "hold_vcd_ns": [
+          7047990250,
+          7052627300
+        ],
+        "rx_stop_vcd_ns": 7049572715.277778,
+        "service_vcd_ns": 7052885375,
+        "bmp_uart_vcd_ns": 7194524175,
+        "bmp_mcu_ms": 7185,
+        "bmp_duration_mcu_us": 170999,
+        "wait_vcd_us": 4637.05,
+        "probe_from_hold_us": 1582.4652777776719,
+        "rx_to_service_us": 3312.659722222328,
+        "served_during_hold": false
+      },
+      {
+        "index": 8,
+        "hold_vcd_ns": [
+          8047958150,
+          8052658725
+        ],
+        "rx_stop_vcd_ns": 8049540615.277778,
+        "service_vcd_ns": 8052924475,
+        "bmp_uart_vcd_ns": 8194475600,
+        "bmp_mcu_ms": 8185,
+        "bmp_duration_mcu_us": 170973,
+        "wait_vcd_us": 4700.575,
+        "probe_from_hold_us": 1582.4652777776719,
+        "rx_to_service_us": 3383.8597222223284,
+        "served_during_hold": false
+      },
+      {
+        "index": 9,
+        "hold_vcd_ns": [
+          9047944825,
+          9052570650
+        ],
+        "rx_stop_vcd_ns": 9049527290.277779,
+        "service_vcd_ns": 9052827225,
+        "bmp_uart_vcd_ns": 9194474000,
+        "bmp_mcu_ms": 9185,
+        "bmp_duration_mcu_us": 170990,
+        "wait_vcd_us": 4625.825,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 3299.9347222213746,
+        "served_during_hold": false
+      },
+      {
+        "index": 10,
+        "hold_vcd_ns": [
+          10054234125,
+          10058511250
+        ],
+        "rx_stop_vcd_ns": 10055816590.277779,
+        "service_vcd_ns": 10058752250,
+        "bmp_uart_vcd_ns": 10197023625,
+        "bmp_mcu_ms": 10187,
+        "bmp_duration_mcu_us": 167117,
+        "wait_vcd_us": 4277.125,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 2935.6597222213745,
+        "served_during_hold": false
+      },
+      {
+        "index": 11,
+        "hold_vcd_ns": [
+          11047906900,
+          11052502225
+        ],
+        "rx_stop_vcd_ns": 11049489365.277779,
+        "service_vcd_ns": 11052753775,
+        "bmp_uart_vcd_ns": 11194458100,
+        "bmp_mcu_ms": 11185,
+        "bmp_duration_mcu_us": 170998,
+        "wait_vcd_us": 4595.325,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 3264.4097222213745,
+        "served_during_hold": false
+      },
+      {
+        "index": 12,
+        "hold_vcd_ns": [
+          12047874825,
+          12052472825
+        ],
+        "rx_stop_vcd_ns": 12049457290.277779,
+        "service_vcd_ns": 12052732750,
+        "bmp_uart_vcd_ns": 12194409750,
+        "bmp_mcu_ms": 12185,
+        "bmp_duration_mcu_us": 170971,
+        "wait_vcd_us": 4598.0,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 3275.4597222213747,
+        "served_during_hold": false
+      },
+      {
+        "index": 13,
+        "hold_vcd_ns": [
+          13047861475,
+          13052459125
+        ],
+        "rx_stop_vcd_ns": 13049443940.277779,
+        "service_vcd_ns": 13052716950,
+        "bmp_uart_vcd_ns": 13194403925,
+        "bmp_mcu_ms": 13185,
+        "bmp_duration_mcu_us": 170990,
+        "wait_vcd_us": 4597.65,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 3273.0097222213744,
+        "served_during_hold": false
+      },
+      {
+        "index": 14,
+        "hold_vcd_ns": [
+          14047860650,
+          14052432300
+        ],
+        "rx_stop_vcd_ns": 14049443115.277779,
+        "service_vcd_ns": 14052689125,
+        "bmp_uart_vcd_ns": 14194368850,
+        "bmp_mcu_ms": 14185,
+        "bmp_duration_mcu_us": 170975,
+        "wait_vcd_us": 4571.65,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 3246.0097222213744,
+        "served_during_hold": false
+      },
+      {
+        "index": 15,
+        "hold_vcd_ns": [
+          15054143950,
+          15058407100
+        ],
+        "rx_stop_vcd_ns": 15055726415.277779,
+        "service_vcd_ns": 15058647600,
+        "bmp_uart_vcd_ns": 15196880225,
+        "bmp_mcu_ms": 15187,
+        "bmp_duration_mcu_us": 167078,
+        "wait_vcd_us": 4263.15,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 2921.1847222213746,
+        "served_during_hold": false
+      },
+      {
+        "index": 16,
+        "hold_vcd_ns": [
+          16047802725,
+          16052389125
+        ],
+        "rx_stop_vcd_ns": 16049385190.277779,
+        "service_vcd_ns": 16052646950,
+        "bmp_uart_vcd_ns": 16194333425,
+        "bmp_mcu_ms": 16185,
+        "bmp_duration_mcu_us": 170973,
+        "wait_vcd_us": 4586.4,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 3261.7597222213744,
+        "served_during_hold": false
+      },
+      {
+        "index": 17,
+        "hold_vcd_ns": [
+          17047778150,
+          17052365550
+        ],
+        "rx_stop_vcd_ns": 17049360615.277779,
+        "service_vcd_ns": 17052605550,
+        "bmp_uart_vcd_ns": 17193743100,
+        "bmp_mcu_ms": 17184,
+        "bmp_duration_mcu_us": 170304,
+        "wait_vcd_us": 4587.4,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 3244.9347222213746,
+        "served_during_hold": false
+      },
+      {
+        "index": 18,
+        "hold_vcd_ns": [
+          18047777325,
+          18052344725
+        ],
+        "rx_stop_vcd_ns": 18049359790.27778,
+        "service_vcd_ns": 18052585725,
+        "bmp_uart_vcd_ns": 18193732275,
+        "bmp_mcu_ms": 18184,
+        "bmp_duration_mcu_us": 170312,
+        "wait_vcd_us": 4567.4,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 3225.9347222213746,
+        "served_during_hold": false
+      },
+      {
+        "index": 19,
+        "hold_vcd_ns": [
+          19047740225,
+          19052323875
+        ],
+        "rx_stop_vcd_ns": 19049322690.27778,
+        "service_vcd_ns": 19052564375,
+        "bmp_uart_vcd_ns": 19193734450,
+        "bmp_mcu_ms": 19184,
+        "bmp_duration_mcu_us": 170328,
+        "wait_vcd_us": 4583.65,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 3241.6847222213746,
+        "served_during_hold": false
+      },
+      {
+        "index": 20,
+        "hold_vcd_ns": [
+          20054031275,
+          20058302925
+        ],
+        "rx_stop_vcd_ns": 20055613740.27778,
+        "service_vcd_ns": 20058543425,
+        "bmp_uart_vcd_ns": 20196814300,
+        "bmp_mcu_ms": 20187,
+        "bmp_duration_mcu_us": 167104,
+        "wait_vcd_us": 4271.65,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 2929.6847222213746,
+        "served_during_hold": false
+      },
+      {
+        "index": 21,
+        "hold_vcd_ns": [
+          21047694825,
+          21052282225
+        ],
+        "rx_stop_vcd_ns": 21049277290.27778,
+        "service_vcd_ns": 21052522225,
+        "bmp_uart_vcd_ns": 21193666775,
+        "bmp_mcu_ms": 21184,
+        "bmp_duration_mcu_us": 170305,
+        "wait_vcd_us": 4587.4,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 3244.9347222213746,
+        "served_during_hold": false
+      },
+      {
+        "index": 22,
+        "hold_vcd_ns": [
+          22047668000,
+          22052261375
+        ],
+        "rx_stop_vcd_ns": 22049250490.27778,
+        "service_vcd_ns": 22052502375,
+        "bmp_uart_vcd_ns": 22193664200,
+        "bmp_mcu_ms": 22184,
+        "bmp_duration_mcu_us": 170318,
+        "wait_vcd_us": 4593.375,
+        "probe_from_hold_us": 1582.4902777786256,
+        "rx_to_service_us": 3251.8847222213744,
+        "served_during_hold": false
+      },
+      {
+        "index": 23,
+        "hold_vcd_ns": [
+          23047656900,
+          23052240550
+        ],
+        "rx_stop_vcd_ns": 23049239365.27778,
+        "service_vcd_ns": 23052481050,
+        "bmp_uart_vcd_ns": 23193615625,
+        "bmp_mcu_ms": 23184,
+        "bmp_duration_mcu_us": 170297,
+        "wait_vcd_us": 4583.65,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 3241.6847222213746,
+        "served_during_hold": false
+      },
+      {
+        "index": 24,
+        "hold_vcd_ns": [
+          24047624825,
+          24052219725
+        ],
+        "rx_stop_vcd_ns": 24049207290.27778,
+        "service_vcd_ns": 24052460225,
+        "bmp_uart_vcd_ns": 24193634775,
+        "bmp_mcu_ms": 24184,
+        "bmp_duration_mcu_us": 170328,
+        "wait_vcd_us": 4594.9,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 3252.9347222213746,
+        "served_during_hold": false
+      },
+      {
+        "index": 25,
+        "hold_vcd_ns": [
+          25053912125,
+          25058198750
+        ],
+        "rx_stop_vcd_ns": 25055494590.27778,
+        "service_vcd_ns": 25058438750,
+        "bmp_uart_vcd_ns": 25196719625,
+        "bmp_mcu_ms": 25187,
+        "bmp_duration_mcu_us": 167108,
+        "wait_vcd_us": 4286.625,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 2944.1597222213745,
+        "served_during_hold": false
+      },
+      {
+        "index": 26,
+        "hold_vcd_ns": [
+          26047610650,
+          26052178050
+        ],
+        "rx_stop_vcd_ns": 26049193115.27778,
+        "service_vcd_ns": 26052419050,
+        "bmp_uart_vcd_ns": 26193588875,
+        "bmp_mcu_ms": 26184,
+        "bmp_duration_mcu_us": 170318,
+        "wait_vcd_us": 4567.4,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 3225.9347222213746,
+        "served_during_hold": false
+      },
+      {
+        "index": 27,
+        "hold_vcd_ns": [
+          27047573575,
+          27052157225
+        ],
+        "rx_stop_vcd_ns": 27049156040.27778,
+        "service_vcd_ns": 27052397725,
+        "bmp_uart_vcd_ns": 27193596275,
+        "bmp_mcu_ms": 27184,
+        "bmp_duration_mcu_us": 170349,
+        "wait_vcd_us": 4583.65,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 3241.6847222213746,
+        "served_during_hold": false
+      },
+      {
+        "index": 28,
+        "hold_vcd_ns": [
+          28047552750,
+          28052136375
+        ],
+        "rx_stop_vcd_ns": 28049135215.27778,
+        "service_vcd_ns": 28052376875,
+        "bmp_uart_vcd_ns": 28193565450,
+        "bmp_mcu_ms": 28184,
+        "bmp_duration_mcu_us": 170329,
+        "wait_vcd_us": 4583.625,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 3241.6597222213745,
+        "served_during_hold": false
+      },
+      {
+        "index": 29,
+        "hold_vcd_ns": [
+          29047528150,
+          29052115550
+        ],
+        "rx_stop_vcd_ns": 29049110615.27778,
+        "service_vcd_ns": 29052355550,
+        "bmp_uart_vcd_ns": 29193513125,
+        "bmp_mcu_ms": 29184,
+        "bmp_duration_mcu_us": 170304,
+        "wait_vcd_us": 4587.4,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 3244.9347222213746,
+        "served_during_hold": false
+      },
+      {
+        "index": 30,
+        "hold_vcd_ns": [
+          30053817450,
+          30058094600
+        ],
+        "rx_stop_vcd_ns": 30055399915.27778,
+        "service_vcd_ns": 30058335600,
+        "bmp_uart_vcd_ns": 30196641975,
+        "bmp_mcu_ms": 30187,
+        "bmp_duration_mcu_us": 167125,
+        "wait_vcd_us": 4277.15,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 2935.6847222213746,
+        "served_during_hold": false
+      },
+      {
+        "index": 31,
+        "hold_vcd_ns": [
+          31047490250,
+          31052073875
+        ],
+        "rx_stop_vcd_ns": 31049072715.27778,
+        "service_vcd_ns": 31052314375,
+        "bmp_uart_vcd_ns": 31193501200,
+        "bmp_mcu_ms": 31184,
+        "bmp_duration_mcu_us": 170329,
+        "wait_vcd_us": 4583.625,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 3241.6597222213745,
+        "served_during_hold": false
+      },
+      {
+        "index": 32,
+        "hold_vcd_ns": [
+          32047458150,
+          32052053050
+        ],
+        "rx_stop_vcd_ns": 32049040615.27778,
+        "service_vcd_ns": 32052293550,
+        "bmp_uart_vcd_ns": 32193473875,
+        "bmp_mcu_ms": 32184,
+        "bmp_duration_mcu_us": 170329,
+        "wait_vcd_us": 4594.9,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 3252.9347222213746,
+        "served_during_hold": false
+      },
+      {
+        "index": 33,
+        "hold_vcd_ns": [
+          33047444825,
+          33052032225
+        ],
+        "rx_stop_vcd_ns": 33049027290.27778,
+        "service_vcd_ns": 33052272225,
+        "bmp_uart_vcd_ns": 33193567275,
+        "bmp_mcu_ms": 33184,
+        "bmp_duration_mcu_us": 170356,
+        "wait_vcd_us": 4587.4,
+        "probe_from_hold_us": 1582.4652777786255,
+        "rx_to_service_us": 3244.9347222213746,
+        "served_during_hold": false
+      }
+    ],
+    "samples": 33,
+    "wait_vcd_us": {
+      "n": 33,
+      "min": 4263.15,
+      "median": 4587.4,
+      "max": 4974.6
+    },
+    "rx_to_service_us": {
+      "n": 33,
+      "min": 2921.1847222213746,
+      "median": 3244.9347222213746,
+      "max": 3643.434722222209
+    },
+    "bmp_duration_mcu_us": {
+      "n": 33,
+      "min": 152053,
+      "median": 170328,
+      "max": 170999
+    },
+    "bmp_completion_gap_ms": {
+      "n": 32,
+      "min": 997,
+      "median": 1000.0,
+      "max": 1024
+    },
+    "served_during_hold": 0
+  }
+}

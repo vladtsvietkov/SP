@@ -1,0 +1,863 @@
+{
+  "experiment": "controller",
+  "status": "verified",
+  "build": "builds/full-v33d-qp03-rtc/result.json",
+  "build_id": "lab5-b25705b5bd239c72",
+  "engine": "Wokwi 4.1.0",
+  "board": "Nucleo-C031C6 @ 48 MHz, 1000 Hz tick",
+  "input_difference": "stimulus mode only",
+  "sample_count_per_variant": 30,
+  "baseline": {
+    "stand": "stands/controller-qp03-event",
+    "mode": "event",
+    "end_vcd_ms": 13849.0698,
+    "last_live_mcu_ms": 13043,
+    "rfc2217_lines_corresponding": 79,
+    "sha256": {
+      "inputs.json": "0dc55fef77556af83be7a489964621c26181afd93b82a0979c6356e5ce81bca5",
+      "firmware.elf": "5f955bdb187ae5eacefedfeb9483abb67ba99725f173329611403e411e7db171",
+      "firmware.hex": "eb7eca668365b2b5dfacf70fff31248d0d92073e768435601e3bad6749d7ec5c",
+      "diagram.json": "89e5add5f39617ae2d660ddc1d9973e1ccc3bf7a819828b75320ab953131f1cc",
+      "dew-stimulus.chip.wasm": "697a31511a31fa81304e1b953308865280717be7760c8d52eb996c1b66838b1d",
+      "wokwi.toml": "518b211b875cfcdb17dbd707cd11e574427e24819e8e1c70d86e669633f1f7fb",
+      "journal.initial.img": "bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8",
+      "journal.img": "bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8",
+      "preflight.json": "7cafa67d9345bd1a01b6144d0774d1ccce55a78891668e813df00bc9d665ac55",
+      "raw.vcd": "532395024f744ca56d500a02e66b92f2056a88b9f74cdc8d66d8679ac44c1d59",
+      "raw-uart.log": "1ce7e938006fa5c6518f0746c833bc2fca7b1a9c94b7b9d10c13a8af9cd8d471",
+      "native-uart.log": "1ce7e938006fa5c6518f0746c833bc2fca7b1a9c94b7b9d10c13a8af9cd8d471",
+      "vscode-control.events.jsonl": "cd49d0d5e13292ffc8e8af8536b0c122bc6b004c5f7866375432b71ea0fcbdac"
+    },
+    "trials": [
+      {
+        "marker_vcd_ns": [
+          4265673950,
+          4265676450
+        ],
+        "ntc_done_vcd_ns": 4263119500,
+        "lf_vcd_ns": 4271277290.2777777,
+        "tx_start_vcd_ns": 4275306000,
+        "probe_offset_us": 5603.340277777672,
+        "busy_wall_us": 2.5,
+        "wire_reply_us": 4028.7097222223283,
+        "firmware_reply_us": 3145
+      },
+      {
+        "marker_vcd_ns": [
+          4515671975,
+          4515674475
+        ],
+        "ntc_done_vcd_ns": 4513116550,
+        "lf_vcd_ns": 4521275315.277778,
+        "tx_start_vcd_ns": 4525335800,
+        "probe_offset_us": 5603.340277777672,
+        "busy_wall_us": 2.5,
+        "wire_reply_us": 4060.4847222223284,
+        "firmware_reply_us": 3175
+      },
+      {
+        "marker_vcd_ns": [
+          4765666775,
+          4765669275
+        ],
+        "ntc_done_vcd_ns": 4763111350,
+        "lf_vcd_ns": 4771270115.277778,
+        "tx_start_vcd_ns": 4775346350,
+        "probe_offset_us": 5603.340277777672,
+        "busy_wall_us": 2.5,
+        "wire_reply_us": 4076.2347222223284,
+        "firmware_reply_us": 3189
+      },
+      {
+        "marker_vcd_ns": [
+          5019234750,
+          5019237250
+        ],
+        "ntc_done_vcd_ns": 5014985400,
+        "lf_vcd_ns": 5024838090.277778,
+        "tx_start_vcd_ns": 5142389950,
+        "probe_offset_us": 5603.340277777672,
+        "busy_wall_us": 2.5,
+        "wire_reply_us": 117551.85972222233,
+        "firmware_reply_us": 116588
+      },
+      {
+        "marker_vcd_ns": [
+          5265656375,
+          5265658875
+        ],
+        "ntc_done_vcd_ns": 5263100925,
+        "lf_vcd_ns": 5271259715.277778,
+        "tx_start_vcd_ns": 5275254175,
+        "probe_offset_us": 5603.340277777672,
+        "busy_wall_us": 2.5,
+        "wire_reply_us": 3994.4597222223283,
+        "firmware_reply_us": 3116
+      },
+      {
+        "marker_vcd_ns": [
+          5515651900,
+          5515654400
+        ],
+        "ntc_done_vcd_ns": 5513095975,
+        "lf_vcd_ns": 5521255240.277778,
+        "tx_start_vcd_ns": 5525280975,
+        "probe_offset_us": 5603.340277777672,
+        "busy_wall_us": 2.5,
+        "wire_reply_us": 4025.7347222223284,
+        "firmware_reply_us": 3144
+      },
+      {
+        "marker_vcd_ns": [
+          5765646450,
+          5765648950
+        ],
+        "ntc_done_vcd_ns": 5763091000,
+        "lf_vcd_ns": 5771249790.277778,
+        "tx_start_vcd_ns": 5775274750,
+        "probe_offset_us": 5603.340277777672,
+        "busy_wall_us": 2.5,
+        "wire_reply_us": 4024.9597222223283,
+        "firmware_reply_us": 3142
+      },
+      {
+        "marker_vcd_ns": [
+          6015860250,
+          6015862750
+        ],
+        "ntc_done_vcd_ns": 6013158550,
+        "lf_vcd_ns": 6021463590.277778,
+        "tx_start_vcd_ns": 6151553300,
+        "probe_offset_us": 5603.340277777672,
+        "busy_wall_us": 2.5,
+        "wire_reply_us": 130089.70972222232,
+        "firmware_reply_us": 109658
+      },
+      {
+        "marker_vcd_ns": [
+          6265632275,
+          6265634775
+        ],
+        "ntc_done_vcd_ns": 6263077850,
+        "lf_vcd_ns": 6271235615.277778,
+        "tx_start_vcd_ns": 6275267850,
+        "probe_offset_us": 5603.340277777672,
+        "busy_wall_us": 2.5,
+        "wire_reply_us": 4032.2347222223284,
+        "firmware_reply_us": 3150
+      },
+      {
+        "marker_vcd_ns": [
+          6515630825,
+          6515633325
+        ],
+        "ntc_done_vcd_ns": 6513074875,
+        "lf_vcd_ns": 6521234165.277778,
+        "tx_start_vcd_ns": 6525281125,
+        "probe_offset_us": 5603.340277777672,
+        "busy_wall_us": 2.5,
+        "wire_reply_us": 4046.9597222223283,
+        "firmware_reply_us": 3162
+      },
+      {
+        "marker_vcd_ns": [
+          6765625125,
+          6765627625
+        ],
+        "ntc_done_vcd_ns": 6763069675,
+        "lf_vcd_ns": 6771228465.277778,
+        "tx_start_vcd_ns": 6775301675,
+        "probe_offset_us": 5603.340277777672,
+        "busy_wall_us": 2.5,
+        "wire_reply_us": 4073.2097222223283,
+        "firmware_reply_us": 3186
+      },
+      {
+        "marker_vcd_ns": [
+          7015837900,
+          7015840400
+        ],
+        "ntc_done_vcd_ns": 7013137225,
+        "lf_vcd_ns": 7021441240.277778,
+        "tx_start_vcd_ns": 7151519200,
+        "probe_offset_us": 5603.340277777672,
+        "busy_wall_us": 2.5,
+        "wire_reply_us": 130077.95972222232,
+        "firmware_reply_us": 109689
+      },
+      {
+        "marker_vcd_ns": [
+          7265614700,
+          7265617200
+        ],
+        "ntc_done_vcd_ns": 7263059250,
+        "lf_vcd_ns": 7271218040.277778,
+        "tx_start_vcd_ns": 7275270500,
+        "probe_offset_us": 5603.340277777672,
+        "busy_wall_us": 2.5,
+        "wire_reply_us": 4052.4597222223283,
+        "firmware_reply_us": 3170
+      },
+      {
+        "marker_vcd_ns": [
+          7518966425,
+          7518968925
+        ],
+        "ntc_done_vcd_ns": 7514782575,
+        "lf_vcd_ns": 7524569765.277778,
+        "tx_start_vcd_ns": 7528898725,
+        "probe_offset_us": 5603.340277777672,
+        "busy_wall_us": 2.5,
+        "wire_reply_us": 4328.959722222328,
+        "firmware_reply_us": 3449
+      },
+      {
+        "marker_vcd_ns": [
+          7765605525,
+          7765608025
+        ],
+        "ntc_done_vcd_ns": 7763049350,
+        "lf_vcd_ns": 7771208865.277778,
+        "tx_start_vcd_ns": 7775258600,
+        "probe_offset_us": 5603.340277777672,
+        "busy_wall_us": 2.5,
+        "wire_reply_us": 4049.7347222223284,
+        "firmware_reply_us": 3168
+      },
+      {
+        "marker_vcd_ns": [
+          8015824825,
+          8015827325
+        ],
+        "ntc_done_vcd_ns": 8013124375,
+        "lf_vcd_ns": 8021428165.277778,
+        "tx_start_vcd_ns": 8151400025,
+        "probe_offset_us": 5603.340277777672,
+        "busy_wall_us": 2.5,
+        "wire_reply_us": 129971.85972222233,
+        "firmware_reply_us": 109633
+      },
+      {
+        "marker_vcd_ns": [
+          8265591125,
+          8265593625
+        ],
+        "ntc_done_vcd_ns": 8263036175,
+        "lf_vcd_ns": 8271194465.277778,
+        "tx_start_vcd_ns": 8275210925,
+        "probe_offset_us": 5603.340277777672,
+        "busy_wall_us": 2.5,
+        "wire_reply_us": 4016.4597222223283,
+        "firmware_reply_us": 3139
+      },
+      {
+        "marker_vcd_ns": [
+          8515588650,
+          8515591150
+        ],
+        "ntc_done_vcd_ns": 8513033225,
+        "lf_vcd_ns": 8521191990.277778,
+        "tx_start_vcd_ns": 8525252725,
+        "probe_offset_us": 5603.340277777672,
+        "busy_wall_us": 2.5,
+        "wire_reply_us": 4060.7347222223284,
+        "firmware_reply_us": 3176
+      },
+      {
+        "marker_vcd_ns": [
+          8765584200,
+          8765586700
+        ],
+        "ntc_done_vcd_ns": 8763028000,
+        "lf_vcd_ns": 8771187540.277779,
+        "tx_start_vcd_ns": 8775261750,
+        "probe_offset_us": 5603.340277778626,
+        "busy_wall_us": 2.5,
+        "wire_reply_us": 4074.2097222213747,
+        "firmware_reply_us": 3187
+      },
+      {
+        "marker_vcd_ns": [
+          9015796000,
+          9015798500
+        ],
+        "ntc_done_vcd_ns": 9013095550,
+        "lf_vcd_ns": 9021399340.277779,
+        "tx_start_vcd_ns": 9151483425,
+        "probe_offset_us": 5603.340277778626,
+        "busy_wall_us": 2.5,
+        "wire_reply_us": 130084.08472222138,
+        "firmware_reply_us": 109668
+      },
+      {
+        "marker_vcd_ns": [
+          9265573525,
+          9265576025
+        ],
+        "ntc_done_vcd_ns": 9263017600,
+        "lf_vcd_ns": 9271176865.277779,
+        "tx_start_vcd_ns": 9275226100,
+        "probe_offset_us": 5603.340277778626,
+        "busy_wall_us": 2.5,
+        "wire_reply_us": 4049.2347222213743,
+        "firmware_reply_us": 3168
+      },
+      {
+        "marker_vcd_ns": [
+          9515564575,
+          9515567075
+        ],
+        "ntc_done_vcd_ns": 9513009875,
+        "lf_vcd_ns": 9521167915.277779,
+        "tx_start_vcd_ns": 9525254375,
+        "probe_offset_us": 5603.340277778626,
+        "busy_wall_us": 2.5,
+        "wire_reply_us": 4086.4597222213747,
+        "firmware_reply_us": 3262
+      },
+      {
+        "marker_vcd_ns": [
+          9765563375,
+          9765565875
+        ],
+        "ntc_done_vcd_ns": 9763007675,
+        "lf_vcd_ns": 9771166715.277779,
+        "tx_start_vcd_ns": 9775231925,
+        "probe_offset_us": 5603.340277778626,
+        "busy_wall_us": 2.5,
+        "wire_reply_us": 4065.2097222213747,
+        "firmware_reply_us": 2250
+      },
+      {
+        "marker_vcd_ns": [
+          10019128100,
+          10019130600
+        ],
+        "ntc_done_vcd_ns": 10014881500,
+        "lf_vcd_ns": 10024731440.277779,
+        "tx_start_vcd_ns": 10196365150,
+        "probe_offset_us": 5603.340277778626,
+        "busy_wall_us": 2.5,
+        "wire_reply_us": 171633.70972222136,
+        "firmware_reply_us": 170715
+      },
+      {
+        "marker_vcd_ns": [
+          10284672050,
+          10284674550
+        ],
+        "ntc_done_vcd_ns": 10262994500,
+        "lf_vcd_ns": 10290275390.277779,
+        "tx_start_vcd_ns": 10313105225,
+        "probe_offset_us": 5603.340277778626,
+        "busy_wall_us": 2.5,
+        "wire_reply_us": 22829.834722221374,
+        "firmware_reply_us": 21904
+      },
+      {
+        "marker_vcd_ns": [
+          10534666850,
+          10534669350
+        ],
+        "ntc_done_vcd_ns": 10512991550,
+        "lf_vcd_ns": 10540270190.277779,
+        "tx_start_vcd_ns": 10563124250,
+        "probe_offset_us": 5603.340277778626,
+        "busy_wall_us": 2.5,
+        "wire_reply_us": 22854.059722221373,
+        "firmware_reply_us": 21930
+      },
+      {
+        "marker_vcd_ns": [
+          10784661625,
+          10784664125
+        ],
+        "ntc_done_vcd_ns": 10762986350,
+        "lf_vcd_ns": 10790264965.277779,
+        "tx_start_vcd_ns": 10813121550,
+        "probe_offset_us": 5603.340277778626,
+        "busy_wall_us": 2.5,
+        "wire_reply_us": 22856.584722221374,
+        "firmware_reply_us": 21933
+      },
+      {
+        "marker_vcd_ns": [
+          11034652675,
+          11034655175
+        ],
+        "ntc_done_vcd_ns": 11013053875,
+        "lf_vcd_ns": 11040256015.277779,
+        "tx_start_vcd_ns": 11192880625,
+        "probe_offset_us": 5603.340277778626,
+        "busy_wall_us": 2.5,
+        "wire_reply_us": 152624.6097222214,
+        "firmware_reply_us": 151652
+      },
+      {
+        "marker_vcd_ns": [
+          11284651225,
+          11284653725
+        ],
+        "ntc_done_vcd_ns": 11262975925,
+        "lf_vcd_ns": 11290254565.277779,
+        "tx_start_vcd_ns": 11313103875,
+        "probe_offset_us": 5603.340277778626,
+        "busy_wall_us": 2.5,
+        "wire_reply_us": 22849.309722221373,
+        "firmware_reply_us": 21922
+      },
+      {
+        "marker_vcd_ns": [
+          11534646500,
+          11534649000
+        ],
+        "ntc_done_vcd_ns": 11512968225,
+        "lf_vcd_ns": 11540249840.277779,
+        "tx_start_vcd_ns": 11563121175,
+        "probe_offset_us": 5603.340277778626,
+        "busy_wall_us": 2.5,
+        "wire_reply_us": 22871.334722221374,
+        "firmware_reply_us": 21942
+      }
+    ],
+    "busy_wall_us": {
+      "n": 30,
+      "min": 2.5,
+      "median": 2.5,
+      "max": 2.5
+    },
+    "wire_reply_us": {
+      "n": 30,
+      "min": 3994.4597222223283,
+      "median": 4075.2222222218516,
+      "max": 171633.70972222136
+    }
+  },
+  "busy_controller": {
+    "stand": "stands/controller-qp03-block",
+    "mode": "block",
+    "end_vcd_ms": 13815.873725,
+    "last_live_mcu_ms": 13043,
+    "rfc2217_lines_corresponding": 79,
+    "sha256": {
+      "inputs.json": "8628c7f7abfa1fc2e147bef1f9c3a70911b25970cb7b02fdd0f86274ca19f9e6",
+      "firmware.elf": "5f955bdb187ae5eacefedfeb9483abb67ba99725f173329611403e411e7db171",
+      "firmware.hex": "eb7eca668365b2b5dfacf70fff31248d0d92073e768435601e3bad6749d7ec5c",
+      "diagram.json": "18989e2c6657d824f56e4e73532d44b909a1bc8fc7d25673c7bba168053b43b0",
+      "dew-stimulus.chip.wasm": "697a31511a31fa81304e1b953308865280717be7760c8d52eb996c1b66838b1d",
+      "wokwi.toml": "518b211b875cfcdb17dbd707cd11e574427e24819e8e1c70d86e669633f1f7fb",
+      "journal.initial.img": "bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8",
+      "journal.img": "bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8",
+      "preflight.json": "7b0ffc274a117f6c1c85c1cf8cd6ebf1d956b5caa17b18d0079fd2ea2b408c24",
+      "raw.vcd": "3dabf12b33ad328e0c0bfca8b829108650deac1649e8978c3aead60c39b06dfc",
+      "raw-uart.log": "f939f21554919e686478983d308116220cb395a69643b6832c978e0f5803191c",
+      "native-uart.log": "f939f21554919e686478983d308116220cb395a69643b6832c978e0f5803191c",
+      "vscode-control.events.jsonl": "763eb669bdc7eea660e51fc9c9ba540782ce3573ce82ef11fe2dd3c3194f58ae"
+    },
+    "trials": [
+      {
+        "marker_vcd_ns": [
+          4265673950,
+          4295707075
+        ],
+        "ntc_done_vcd_ns": 4263119500,
+        "lf_vcd_ns": 4271277290.2777777,
+        "tx_start_vcd_ns": 4305428125,
+        "probe_offset_us": 5603.340277777672,
+        "busy_wall_us": 30033.125,
+        "wire_reply_us": 34150.83472222233,
+        "firmware_reply_us": 33273
+      },
+      {
+        "marker_vcd_ns": [
+          4515671975,
+          4545701850
+        ],
+        "ntc_done_vcd_ns": 4513116550,
+        "lf_vcd_ns": 4521275315.277778,
+        "tx_start_vcd_ns": 4555442175,
+        "probe_offset_us": 5603.340277777672,
+        "busy_wall_us": 30029.875,
+        "wire_reply_us": 34166.859722222325,
+        "firmware_reply_us": 33295
+      },
+      {
+        "marker_vcd_ns": [
+          4765666775,
+          4795696650
+        ],
+        "ntc_done_vcd_ns": 4763111350,
+        "lf_vcd_ns": 4771270115.277778,
+        "tx_start_vcd_ns": 4805451225,
+        "probe_offset_us": 5603.340277777672,
+        "busy_wall_us": 30029.875,
+        "wire_reply_us": 34181.109722222325,
+        "firmware_reply_us": 33308
+      },
+      {
+        "marker_vcd_ns": [
+          5019234250,
+          5049290625
+        ],
+        "ntc_done_vcd_ns": 5014985400,
+        "lf_vcd_ns": 5024837590.277778,
+        "tx_start_vcd_ns": 5175477375,
+        "probe_offset_us": 5603.340277777672,
+        "busy_wall_us": 30056.375,
+        "wire_reply_us": 150639.78472222234,
+        "firmware_reply_us": 149734
+      },
+      {
+        "marker_vcd_ns": [
+          5265656375,
+          5295686250
+        ],
+        "ntc_done_vcd_ns": 5263100925,
+        "lf_vcd_ns": 5271259715.277778,
+        "tx_start_vcd_ns": 5305365550,
+        "probe_offset_us": 5603.340277777672,
+        "busy_wall_us": 30029.875,
+        "wire_reply_us": 34105.83472222233,
+        "firmware_reply_us": 33179
+      },
+      {
+        "marker_vcd_ns": [
+          5515651900,
+          5545681025
+        ],
+        "ntc_done_vcd_ns": 5513095975,
+        "lf_vcd_ns": 5521255240.277778,
+        "tx_start_vcd_ns": 5555388850,
+        "probe_offset_us": 5603.340277777672,
+        "busy_wall_us": 30029.125,
+        "wire_reply_us": 34133.609722222325,
+        "firmware_reply_us": 33259
+      },
+      {
+        "marker_vcd_ns": [
+          5765646450,
+          5795675825
+        ],
+        "ntc_done_vcd_ns": 5763091000,
+        "lf_vcd_ns": 5771249790.277778,
+        "tx_start_vcd_ns": 5805385125,
+        "probe_offset_us": 5603.340277777672,
+        "busy_wall_us": 30029.375,
+        "wire_reply_us": 34135.33472222233,
+        "firmware_reply_us": 33260
+      },
+      {
+        "marker_vcd_ns": [
+          6015860250,
+          6045913625
+        ],
+        "ntc_done_vcd_ns": 6013158550,
+        "lf_vcd_ns": 6021463590.277778,
+        "tx_start_vcd_ns": 6226570600,
+        "probe_offset_us": 5603.340277777672,
+        "busy_wall_us": 30053.375,
+        "wire_reply_us": 205107.00972222234,
+        "firmware_reply_us": 145908
+      },
+      {
+        "marker_vcd_ns": [
+          6265632275,
+          6295665400
+        ],
+        "ntc_done_vcd_ns": 6263077850,
+        "lf_vcd_ns": 6271235615.277778,
+        "tx_start_vcd_ns": 6305372725,
+        "probe_offset_us": 5603.340277777672,
+        "busy_wall_us": 30033.125,
+        "wire_reply_us": 34137.109722222325,
+        "firmware_reply_us": 33261
+      },
+      {
+        "marker_vcd_ns": [
+          6515630825,
+          6545660200
+        ],
+        "ntc_done_vcd_ns": 6513074875,
+        "lf_vcd_ns": 6521234165.277778,
+        "tx_start_vcd_ns": 6555390000,
+        "probe_offset_us": 5603.340277777672,
+        "busy_wall_us": 30029.375,
+        "wire_reply_us": 34155.83472222233,
+        "firmware_reply_us": 33278
+      },
+      {
+        "marker_vcd_ns": [
+          6765625125,
+          6795655000
+        ],
+        "ntc_done_vcd_ns": 6763069675,
+        "lf_vcd_ns": 6771228465.277778,
+        "tx_start_vcd_ns": 6805403550,
+        "probe_offset_us": 5603.340277777672,
+        "busy_wall_us": 30029.875,
+        "wire_reply_us": 34175.08472222233,
+        "firmware_reply_us": 33302
+      },
+      {
+        "marker_vcd_ns": [
+          7015837900,
+          7045874025
+        ],
+        "ntc_done_vcd_ns": 7013137225,
+        "lf_vcd_ns": 7021441240.277778,
+        "tx_start_vcd_ns": 7226563000,
+        "probe_offset_us": 5603.340277777672,
+        "busy_wall_us": 30036.125,
+        "wire_reply_us": 205121.75972222234,
+        "firmware_reply_us": 145962
+      },
+      {
+        "marker_vcd_ns": [
+          7265614700,
+          7295644575
+        ],
+        "ntc_done_vcd_ns": 7263059250,
+        "lf_vcd_ns": 7271218040.277778,
+        "tx_start_vcd_ns": 7305373875,
+        "probe_offset_us": 5603.340277777672,
+        "busy_wall_us": 30029.875,
+        "wire_reply_us": 34155.83472222233,
+        "firmware_reply_us": 33286
+      },
+      {
+        "marker_vcd_ns": [
+          7518966425,
+          7548999300
+        ],
+        "ntc_done_vcd_ns": 7514782575,
+        "lf_vcd_ns": 7524569765.277778,
+        "tx_start_vcd_ns": 7564867975,
+        "probe_offset_us": 5603.340277777672,
+        "busy_wall_us": 30032.875,
+        "wire_reply_us": 40298.20972222233,
+        "firmware_reply_us": 39373
+      },
+      {
+        "marker_vcd_ns": [
+          7765605525,
+          7795634150
+        ],
+        "ntc_done_vcd_ns": 7763049350,
+        "lf_vcd_ns": 7771208865.277778,
+        "tx_start_vcd_ns": 7805363550,
+        "probe_offset_us": 5603.340277777672,
+        "busy_wall_us": 30028.625,
+        "wire_reply_us": 34154.68472222233,
+        "firmware_reply_us": 33286
+      },
+      {
+        "marker_vcd_ns": [
+          8015824825,
+          8045871950
+        ],
+        "ntc_done_vcd_ns": 8013124375,
+        "lf_vcd_ns": 8021428165.277778,
+        "tx_start_vcd_ns": 8226505425,
+        "probe_offset_us": 5603.340277777672,
+        "busy_wall_us": 30047.125,
+        "wire_reply_us": 205077.25972222234,
+        "firmware_reply_us": 145925
+      },
+      {
+        "marker_vcd_ns": [
+          8265591125,
+          8295623750
+        ],
+        "ntc_done_vcd_ns": 8263036175,
+        "lf_vcd_ns": 8271194465.277778,
+        "tx_start_vcd_ns": 8305320550,
+        "probe_offset_us": 5603.340277777672,
+        "busy_wall_us": 30032.625,
+        "wire_reply_us": 34126.08472222233,
+        "firmware_reply_us": 33256
+      },
+      {
+        "marker_vcd_ns": [
+          8515588650,
+          8545618525
+        ],
+        "ntc_done_vcd_ns": 8513033225,
+        "lf_vcd_ns": 8521191990.277778,
+        "tx_start_vcd_ns": 8555358600,
+        "probe_offset_us": 5603.340277777672,
+        "busy_wall_us": 30029.875,
+        "wire_reply_us": 34166.609722222325,
+        "firmware_reply_us": 33294
+      },
+      {
+        "marker_vcd_ns": [
+          8765584200,
+          8795613325
+        ],
+        "ntc_done_vcd_ns": 8763028000,
+        "lf_vcd_ns": 8771187540.277779,
+        "tx_start_vcd_ns": 8805357125,
+        "probe_offset_us": 5603.340277778626,
+        "busy_wall_us": 30029.125,
+        "wire_reply_us": 34169.58472222138,
+        "firmware_reply_us": 33298
+      },
+      {
+        "marker_vcd_ns": [
+          9015796000,
+          9045832375
+        ],
+        "ntc_done_vcd_ns": 9013095550,
+        "lf_vcd_ns": 9021399340.277779,
+        "tx_start_vcd_ns": 9226492100,
+        "probe_offset_us": 5603.340277778626,
+        "busy_wall_us": 30036.375,
+        "wire_reply_us": 205092.75972222138,
+        "firmware_reply_us": 145924
+      },
+      {
+        "marker_vcd_ns": [
+          9265573525,
+          9295602900
+        ],
+        "ntc_done_vcd_ns": 9263017600,
+        "lf_vcd_ns": 9271176865.277779,
+        "tx_start_vcd_ns": 9305329225,
+        "probe_offset_us": 5603.340277778626,
+        "busy_wall_us": 30029.375,
+        "wire_reply_us": 34152.35972222137,
+        "firmware_reply_us": 33278
+      },
+      {
+        "marker_vcd_ns": [
+          9515564575,
+          9545597700
+        ],
+        "ntc_done_vcd_ns": 9513009875,
+        "lf_vcd_ns": 9521167915.277779,
+        "tx_start_vcd_ns": 9555369000,
+        "probe_offset_us": 5603.340277778626,
+        "busy_wall_us": 30033.125,
+        "wire_reply_us": 34201.08472222138,
+        "firmware_reply_us": 33328
+      },
+      {
+        "marker_vcd_ns": [
+          9765563375,
+          9795592500
+        ],
+        "ntc_done_vcd_ns": 9763007675,
+        "lf_vcd_ns": 9771166715.277779,
+        "tx_start_vcd_ns": 9805354800,
+        "probe_offset_us": 5603.340277778626,
+        "busy_wall_us": 30029.125,
+        "wire_reply_us": 34188.08472222138,
+        "firmware_reply_us": 33316
+      },
+      {
+        "marker_vcd_ns": [
+          10019128100,
+          10049158225
+        ],
+        "ntc_done_vcd_ns": 10014881500,
+        "lf_vcd_ns": 10024731440.277779,
+        "tx_start_vcd_ns": 10232578625,
+        "probe_offset_us": 5603.340277778626,
+        "busy_wall_us": 30030.125,
+        "wire_reply_us": 207847.18472222137,
+        "firmware_reply_us": 148570
+      },
+      {
+        "marker_vcd_ns": [
+          10265548950,
+          10295582075
+        ],
+        "ntc_done_vcd_ns": 10262994500,
+        "lf_vcd_ns": 10271152290.277779,
+        "tx_start_vcd_ns": 10305306625,
+        "probe_offset_us": 5603.340277778626,
+        "busy_wall_us": 30033.125,
+        "wire_reply_us": 34154.33472222138,
+        "firmware_reply_us": 33277
+      },
+      {
+        "marker_vcd_ns": [
+          10515547725,
+          10545576850
+        ],
+        "ntc_done_vcd_ns": 10512991550,
+        "lf_vcd_ns": 10521151065.277779,
+        "tx_start_vcd_ns": 10555333175,
+        "probe_offset_us": 5603.340277778626,
+        "busy_wall_us": 30029.125,
+        "wire_reply_us": 34182.10972222137,
+        "firmware_reply_us": 33306
+      },
+      {
+        "marker_vcd_ns": [
+          10765541775,
+          10795571650
+        ],
+        "ntc_done_vcd_ns": 10762986350,
+        "lf_vcd_ns": 10771145115.277779,
+        "tx_start_vcd_ns": 10805337225,
+        "probe_offset_us": 5603.340277778626,
+        "busy_wall_us": 30029.875,
+        "wire_reply_us": 34192.10972222137,
+        "firmware_reply_us": 33317
+      },
+      {
+        "marker_vcd_ns": [
+          11015754325,
+          11045790700
+        ],
+        "ntc_done_vcd_ns": 11013053875,
+        "lf_vcd_ns": 11021357665.277779,
+        "tx_start_vcd_ns": 11226624425,
+        "probe_offset_us": 5603.340277778626,
+        "busy_wall_us": 30036.375,
+        "wire_reply_us": 205266.75972222138,
+        "firmware_reply_us": 204340
+      },
+      {
+        "marker_vcd_ns": [
+          11265531350,
+          11295561225
+        ],
+        "ntc_done_vcd_ns": 11262975925,
+        "lf_vcd_ns": 11271134690.277779,
+        "tx_start_vcd_ns": 11305299550,
+        "probe_offset_us": 5603.340277778626,
+        "busy_wall_us": 30029.875,
+        "wire_reply_us": 34164.85972222137,
+        "firmware_reply_us": 33290
+      },
+      {
+        "marker_vcd_ns": [
+          11515523150,
+          11545556025
+        ],
+        "ntc_done_vcd_ns": 11512968225,
+        "lf_vcd_ns": 11521126490.277779,
+        "tx_start_vcd_ns": 11555341850,
+        "probe_offset_us": 5603.340277778626,
+        "busy_wall_us": 30032.875,
+        "wire_reply_us": 34215.35972222137,
+        "firmware_reply_us": 33338
+      }
+    ],
+    "busy_wall_us": {
+      "n": 30,
+      "min": 30028.625,
+      "median": 30029.875,
+      "max": 30056.375
+    },
+    "wire_reply_us": {
+      "n": 30,
+      "min": 34105.83472222233,
+      "median": 34172.33472222186,
+      "max": 207847.18472222137
+    }
+  },
+  "scope": "Ordinary UART status via Output and Controller; end-to-end response includes waiting before the lower-priority Output can forward the query."
+}

@@ -1,0 +1,28 @@
+{
+  "scenario": "bus-product-S3-fixture",
+  "board": "Nucleo-C031C6/48MHz",
+  "capture": {
+    "D0": "closed_write",
+    "D1": "sd_cs",
+    "D2": "request",
+    "D3": "grant",
+    "D4": "ntc_sample",
+    "D5": "risk_led",
+    "D6": "sd_sck",
+    "D7": "uart_tx"
+  },
+  "duration_ms": 304000,
+  "initial_image_zero": true,
+  "expected_baud": 115200,
+  "elf_sha256": "81bf70f46dab8aff3332b17e1609e72ddc560e39a3f4f9996d096e09715983d1",
+  "input_files": {
+    "diagram.json": "docs/metrics/lab5/stands/qp01-S3-owner/diagram.json",
+    "dew-stimulus.chip.json": "docs/metrics/lab5/stands/qp01-S3-owner/dew-stimulus.chip.json",
+    "dew-stimulus.chip.wasm": "docs/metrics/lab5/stands/qp01-S3-owner/dew-stimulus.chip.wasm",
+    "journal.initial.img": "docs/metrics/lab5/stands/qp01-S3-owner/journal.initial.img.gz",
+    "journal.img": "docs/metrics/lab5/stands/qp01-S3-owner/journal.img.gz",
+    "raw-uart.log": "docs/metrics/lab5/stands/qp01-S3-owner/raw-uart.log",
+    "native-uart.log": "docs/metrics/lab5/stands/qp01-S3-owner/native-uart.log",
+    "raw.vcd": "docs/captures/lab5/qp01-S3-owner.vcd.gz"
+  }
+}

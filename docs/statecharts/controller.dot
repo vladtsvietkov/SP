@@ -1,0 +1,5 @@
+digraph G {
+graph [bgcolor="white",pad="0.04",nodesep="0.27",ranksep="0.33"]; node [shape=box,style="rounded",fontname="Helvetica",fontsize=12,margin="0.09,0.05"]; edge [fontname="Helvetica",fontsize=10,arrowsize=.7];
+rankdir=TB; subgraph cluster_m {label="monitoring"; fontname="Helvetica"; degraded; subgraph cluster_h {label="healthy"; fontname="Helvetica"; dry; approach; risk; {rank=same;dry;approach;risk;} } eval [shape=diamond,label="evaluate"]; eval->dry [label="DW_DRY"];eval->approach [label="DW_APPROACH"];eval->risk [label="DW_RISK"];eval->degraded [label="невалідні дані"]; }
+init [shape=point,label=""]; init->degraded; ev [shape=plaintext,label="NTC_VALUE, BMP_VALUE, DHT_VALUE, LIVE"]; ev->eval;
+}

@@ -1,0 +1,27 @@
+{
+  "scenario": "QP-02: BMP180 I2C owner, 5 ms conversion wait with an independent probe",
+  "board": "Nucleo-C031C6/48MHz",
+  "capture": {
+    "D0": "Bus probe service toggle",
+    "D1": "I2C SCL",
+    "D2": "UART-RX",
+    "D3": "I2C SDA",
+    "D4": "ADC marker",
+    "D5": "LED",
+    "D6": "BMP180 first conversion wait marker",
+    "D7": "UART-TX"
+  },
+  "duration_ms": 33000,
+  "initial_image_zero": true,
+  "elf_sha256": "e174c0eeccdb64f2d1aaf4c7652f921e60a81f9a0784bcccdf2ba91d64e49c8c",
+  "input_files": {
+    "diagram.json": "docs/metrics/lab5/stands/bus-qp02-block/diagram.json",
+    "dew-stimulus.chip.json": "docs/metrics/lab5/stands/bus-qp02-block/dew-stimulus.chip.json",
+    "dew-stimulus.chip.wasm": "docs/metrics/lab5/stands/bus-qp02-block/dew-stimulus.chip.wasm",
+    "journal.initial.img": "docs/metrics/lab5/stands/bus-qp02-block/journal.initial.img.gz",
+    "journal.img": "docs/metrics/lab5/stands/bus-qp02-block/journal.img.gz",
+    "raw-uart.log": "docs/metrics/lab5/stands/bus-qp02-block/raw-uart.log",
+    "native-uart.log": "docs/metrics/lab5/stands/bus-qp02-block/native-uart.log",
+    "raw.vcd": "docs/captures/lab5/bus-qp02-block.vcd.gz"
+  }
+}

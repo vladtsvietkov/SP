@@ -1,0 +1,63 @@
+{
+  "stand": "stands/qp08-i2c-fault-r2",
+  "mode": "event",
+  "end_vcd_ms": 14765.90895,
+  "last_live_mcu_ms": 14043,
+  "rfc2217_lines_corresponding": 64,
+  "sha256": {
+    "inputs.json": "43b2b4c60e7ed96cb66b1dbbd3c5d235a181e66bca34a0dfa28d3591e8b3b9aa",
+    "firmware.elf": "9f4255b9cf2a65f36f8752c0e2824ea0b7e25df63db489eec4896d79bb21819e",
+    "firmware.hex": "0633d2ff6baef5602ff6dba1cda4bdc6f6e74a9e85fe768bc22b33ddf696044a",
+    "diagram.json": "1f22b2c2f6e32b5c63d4941da1a4dd615f9cac5d8bf3d0cde711c3807fdfd86b",
+    "dew-stimulus.chip.wasm": "8165103a9b7061c0c3b9e0af512087537d1252f0a5c2b5169ad99a34a12ee59e",
+    "wokwi.toml": "518b211b875cfcdb17dbd707cd11e574427e24819e8e1c70d86e669633f1f7fb",
+    "journal.initial.img": "bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8",
+    "journal.img": "bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8",
+    "preflight.json": "90936763f58fe3fe06eea20bd2dca49e79fea1088860995f1517a11a903296aa",
+    "raw.vcd": "98aa62889b21b6d93b7750c0786fb4a654b59d8a95e2ad1e4b63ed6012dafac6",
+    "raw-uart.log": "599ea509928946e9a60483dcd3a602f75950b2d8a49bd78caeb46c2f4bdfac7e",
+    "native-uart.log": "599ea509928946e9a60483dcd3a602f75950b2d8a49bd78caeb46c2f4bdfac7e",
+    "vscode-control.events.jsonl": "a4bf357b9a84400eba2be9f7a7ba3448d0cf9a2764ae98149496c6242702d1d0"
+  },
+  "status": "verified",
+  "build": "builds/full-v35-qp08-owner-fault/result.json",
+  "build_id": "lab5-1c9273b85e92b596",
+  "clamp_vcd_ns": [
+    6300000000,
+    10500000000
+  ],
+  "error_uart_ms": [
+    7049.618925,
+    8042.7785,
+    9042.897325,
+    10046.889375
+  ],
+  "error_transaction_mcu_us": [
+    1500,
+    59,
+    60,
+    59
+  ],
+  "clamp_to_first_error_uart_ms": 749.618925,
+  "clamp_to_degraded_uart_ms": 753.651525,
+  "first_recovered_transaction_mcu_us": 363193,
+  "adc_completions_during_clamp": 16,
+  "dht_success_mcu_ms": [
+    7511,
+    10011
+  ],
+  "boot": "BOOT DewWindow lab5 id=lab5-1c9273b85e92b596 QP/C8.1.6 FreeRTOS11.1.0 ms=4 sysclk=48000000 baud=115200",
+  "owner_fault_vcd_ns": [
+    7021511525,
+    11014161850
+  ],
+  "first_failed_transaction_mcu_us": 1500,
+  "sample_to_error_publication_mcu_us": [
+    59,
+    60,
+    59
+  ],
+  "clamp_to_fault_ms": 721.511525,
+  "fault_to_first_error_uart_ms": 28.1074,
+  "recovery_scl_edges_before_success": 848
+}

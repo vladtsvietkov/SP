@@ -1,0 +1,162 @@
+BOOT DewWindow lab5 id=lab5-5bb7a70e31ed15c7 QP/C8.1.6 FreeRTOS11.1.0 ms=4 sysclk=48000000 baud=115200
+SENSOR NTC ms=8 error=0 duration_us=2451
+SENSOR NTC ms=258 error=0 duration_us=2326
+SENSOR BMP ms=374 error=0 duration_us=364286
+SENSOR NTC ms=508 error=0 duration_us=2316
+SENSOR NTC ms=758 error=0 duration_us=2316
+LIVE ms=1005 state=0 valid=3 surface=2400 dew=0 margin=0 w=0 pressure=101327 ntc_age=247 bmp_age=631 dht_age=1005 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=1
+CLOCK ms=1038 us=1038083 wraps=1038 clamp=11 stack=592 heap=0 busy_pm=405 tx_err=0
+SENSOR NTC ms=1008 error=0 duration_us=2317
+SENSOR BMP ms=1162 error=0 duration_us=152409
+SENSOR NTC ms=1258 error=0 duration_us=2319
+SENSOR NTC ms=1508 error=0 duration_us=2306
+SENSOR NTC ms=1758 error=0 duration_us=2507
+LIVE ms=2036 state=0 valid=3 surface=2400 dew=0 margin=0 w=0 pressure=101327 ntc_age=278 bmp_age=874 dht_age=2036 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=2
+CLOCK ms=2038 us=2038871 wraps=2038 clamp=92 stack=624 heap=0 busy_pm=436 tx_err=0
+SENSOR NTC ms=2008 error=0 duration_us=2316
+SENSOR BMP ms=2162 error=0 duration_us=152285
+SENSOR NTC ms=2258 error=0 duration_us=2310
+SENSOR NTC ms=2510 error=0 duration_us=3992
+SENSOR DHT ms=2511 error=0 duration_us=5964
+STATE ms=2518 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=8 bmp_age=356 dht_age=7 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0
+SENSOR NTC ms=2758 error=0 duration_us=2322
+LIVE ms=3044 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=286 bmp_age=882 dht_age=533 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=3
+CLOCK ms=3046 us=3046792 wraps=3046 clamp=238 stack=704 heap=0 busy_pm=518 tx_err=0
+SENSOR NTC ms=3008 error=0 duration_us=2320
+SENSOR BMP ms=3186 error=0 duration_us=171833
+SENSOR NTC ms=3258 error=0 duration_us=2320
+SENSOR NTC ms=3508 error=0 duration_us=2320
+SENSOR NTC ms=3758 error=0 duration_us=2312
+LIVE ms=4043 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=285 bmp_age=857 dht_age=1532 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=4
+CLOCK ms=4045 us=4045669 wraps=4045 clamp=370 stack=704 heap=0 busy_pm=564 tx_err=0
+CARD ms=4589 ok=1 id=0 flags=0 sequence=0 sector=2048 us=4589834 error=0
+LIVE ms=5050 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=292 bmp_age=864 dht_age=2539 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=5
+CLOCK ms=5052 us=5052160 wraps=5052 clamp=435 stack=704 heap=0 busy_pm=550 tx_err=0
+LIVE ms=6043 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=285 bmp_age=856 dht_age=1032 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=6
+CLOCK ms=6045 us=6045761 wraps=6045 clamp=441 stack=704 heap=0 busy_pm=509 tx_err=0
+LIVE ms=7043 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=285 bmp_age=858 dht_age=2032 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=7
+CLOCK ms=7045 us=7045790 wraps=7045 clamp=447 stack=704 heap=0 busy_pm=479 tx_err=0
+LIVE ms=8043 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=285 bmp_age=859 dht_age=532 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=8
+CLOCK ms=8045 us=8045743 wraps=8045 clamp=453 stack=704 heap=0 busy_pm=457 tx_err=0
+LIVE ms=9043 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=285 bmp_age=858 dht_age=1532 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=9
+CLOCK ms=9045 us=9045778 wraps=9045 clamp=459 stack=704 heap=0 busy_pm=440 tx_err=0
+LIVE ms=10050 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=292 bmp_age=865 dht_age=2539 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=10
+CLOCK ms=10052 us=10052148 wraps=10052 clamp=464 stack=704 heap=0 busy_pm=426 tx_err=0
+LIVE ms=11043 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=285 bmp_age=856 dht_age=1032 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=11
+CLOCK ms=11045 us=11045798 wraps=11045 clamp=469 stack=704 heap=0 busy_pm=415 tx_err=0
+LIVE ms=12043 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=285 bmp_age=859 dht_age=2032 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=12
+CLOCK ms=12045 us=12045805 wraps=12045 clamp=475 stack=704 heap=0 busy_pm=405 tx_err=0
+LIVE ms=13043 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=285 bmp_age=859 dht_age=532 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=13
+CLOCK ms=13045 us=13045765 wraps=13045 clamp=483 stack=704 heap=0 busy_pm=397 tx_err=0
+LIVE ms=14043 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=285 bmp_age=859 dht_age=1532 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=14
+CLOCK ms=14045 us=14045779 wraps=14045 clamp=487 stack=704 heap=0 busy_pm=390 tx_err=0
+LIVE ms=15050 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=292 bmp_age=866 dht_age=2539 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=15
+CLOCK ms=15052 us=15052147 wraps=15052 clamp=492 stack=704 heap=0 busy_pm=384 tx_err=0
+LIVE ms=16043 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=285 bmp_age=856 dht_age=1032 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=16
+CLOCK ms=16045 us=16045792 wraps=16045 clamp=499 stack=704 heap=0 busy_pm=379 tx_err=0
+LIVE ms=17043 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=285 bmp_age=859 dht_age=2032 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=17
+CLOCK ms=17045 us=17045836 wraps=17045 clamp=502 stack=704 heap=0 busy_pm=374 tx_err=0
+LIVE ms=18043 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=285 bmp_age=859 dht_age=532 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=18
+CLOCK ms=18045 us=18045773 wraps=18045 clamp=505 stack=704 heap=0 busy_pm=370 tx_err=0
+LIVE ms=19043 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=285 bmp_age=859 dht_age=1532 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=19
+CLOCK ms=19045 us=19045785 wraps=19045 clamp=510 stack=704 heap=0 busy_pm=367 tx_err=0
+LIVE ms=20050 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=292 bmp_age=866 dht_age=2539 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=20
+CLOCK ms=20052 us=20052185 wraps=20052 clamp=516 stack=704 heap=0 busy_pm=363 tx_err=0
+STATE ms=20192 state=3 valid=7 surface=1398 dew=1575 margin=-177 w=1116 pressure=101327 ntc_age=182 bmp_age=1008 dht_age=2681 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0
+SD ms=20296 ok=1 id=1 flags=23 sequence=1 sector=2113 us=279540 error=0
+LIVE ms=21044 state=3 valid=7 surface=1398 dew=1575 margin=-177 w=1116 pressure=101327 ntc_age=286 bmp_age=857 dht_age=1033 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=21
+CLOCK ms=21046 us=21045977 wraps=21045 clamp=537 stack=704 heap=0 busy_pm=363 tx_err=0
+SD ms=21288 ok=1 id=1 flags=23 sequence=2 sector=2112 us=255250 error=0
+LIVE ms=22044 state=3 valid=7 surface=1398 dew=1575 margin=-177 w=1116 pressure=101327 ntc_age=286 bmp_age=859 dht_age=2033 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=22
+CLOCK ms=22046 us=22046064 wraps=22046 clamp=558 stack=704 heap=0 busy_pm=362 tx_err=0
+SD ms=22288 ok=1 id=1 flags=23 sequence=3 sector=2113 us=255249 error=0
+LIVE ms=23044 state=3 valid=7 surface=1398 dew=1575 margin=-177 w=1116 pressure=101327 ntc_age=286 bmp_age=860 dht_age=533 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=23
+CLOCK ms=23046 us=23045948 wraps=23045 clamp=580 stack=704 heap=0 busy_pm=362 tx_err=0
+SD ms=23288 ok=1 id=1 flags=23 sequence=4 sector=2112 us=255250 error=0
+LIVE ms=24044 state=3 valid=7 surface=1398 dew=1575 margin=-177 w=1116 pressure=101327 ntc_age=286 bmp_age=859 dht_age=1533 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=24
+CLOCK ms=24046 us=24045965 wraps=24045 clamp=602 stack=704 heap=0 busy_pm=362 tx_err=0
+SD ms=24288 ok=1 id=1 flags=23 sequence=5 sector=2113 us=255254 error=0
+LIVE ms=25050 state=3 valid=7 surface=1398 dew=1575 margin=-177 w=1116 pressure=101327 ntc_age=292 bmp_age=865 dht_age=2539 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=25
+CLOCK ms=25052 us=25052118 wraps=25052 clamp=622 stack=704 heap=0 busy_pm=361 tx_err=0
+SD ms=25293 ok=1 id=1 flags=23 sequence=6 sector=2112 us=260315 error=0
+LIVE ms=26038 state=3 valid=7 surface=1398 dew=1575 margin=-177 w=1116 pressure=101327 ntc_age=280 bmp_age=851 dht_age=1027 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=26
+CLOCK ms=26040 us=26040405 wraps=26040 clamp=635 stack=704 heap=0 busy_pm=361 tx_err=0
+SENSOR NTC ms=26008 error=5 duration_us=1876
+STATE ms=26113 state=0 valid=6 surface=1398 dew=1575 margin=-177 w=1116 pressure=101327 ntc_age=355 bmp_age=926 dht_age=1102 errors=1 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0
+SD ms=26251 ok=1 id=1 flags=15 sequence=7 sector=2049 us=240524 error=0
+LIVE ms=27005 state=0 valid=6 surface=1398 dew=1575 margin=-177 w=1116 pressure=101327 ntc_age=1247 bmp_age=841 dht_age=1994 errors=4 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=27
+CLOCK ms=27037 us=27037564 wraps=27037 clamp=653 stack=704 heap=0 busy_pm=356 tx_err=0
+LIVE ms=28005 state=0 valid=6 surface=1398 dew=1575 margin=-177 w=1116 pressure=101327 ntc_age=2247 bmp_age=845 dht_age=494 errors=8 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=28
+CLOCK ms=28037 us=28037547 wraps=28037 clamp=663 stack=704 heap=0 busy_pm=350 tx_err=0
+LIVE ms=29005 state=0 valid=6 surface=1398 dew=1575 margin=-177 w=1116 pressure=101327 ntc_age=3247 bmp_age=845 dht_age=1494 errors=12 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=29
+CLOCK ms=29043 us=29043840 wraps=29043 clamp=668 stack=704 heap=0 busy_pm=344 tx_err=0
+SENSOR NTC ms=29008 error=0 duration_us=2359
+STATE ms=29123 state=3 valid=7 surface=1398 dew=1575 margin=-177 w=1116 pressure=101327 ntc_age=115 bmp_age=963 dht_age=1612 errors=12 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0
+SD ms=29290 ok=1 id=2 flags=23 sequence=8 sector=2113 us=278043 error=0
+LIVE ms=30050 state=3 valid=7 surface=1398 dew=1575 margin=-177 w=1116 pressure=101327 ntc_age=292 bmp_age=867 dht_age=2539 errors=12 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=30
+CLOCK ms=30052 us=30052103 wraps=30052 clamp=687 stack=704 heap=0 busy_pm=345 tx_err=0
+SD ms=30293 ok=1 id=2 flags=23 sequence=9 sector=2112 us=275793 error=0
+LIVE ms=31044 state=3 valid=7 surface=1398 dew=1575 margin=-177 w=1116 pressure=101327 ntc_age=286 bmp_age=857 dht_age=1033 errors=12 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=31
+CLOCK ms=31046 us=31045985 wraps=31045 clamp=707 stack=704 heap=0 busy_pm=345 tx_err=0
+SD ms=31288 ok=1 id=2 flags=23 sequence=10 sector=2113 us=255146 error=0
+LIVE ms=32044 state=3 valid=7 surface=1398 dew=1575 margin=-177 w=1116 pressure=101327 ntc_age=286 bmp_age=860 dht_age=2033 errors=12 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=32
+CLOCK ms=32046 us=32046059 wraps=32046 clamp=725 stack=704 heap=0 busy_pm=345 tx_err=0
+SD ms=32288 ok=1 id=2 flags=23 sequence=11 sector=2112 us=255250 error=0
+LIVE ms=33044 state=3 valid=7 surface=1398 dew=1575 margin=-177 w=1116 pressure=101327 ntc_age=286 bmp_age=859 dht_age=533 errors=12 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=33
+CLOCK ms=33046 us=33045999 wraps=33045 clamp=746 stack=704 heap=0 busy_pm=345 tx_err=0
+SD ms=33288 ok=1 id=2 flags=23 sequence=12 sector=2113 us=255250 error=0
+LIVE ms=34044 state=3 valid=7 surface=1398 dew=1575 margin=-177 w=1116 pressure=101327 ntc_age=286 bmp_age=859 dht_age=1533 errors=12 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=34
+CLOCK ms=34046 us=34046065 wraps=34046 clamp=767 stack=704 heap=0 busy_pm=346 tx_err=0
+SD ms=34288 ok=1 id=2 flags=23 sequence=13 sector=2112 us=255249 error=0
+LIVE ms=35050 state=3 valid=7 surface=1398 dew=1575 margin=-177 w=1116 pressure=101327 ntc_age=292 bmp_age=866 dht_age=2539 errors=12 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=35
+CLOCK ms=35052 us=35052131 wraps=35052 clamp=785 stack=704 heap=0 busy_pm=346 tx_err=0
+SD ms=35293 ok=1 id=2 flags=23 sequence=14 sector=2113 us=260313 error=0
+LIVE ms=36044 state=3 valid=7 surface=1398 dew=1575 margin=-177 w=1116 pressure=101327 ntc_age=286 bmp_age=857 dht_age=1033 errors=12 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=36
+CLOCK ms=36046 us=36045987 wraps=36045 clamp=804 stack=704 heap=0 busy_pm=346 tx_err=0
+SD ms=36288 ok=1 id=2 flags=23 sequence=15 sector=2112 us=255250 error=0
+LIVE ms=37044 state=3 valid=7 surface=1398 dew=1575 margin=-177 w=1116 pressure=101327 ntc_age=286 bmp_age=859 dht_age=2033 errors=12 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=37
+CLOCK ms=37046 us=37046091 wraps=37046 clamp=823 stack=704 heap=0 busy_pm=346 tx_err=0
+SD ms=37288 ok=1 id=2 flags=23 sequence=16 sector=2113 us=255147 error=0
+LIVE ms=38044 state=3 valid=7 surface=1398 dew=1575 margin=-177 w=1116 pressure=101327 ntc_age=286 bmp_age=860 dht_age=533 errors=12 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=38
+CLOCK ms=38046 us=38046057 wraps=38046 clamp=838 stack=704 heap=0 busy_pm=346 tx_err=0
+SD ms=38288 ok=1 id=2 flags=23 sequence=17 sector=2112 us=255250 error=0
+LIVE ms=39044 state=3 valid=7 surface=1398 dew=1575 margin=-177 w=1116 pressure=101327 ntc_age=286 bmp_age=860 dht_age=1533 errors=12 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=39
+CLOCK ms=39046 us=39046066 wraps=39046 clamp=859 stack=704 heap=0 busy_pm=347 tx_err=0
+SD ms=39288 ok=1 id=2 flags=23 sequence=18 sector=2113 us=255146 error=0
+LIVE ms=40050 state=3 valid=7 surface=1398 dew=1575 margin=-177 w=1116 pressure=101327 ntc_age=292 bmp_age=866 dht_age=2539 errors=12 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=40
+CLOCK ms=40052 us=40052330 wraps=40052 clamp=878 stack=704 heap=0 busy_pm=347 tx_err=0
+SD ms=40293 ok=1 id=2 flags=23 sequence=19 sector=2112 us=260972 error=0
+LIVE ms=41044 state=3 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=286 bmp_age=852 dht_age=1033 errors=12 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=41
+CLOCK ms=41046 us=41045985 wraps=41045 clamp=892 stack=704 heap=0 busy_pm=347 tx_err=0
+SD ms=41288 ok=1 id=2 flags=23 sequence=20 sector=2113 us=255236 error=0
+LIVE ms=42044 state=3 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=286 bmp_age=859 dht_age=2033 errors=12 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=42
+CLOCK ms=42046 us=42046066 wraps=42046 clamp=911 stack=704 heap=0 busy_pm=347 tx_err=0
+SD ms=42288 ok=1 id=2 flags=23 sequence=21 sector=2112 us=255236 error=0
+LIVE ms=43044 state=3 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=286 bmp_age=860 dht_age=533 errors=12 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=43
+CLOCK ms=43046 us=43045970 wraps=43045 clamp=928 stack=704 heap=0 busy_pm=347 tx_err=0
+SD ms=43288 ok=1 id=2 flags=23 sequence=22 sector=2113 us=255236 error=0
+LIVE ms=44044 state=3 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=286 bmp_age=860 dht_age=1533 errors=12 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=44
+CLOCK ms=44046 us=44045990 wraps=44045 clamp=944 stack=704 heap=0 busy_pm=347 tx_err=0
+SD ms=44288 ok=1 id=2 flags=23 sequence=23 sector=2112 us=255237 error=0
+LIVE ms=45050 state=3 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=292 bmp_age=865 dht_age=2539 errors=12 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=45
+CLOCK ms=45052 us=45052458 wraps=45052 clamp=958 stack=704 heap=0 busy_pm=348 tx_err=0
+STATE ms=45136 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=126 bmp_age=951 dht_age=2625 errors=12 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0
+SD ms=45298 ok=1 id=2 flags=7 sequence=24 sector=2051 us=280764 error=0
+LIVE ms=46043 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=285 bmp_age=850 dht_age=1032 errors=12 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=46
+CLOCK ms=46045 us=46045843 wraps=46045 clamp=971 stack=704 heap=0 busy_pm=348 tx_err=0
+LIVE ms=47043 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=285 bmp_age=859 dht_age=2032 errors=12 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=47
+CLOCK ms=47045 us=47045880 wraps=47045 clamp=977 stack=704 heap=0 busy_pm=347 tx_err=0
+LIVE ms=48043 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=285 bmp_age=859 dht_age=532 errors=12 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=48
+CLOCK ms=48045 us=48045831 wraps=48045 clamp=987 stack=704 heap=0 busy_pm=346 tx_err=0
+LIVE ms=49043 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=285 bmp_age=859 dht_age=1532 errors=12 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=49
+CLOCK ms=49045 us=49045866 wraps=49045 clamp=992 stack=704 heap=0 busy_pm=345 tx_err=0
+LIVE ms=50050 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=292 bmp_age=866 dht_age=2539 errors=12 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=50
+CLOCK ms=50052 us=50052209 wraps=50052 clamp=997 stack=704 heap=0 busy_pm=344 tx_err=0
+LIVE ms=51043 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=285 bmp_age=856 dht_age=1032 errors=12 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=51
+CLOCK ms=51045 us=51045864 wraps=51045 clamp=1004 stack=704 heap=0 busy_pm=343 tx_err=0
+LIVE ms=52043 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=285 bmp_age=859 dht_age=2032 errors=12 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=52
+CLOCK ms=52045 us=52045862 wraps=52045 clamp=1009 stack=704 heap=0 busy_pm=342 tx_err=0
+LIVE ms=53043 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=285 bmp_age=859 dht_age=532 errors=12 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=53
+CLOCK ms=53045 us=53045827 wraps=53045 clamp=1016 stack=704 heap=0 busy_pm=342 tx_err=0
+LIVE ms=54043 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=285 bmp_age=859 dht_age=1532 errors=12 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=54
+CLOCK ms=54045 us=54045839 wraps=54045 clamp=1018 stack=704 heap=0 busy_pm=341 tx_err=0

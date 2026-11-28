@@ -1,0 +1,27 @@
+{
+  "scenario": "QP-03: ordinary status command during Controller SAMPLE_READY work",
+  "board": "Nucleo-C031C6/48MHz",
+  "capture": {
+    "D0": "unused",
+    "D1": "SD-CS",
+    "D2": "UART-RX",
+    "D3": "surface-event",
+    "D4": "ADC marker",
+    "D5": "LED",
+    "D6": "diagnostic work in Controller NTC handler",
+    "D7": "UART-TX"
+  },
+  "duration_ms": 12500,
+  "initial_image_zero": true,
+  "elf_sha256": "5f955bdb187ae5eacefedfeb9483abb67ba99725f173329611403e411e7db171",
+  "input_files": {
+    "diagram.json": "docs/metrics/lab5/stands/controller-qp03-block/diagram.json",
+    "dew-stimulus.chip.json": "docs/metrics/lab5/stands/controller-qp03-block/dew-stimulus.chip.json",
+    "dew-stimulus.chip.wasm": "docs/metrics/lab5/stands/controller-qp03-block/dew-stimulus.chip.wasm",
+    "journal.initial.img": "docs/metrics/lab5/stands/controller-qp03-block/journal.initial.img.gz",
+    "journal.img": "docs/metrics/lab5/stands/controller-qp03-block/journal.img.gz",
+    "raw-uart.log": "docs/metrics/lab5/stands/controller-qp03-block/raw-uart.log",
+    "native-uart.log": "docs/metrics/lab5/stands/controller-qp03-block/native-uart.log",
+    "raw.vcd": "docs/captures/lab5/controller-qp03-block.vcd.gz"
+  }
+}

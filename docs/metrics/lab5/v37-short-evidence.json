@@ -1,0 +1,162 @@
+{
+  "S1": {
+    "stand": "v37-product-S1",
+    "hashes": {
+      "firmware.elf": "ae996a97ba3886e4e8f5c5ea5f3c429b7c6a94e0838c377a257f8446c31baa7a",
+      "raw.vcd": "39e49acb8bed19ef6110ba17cf06e5bf0192e3a54bb2e69a2ffec6f32c759622",
+      "native-uart.log": "2a7e79f0771d08687e2fb79b3be1c54042773e9ee5d2cf30274585688235b99f",
+      "raw-uart.log": "2a7e79f0771d08687e2fb79b3be1c54042773e9ee5d2cf30274585688235b99f",
+      "journal.img": "bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8"
+    },
+    "vcd_duration_ms": 215765.7781,
+    "single_boot": true,
+    "time_unit": "ms VCD, 1 ns resolution",
+    "errors": [
+      {
+        "first_bit_ms": 215187.176575,
+        "last_lf_ms": 215194.04316527778,
+        "line": "FATAL id=342 0 0 0 0 0 154 71 75 82 59 59 module=qf_mem irq=0 mask=1"
+      },
+      {
+        "first_bit_ms": 215256.6558,
+        "last_lf_ms": 215267.70921527778,
+        "line": "FATAL id=930 536880720 16842774 536880416 536881404 13 154 69 75 82 59 59 module=qf_port irq=28 mask=1"
+      }
+    ],
+    "last_live": {
+      "ms": 215050,
+      "state": 1,
+      "valid": 7,
+      "surface": 2400,
+      "dew": 1575,
+      "margin": 825,
+      "w": 1116,
+      "pressure": 101327,
+      "ntc_age": 292,
+      "bmp_age": 866,
+      "dht_age": 2539,
+      "errors": 0,
+      "sd_err": 0,
+      "lost": 0,
+      "ore": 0,
+      "drop": 0,
+      "pool_drop": 0,
+      "n": 215
+    },
+    "handler_disassembly": "analysis/v37-fatal-disassembly.txt",
+    "interpretation": "After the first fatal, Q_onError executes CPSID i and never returns. Subsequent UART identifies exception 28 with prior PRIMASK 1. No second BOOT in TX. Source of the first free-list mismatch is unproven."
+  },
+  "fault": {
+    "stand": "v37-S2-fault",
+    "hashes": {
+      "firmware.elf": "ae996a97ba3886e4e8f5c5ea5f3c429b7c6a94e0838c377a257f8446c31baa7a",
+      "raw.vcd": "d460b89325010d0acaa2b7c393d67f0a38761baabd159a2eab805fbb38522d23",
+      "native-uart.log": "4aed60c3ae8a417dc58f4100e856353193272867d53cdf3804daf1f993944c89",
+      "raw-uart.log": "4aed60c3ae8a417dc58f4100e856353193272867d53cdf3804daf1f993944c89",
+      "journal.img": "9cc5ca080f2e4f94ca06d8e164bf8b559b0a9b5213b5521d412526d5473e16f5"
+    },
+    "vcd_duration_ms": 55008.17905,
+    "single_boot": true,
+    "time_unit": "ms VCD, 1 ns resolution",
+    "clamp_on_ms": 25900.0,
+    "clamp_off_ms": 28900.0,
+    "sensor_error": {
+      "first_bit_ms": 26116.694725,
+      "after_edge_ms": 216.694725,
+      "line": "SENSOR NTC ms=26008 error=5 duration_us=1876"
+    },
+    "degraded": {
+      "first_bit_ms": 26120.844325,
+      "after_edge_ms": 220.844325,
+      "line": "STATE ms=26113 state=0 valid=6 surface=1398 dew=1575 margin=-177 w=1116 pressure=101327 ntc_age=355 bmp_age=926 dht_age=1102 errors=1 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0"
+    },
+    "sensor_recovered": {
+      "first_bit_ms": 29149.954725,
+      "after_edge_ms": 249.954725,
+      "line": "SENSOR NTC ms=29008 error=0 duration_us=2359"
+    },
+    "risk_restored": {
+      "first_bit_ms": 29191.8989,
+      "after_edge_ms": 291.8989,
+      "line": "STATE ms=29123 state=3 valid=7 surface=1398 dew=1575 margin=-177 w=1116 pressure=101327 ntc_age=115 bmp_age=963 dht_age=1612 errors=12 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0"
+    },
+    "media": {
+      "sha256": "9cc5ca080f2e4f94ca06d8e164bf8b559b0a9b5213b5521d412526d5473e16f5",
+      "bytes": 4194304,
+      "valid_slots": [
+        {
+          "sector": 2049,
+          "sequence": 7,
+          "id": 1,
+          "start": 20014,
+          "duration": 5991,
+          "peak": 177,
+          "flags": 15,
+          "crc32": "603dd142"
+        },
+        {
+          "sector": 2051,
+          "sequence": 24,
+          "id": 2,
+          "start": 29009,
+          "duration": 16005,
+          "peak": 177,
+          "flags": 7,
+          "crc32": "06825ad9"
+        },
+        {
+          "sector": 2112,
+          "sequence": 23,
+          "id": 2,
+          "start": 29009,
+          "duration": 15021,
+          "peak": 177,
+          "flags": 23,
+          "crc32": "1b6ad80b"
+        },
+        {
+          "sector": 2113,
+          "sequence": 22,
+          "id": 2,
+          "start": 29009,
+          "duration": 14021,
+          "peak": 177,
+          "flags": 23,
+          "crc32": "be0b351d"
+        }
+      ],
+      "closed": [
+        {
+          "sector": 2049,
+          "sequence": 7,
+          "id": 1,
+          "start": 20014,
+          "duration": 5991,
+          "peak": 177,
+          "flags": 15,
+          "crc32": "603dd142"
+        },
+        {
+          "sector": 2051,
+          "sequence": 24,
+          "id": 2,
+          "start": 29009,
+          "duration": 16005,
+          "peak": 177,
+          "flags": 7,
+          "crc32": "06825ad9"
+        }
+      ],
+      "latest_open": {
+        "sector": 2112,
+        "sequence": 23,
+        "id": 2,
+        "start": 29009,
+        "duration": 15021,
+        "peak": 177,
+        "flags": 23,
+        "crc32": "1b6ad80b"
+      }
+    }
+  }
+}

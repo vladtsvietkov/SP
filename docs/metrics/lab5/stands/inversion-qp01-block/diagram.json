@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "author": "DewWindow",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-st-nucleo-c031c6",
+      "id": "nucleo",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-logic-analyzer",
+      "id": "logic",
+      "top": -100,
+      "left": -250,
+      "attrs": {
+        "bufferSize": "2000000"
+      }
+    },
+    {
+      "type": "chip-dew-stimulus",
+      "id": "stimulus",
+      "top": 180,
+      "left": -220,
+      "attrs": {
+        "mode": "2",
+        "durationMs": "16000"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "$serialMonitor:RX",
+      "nucleo:PA2",
+      "",
+      []
+    ],
+    [
+      "logic:GND",
+      "nucleo:GND.1",
+      "black",
+      []
+    ],
+    [
+      "stimulus:TX",
+      "nucleo:PA3",
+      "gray",
+      []
+    ],
+    [
+      "stimulus:VCC",
+      "nucleo:3V3.2",
+      "gray",
+      []
+    ],
+    [
+      "stimulus:GND",
+      "nucleo:GND.1",
+      "gray",
+      []
+    ],
+    [
+      "logic:D0",
+      "nucleo:PA1",
+      "purple",
+      []
+    ],
+    [
+      "logic:D1",
+      "nucleo:PA4",
+      "purple",
+      []
+    ],
+    [
+      "logic:D2",
+      "nucleo:PA7",
+      "purple",
+      []
+    ],
+    [
+      "logic:D3",
+      "nucleo:PA5",
+      "purple",
+      []
+    ],
+    [
+      "logic:D4",
+      "nucleo:PB0.1",
+      "purple",
+      []
+    ],
+    [
+      "logic:D5",
+      "nucleo:PB3",
+      "purple",
+      []
+    ],
+    [
+      "logic:D6",
+      "nucleo:PB5",
+      "purple",
+      []
+    ],
+    [
+      "logic:D7",
+      "nucleo:PA2",
+      "purple",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

@@ -1,0 +1,28 @@
+{
+  "scenario": "starvation-trace-fixture",
+  "board": "Nucleo-C031C6/48MHz",
+  "capture": {
+    "D0": "selfpost_gate",
+    "D1": "task_bit0",
+    "D2": "task_bit1",
+    "D3": "task_bit2",
+    "D4": "ADC marker",
+    "D5": "LED",
+    "D6": "evaluation",
+    "D7": "UART-TX"
+  },
+  "duration_ms": 9500,
+  "initial_image_zero": true,
+  "expected_baud": 115200,
+  "elf_sha256": "b5807f05855d0ccc2d56a8b20202612a79f7d556a930a29194d21a261a13d40d",
+  "input_files": {
+    "diagram.json": "docs/metrics/lab5/stands/qp-kernel-44-isolated/diagram.json",
+    "dew-stimulus.chip.json": "docs/metrics/lab5/stands/qp-kernel-44-isolated/dew-stimulus.chip.json",
+    "dew-stimulus.chip.wasm": "docs/metrics/lab5/stands/qp-kernel-44-isolated/dew-stimulus.chip.wasm",
+    "journal.initial.img": "docs/metrics/lab5/stands/qp-kernel-44-isolated/journal.initial.img.gz",
+    "journal.img": "docs/metrics/lab5/stands/qp-kernel-44-isolated/journal.img.gz",
+    "raw-uart.log": "docs/metrics/lab5/stands/qp-kernel-44-isolated/raw-uart.log",
+    "native-uart.log": "docs/metrics/lab5/stands/qp-kernel-44-isolated/native-uart.log",
+    "raw.vcd": "docs/captures/lab5/qp-kernel-44-isolated.vcd.gz"
+  }
+}

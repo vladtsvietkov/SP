@@ -1,0 +1,4 @@
+digraph G {
+graph [bgcolor="white",pad="0.04",nodesep="0.27",ranksep="0.33"]; node [shape=box,style="rounded",fontname="Helvetica",fontsize=12,margin="0.09,0.05"]; edge [fontname="Helvetica",fontsize=10,arrowsize=.7];
+rankdir=LR; subgraph cluster_a {label="active";fontname="Helvetica";ready;sending;ready->sending [label="бракує місця для рядка TX"];sending->ready [label="UART_EMPTY: запис прийнято"]; } init [shape=point,label=""]; init->ready;
+}

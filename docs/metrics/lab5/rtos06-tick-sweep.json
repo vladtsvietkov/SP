@@ -1,0 +1,144 @@
+{
+  "status": "verified",
+  "tick": {
+    "1000": {
+      "stand": "stands/v37-nominal-sd-short",
+      "elf": "ae996a97ba3886e4e8f5c5ea5f3c429b7c6a94e0838c377a257f8446c31baa7a",
+      "native_VCD_SHA256": "17a977fe9205560f6b77a9c37d72bdd9c5caad84852ef31f531dc59ad1369420",
+      "os": {
+        "tick_hz": 1000,
+        "ticks": 7997,
+        "tick_us": 455358,
+        "tick_max_us": 308,
+        "heap": 0,
+        "stack_check": 2
+      },
+      "mean_us": 56.941102913592594,
+      "periods": {
+        "ntc": {
+          "n": 40,
+          "min_us": 249891,
+          "avg_us": 249999,
+          "max_us": 250229,
+          "late_ms": 3,
+          "missed": 0,
+          "first_ms": 8,
+          "errors": 0
+        },
+        "bmp": {
+          "n": 34,
+          "min_us": 990819,
+          "avg_us": 1000129,
+          "max_us": 1008742,
+          "late_ms": 18,
+          "missed": 0,
+          "first_ms": 374,
+          "errors": 0
+        },
+        "dht": {
+          "n": 12,
+          "min_us": 2499844,
+          "avg_us": 2499988,
+          "max_us": 2500022,
+          "late_ms": 3,
+          "missed": 0,
+          "first_ms": 2511,
+          "errors": 0
+        }
+      },
+      "fatal": [],
+      "last_live": {
+        "ms": 36043,
+        "state": 1,
+        "valid": 7,
+        "surface": 2400,
+        "dew": 1575,
+        "margin": 825,
+        "w": 1116,
+        "pressure": 101327,
+        "ntc_age": 285,
+        "bmp_age": 856,
+        "dht_age": 1032,
+        "errors": 12,
+        "sd_err": 0,
+        "lost": 0,
+        "ore": 0,
+        "drop": 0,
+        "pool_drop": 0,
+        "n": 36
+      },
+      "mcu_last_ms": 36043
+    },
+    "200": {
+      "stand": "stands/v37-tick200-short",
+      "elf": "6660f60fec0765674967caab03a2033b28dee9790051595eed271d3fa88d4470",
+      "native_VCD_SHA256": "f36f4b90f87702531c9b8db95efed03e5c0ec2fc8845d457046d46f8a9838e9b",
+      "os": {
+        "tick_hz": 200,
+        "ticks": 1599,
+        "tick_us": 137430,
+        "tick_max_us": 340,
+        "heap": 0,
+        "stack_check": 2
+      },
+      "mean_us": 85.94746716697937,
+      "periods": {
+        "ntc": {
+          "n": 40,
+          "min_us": 249214,
+          "avg_us": 250017,
+          "max_us": 250792,
+          "late_ms": 7,
+          "missed": 0,
+          "first_ms": 12,
+          "errors": 0
+        },
+        "bmp": {
+          "n": 10,
+          "min_us": 994850,
+          "avg_us": 1000767,
+          "max_us": 1005522,
+          "late_ms": 18,
+          "missed": 0,
+          "first_ms": 356,
+          "errors": 0
+        },
+        "dht": {
+          "n": 3,
+          "min_us": 2499823,
+          "avg_us": 2499971,
+          "max_us": 2500090,
+          "late_ms": 2,
+          "missed": 0,
+          "first_ms": 2514,
+          "errors": 0
+        }
+      },
+      "fatal": [
+        "FATAL id=630 0 0 0 0 0 154 71 84 82 58 59 module=qf_port irq=15 mask=1 post=3/14/0/0"
+      ],
+      "last_live": {
+        "ms": 12005,
+        "state": 0,
+        "valid": 6,
+        "surface": 2400,
+        "dew": 1575,
+        "margin": 825,
+        "w": 1116,
+        "pressure": 101327,
+        "ntc_age": 1243,
+        "bmp_age": 855,
+        "dht_age": 1991,
+        "errors": 4,
+        "sd_err": 0,
+        "lost": 0,
+        "ore": 0,
+        "drop": 0,
+        "pool_drop": 0,
+        "n": 12
+      },
+      "mcu_last_ms": 12005
+    }
+  },
+  "method": "Matched fixture, base HAL 1 kHz, kernel divided by 1 or 5. TIM3 microseconds across tick handler including hook. OS line at ~9s. PERIOD snapshot before failure; 200 Hz terminated with QF port assertion."
+}

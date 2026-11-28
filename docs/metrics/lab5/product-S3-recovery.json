@@ -1,0 +1,387 @@
+{
+  "scenario": "S3",
+  "acquisition_date": "2026-11-26",
+  "board": "Nucleo-C031C6, 48 MHz",
+  "simulator": "Wokwi 4.1.0",
+  "method": "MCU reply_us includes only complete STATUS records for which LF and firmware reply timestamp fit within 0..90,000,000 us. Wire time measures received LF stop centre to first reply start. The two metrics are separate.",
+  "fixture_hashes": {
+    "diagram": "d5403ceab61daffe7bbfdbdfa0ccc770195ca9792ed161244e3206339414b6ee",
+    "stimulus_wasm": "ad486f56d4e209cf611779ef93220aeb96981267c95a8dcd68bd1ba19f968ff3",
+    "initial_sd": "bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8",
+    "wokwi_toml": "518b211b875cfcdb17dbd707cd11e574427e24819e8e1c70d86e669633f1f7fb"
+  },
+  "runs": {
+    "lab3-product-S3": {
+      "sha256": {
+        "journal.initial.img": "bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8",
+        "diagram.json": "d5403ceab61daffe7bbfdbdfa0ccc770195ca9792ed161244e3206339414b6ee",
+        "firmware.elf": "c13bbdf7ec8b076911101e758b7ba38167c3c1c3a2c8b9c6ca5dec5ca7b86dab",
+        "journal.img": "5796cb5bc7fad83134f70364424f95d1e0b48a77bb3a66115827fc17ade31809",
+        "dew-stimulus.chip.json": "3b31557f55e845c303fca35593a551a88e66f4538e30694ee70e40db0738bf1f",
+        "firmware.hex": "7826a15b67de6b1da9c61d26476cc94ad92b3f3c3e38dbec847a68181a910da5",
+        "firmware.bin": "4b42989f165db4de5337202486db9783817c5d7be5e069d02370412d1dee327f",
+        "dew-stimulus.chip.wasm": "ad486f56d4e209cf611779ef93220aeb96981267c95a8dcd68bd1ba19f968ff3",
+        "wokwi.toml": "518b211b875cfcdb17dbd707cd11e574427e24819e8e1c70d86e669633f1f7fb",
+        "raw.vcd": "7046179a157b8bca375d1445208c679dd5248abc756544799115a5ffd4fadc12",
+        "raw-uart.log": "e03bb64999e0b774eae07fb711a25f1c62536e4dd6cef64253c5234490ec20b5",
+        "native-uart.log": "e03bb64999e0b774eae07fb711a25f1c62536e4dd6cef64253c5234490ec20b5",
+        "inputs.json": "925e125e55bcf227428ecc33f17704288334ade0c380d1ea1b678947ee5dae20"
+      },
+      "identity": true,
+      "rows": 309,
+      "first_ms": 1010,
+      "last_ms": 309001,
+      "live_elapsed_ms": 307991,
+      "sequence": true,
+      "covers_304s": true,
+      "decoded_uart_matches_rfc": true,
+      "native_stop": true,
+      "final_live": {
+        "ms": 309001,
+        "state": 1,
+        "valid": 7,
+        "surface": 2400,
+        "dew": 1575,
+        "margin": 825,
+        "w": 1116,
+        "pressure": 101327,
+        "ntc_age": 229,
+        "bmp_age": 900,
+        "dht_age": 1495,
+        "errors": 7,
+        "ore": 0,
+        "drop": 0,
+        "n": 309,
+        "sd_err": 0,
+        "lost": 0
+      },
+      "common_mcu_0_90s": {
+        "STATUS_reply_us": {
+          "n": 826,
+          "min": 845,
+          "mean": 10095.167070217918,
+          "p99": 54393,
+          "max": 62949
+        },
+        "above_250ms": 0,
+        "last_live": {
+          "ms": 89019,
+          "state": 3,
+          "valid": 7,
+          "surface": 2400,
+          "dew": 1575,
+          "margin": 825,
+          "w": 1116,
+          "pressure": 101327,
+          "ntc_age": 247,
+          "bmp_age": 917,
+          "dht_age": 1495,
+          "errors": 0,
+          "ore": 0,
+          "drop": 0,
+          "n": 89,
+          "sd_err": 0,
+          "lost": 0
+        }
+      },
+      "wire_0_304s": {
+        "wire_status_inputs": 2955,
+        "correctly_matched_status": 2955,
+        "matched_reply_us": {
+          "n": 2955,
+          "min": 2236.6847222213746,
+          "mean": 11160.258461652125,
+          "p99": 56383.384722229006,
+          "max": 74740.784722229
+        },
+        "over_250ms": 0
+      }
+    },
+    "lab4-product-S3": {
+      "sha256": {
+        "journal.initial.img": "bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8",
+        "diagram.json": "d5403ceab61daffe7bbfdbdfa0ccc770195ca9792ed161244e3206339414b6ee",
+        "firmware.elf": "4cac6368e8e87c76dd10c27d46ba0472ba570a47e11ad01fe54a34218bf65daa",
+        "journal.img": "bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8",
+        "dew-stimulus.chip.json": "3b31557f55e845c303fca35593a551a88e66f4538e30694ee70e40db0738bf1f",
+        "firmware.hex": "1019f5be7322dca46d89491402e64d5dd30b9a5e602d20bdb4d17f15c50c1f81",
+        "firmware.bin": "11d761b44eb86266316b456840c4a7d91021a2993837dbfeb4703a790c70fa1d",
+        "dew-stimulus.chip.wasm": "ad486f56d4e209cf611779ef93220aeb96981267c95a8dcd68bd1ba19f968ff3",
+        "wokwi.toml": "518b211b875cfcdb17dbd707cd11e574427e24819e8e1c70d86e669633f1f7fb",
+        "raw-uart.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inputs.json": "74615f80d395f0e7dfb8df19bf1f060cb05cd32114c7749aa6c080019ee3ca5d"
+      },
+      "identity": false,
+      "rows": 0,
+      "first_ms": null,
+      "last_ms": null,
+      "live_elapsed_ms": 0,
+      "sequence": false,
+      "covers_304s": false,
+      "decoded_uart_matches_rfc": null,
+      "native_stop": false,
+      "final_live": {},
+      "common_mcu_0_90s": {
+        "STATUS_reply_us": {
+          "n": 0
+        },
+        "above_250ms": 0,
+        "last_live": null
+      },
+      "wire_0_304s": null
+    },
+    "lab4-product-S3-recovery": {
+      "sha256": {
+        "journal.initial.img": "bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8",
+        "diagram.json": "d5403ceab61daffe7bbfdbdfa0ccc770195ca9792ed161244e3206339414b6ee",
+        "firmware.elf": "4cac6368e8e87c76dd10c27d46ba0472ba570a47e11ad01fe54a34218bf65daa",
+        "journal.img": "bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8",
+        "dew-stimulus.chip.json": "3b31557f55e845c303fca35593a551a88e66f4538e30694ee70e40db0738bf1f",
+        "firmware.hex": "1019f5be7322dca46d89491402e64d5dd30b9a5e602d20bdb4d17f15c50c1f81",
+        "firmware.bin": "11d761b44eb86266316b456840c4a7d91021a2993837dbfeb4703a790c70fa1d",
+        "dew-stimulus.chip.wasm": "ad486f56d4e209cf611779ef93220aeb96981267c95a8dcd68bd1ba19f968ff3",
+        "wokwi.toml": "518b211b875cfcdb17dbd707cd11e574427e24819e8e1c70d86e669633f1f7fb",
+        "raw-uart.log": "ab1547e469fb19e215649712a480b717c71fdbf66d71b5e6dea912e6d8745257",
+        "inputs.json": "4db1482426a6bfcdae0a7220c3ccdb472cb508d1b138175ec8403f776a5b47f3"
+      },
+      "identity": true,
+      "rows": 92,
+      "first_ms": 1004,
+      "last_ms": 92003,
+      "live_elapsed_ms": 90999,
+      "sequence": true,
+      "covers_304s": false,
+      "decoded_uart_matches_rfc": null,
+      "native_stop": false,
+      "final_live": {
+        "ms": 92003,
+        "state": 3,
+        "valid": 7,
+        "surface": 2400,
+        "dew": 1575,
+        "margin": 825,
+        "w": 1116,
+        "pressure": 101327,
+        "ntc_age": 220,
+        "bmp_age": 890,
+        "dht_age": 1986,
+        "errors": 0,
+        "ore": 0,
+        "drop": 0,
+        "n": 92,
+        "sd_err": 0,
+        "lost": 0
+      },
+      "common_mcu_0_90s": {
+        "STATUS_reply_us": {
+          "n": 826,
+          "min": 1812,
+          "mean": 2601.1561743341404,
+          "p99": 3238,
+          "max": 241250
+        },
+        "above_250ms": 0,
+        "last_live": {
+          "ms": 89003,
+          "state": 3,
+          "valid": 7,
+          "surface": 2400,
+          "dew": 1575,
+          "margin": 825,
+          "w": 1116,
+          "pressure": 101327,
+          "ntc_age": 220,
+          "bmp_age": 890,
+          "dht_age": 1486,
+          "errors": 0,
+          "ore": 0,
+          "drop": 0,
+          "n": 89,
+          "sd_err": 0,
+          "lost": 0
+        }
+      },
+      "wire_0_304s": null
+    },
+    "v37-product-S3": {
+      "sha256": {
+        "journal.initial.img": "bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8",
+        "diagram.json": "d5403ceab61daffe7bbfdbdfa0ccc770195ca9792ed161244e3206339414b6ee",
+        "firmware.elf": "ae996a97ba3886e4e8f5c5ea5f3c429b7c6a94e0838c377a257f8446c31baa7a",
+        "journal.img": "8b97bafb13ff60f441f3e5d468a9d661ea624a22e2e7adee4e220cc6dac55ebc",
+        "dew-stimulus.chip.json": "3b31557f55e845c303fca35593a551a88e66f4538e30694ee70e40db0738bf1f",
+        "firmware.hex": "b508d78dde47c5e757b43ba43d45241f54ba0ebdfb57cf3c08d11212b7241591",
+        "firmware.bin": "275d2a551223c8144b70e0d2506840defb021192ca7417cf2082434debe1eb53",
+        "dew-stimulus.chip.wasm": "ad486f56d4e209cf611779ef93220aeb96981267c95a8dcd68bd1ba19f968ff3",
+        "wokwi.toml": "518b211b875cfcdb17dbd707cd11e574427e24819e8e1c70d86e669633f1f7fb",
+        "raw.vcd": "b530c8450fa0ef4eb9b1989c4a39ee2dc077073cf24c5ad3a9aab73c84497455",
+        "raw-uart.log": "df97674d710cb97f5b99d1e27a1141333e753c3592d1be43e97069c809bd080b",
+        "native-uart.log": "821f3c67f32c73aaed2975875da2d9a59e52f7b67ce3b9f6409a75b41aa28422",
+        "inputs.json": "41949dfe083696a72310b62ee224f6004d2ba906c43a5c41875246a6026e0db3"
+      },
+      "identity": true,
+      "rows": 305,
+      "first_ms": 1005,
+      "last_ms": 306123,
+      "live_elapsed_ms": 305118,
+      "sequence": true,
+      "covers_304s": true,
+      "decoded_uart_matches_rfc": true,
+      "native_stop": true,
+      "final_live": {
+        "ms": 306123,
+        "state": 1,
+        "valid": 7,
+        "surface": 2400,
+        "dew": 1575,
+        "margin": 825,
+        "w": 1116,
+        "pressure": 101327,
+        "ntc_age": 365,
+        "bmp_age": 936,
+        "dht_age": 1112,
+        "errors": 1,
+        "sd_err": 35,
+        "lost": 3,
+        "ore": 0,
+        "drop": 0,
+        "pool_drop": 475,
+        "n": 305
+      },
+      "common_mcu_0_90s": {
+        "STATUS_reply_us": {
+          "n": 823,
+          "min": 3225,
+          "mean": 194330.5091130012,
+          "p99": 404259,
+          "max": 502702
+        },
+        "above_250ms": 164,
+        "last_live": {
+          "ms": 89128,
+          "state": 1,
+          "valid": 7,
+          "surface": 2400,
+          "dew": 1575,
+          "margin": 825,
+          "w": 1116,
+          "pressure": 101327,
+          "ntc_age": 370,
+          "bmp_age": 944,
+          "dht_age": 1617,
+          "errors": 0,
+          "sd_err": 31,
+          "lost": 3,
+          "ore": 0,
+          "drop": 0,
+          "pool_drop": 2,
+          "n": 89
+        }
+      },
+      "wire_0_304s": {
+        "wire_status_inputs": 2955,
+        "correctly_matched_status": 2478,
+        "matched_reply_us": {
+          "n": 2478,
+          "min": 4109.034722222328,
+          "mean": 90328.24601157337,
+          "p99": 411092.634722229,
+          "max": 749493.409722229
+        },
+        "over_250ms": 233
+      }
+    }
+  },
+  "lab4_exit": {
+    "evidence": [
+      "stands/lab4-product-S3-recovery/editor-launch.log",
+      "stands/lab4-product-S3-recovery/vscode-control.events.jsonl",
+      "stands/lab4-product-S3-recovery/probe.result.json"
+    ],
+    "effect": "RFC reader disconnected. No native VCD or SD writeback. No full-window Lab4 S3 worst case or full-window three-way wire comparison.",
+    "preceding_attempt": "stands/lab4-product-S3: empty RFC, no VCD; no MCU samples",
+    "root_cause": "unknown",
+    "reproduced_historical_rfc_bytes": 185234
+  },
+  "independent_wire_prefix": {
+    "window_vcd_ms": [
+      0,
+      70000
+    ],
+    "lab4_saved_rfc_prefix_bytes": 149414,
+    "versions": {
+      "lab3-product-S3": {
+        "stand": "lab3-product-S3",
+        "window_ms": [
+          0,
+          70000
+        ],
+        "elf": "c13bbdf7ec8b076911101e758b7ba38167c3c1c3a2c8b9c6ca5dec5ca7b86dab",
+        "vcd_sha256": "7046179a157b8bca375d1445208c679dd5248abc756544799115a5ffd4fadc12",
+        "baud": 115200,
+        "lf_sample": "stop bit center",
+        "anchor_fitted_ns_per_mcu_us": 999.9791565526018,
+        "max_matching_residual_us": 2000,
+        "wire_status_inputs": 627,
+        "correctly_matched_status": 627,
+        "matched_reply_us": {
+          "n": 627,
+          "min": 2236.6847222213746,
+          "mean": 10544.099355395389,
+          "p99": 55041.75972222137,
+          "max": 63249.55972222138
+        },
+        "over_250ms": 0,
+        "max_fit_residual_us": 2.3965745162963867
+      },
+      "lab4-S3-wire-prefix": {
+        "stand": "lab4-S3-wire-prefix",
+        "window_ms": [
+          0,
+          70000
+        ],
+        "elf": "4cac6368e8e87c76dd10c27d46ba0472ba570a47e11ad01fe54a34218bf65daa",
+        "vcd_sha256": "aa312e482e2a6eebcf9ccac0ac879f3b5ad37e31d377b90de7bc9b3dfa9124bb",
+        "baud": 115200,
+        "lf_sample": "stop bit center",
+        "anchor_fitted_ns_per_mcu_us": 999.9791776487692,
+        "max_matching_residual_us": 2000,
+        "wire_status_inputs": 627,
+        "correctly_matched_status": 627,
+        "matched_reply_us": {
+          "n": 627,
+          "min": 2390.1347222213744,
+          "mean": 3448.7430156824694,
+          "p99": 7140.084722221374,
+          "max": 241978.20972222136
+        },
+        "over_250ms": 0,
+        "max_fit_residual_us": 1000.3082847213745
+      },
+      "v37-product-S3": {
+        "stand": "v37-product-S3",
+        "window_ms": [
+          0,
+          70000
+        ],
+        "elf": "ae996a97ba3886e4e8f5c5ea5f3c429b7c6a94e0838c377a257f8446c31baa7a",
+        "vcd_sha256": "b530c8450fa0ef4eb9b1989c4a39ee2dc077073cf24c5ad3a9aab73c84497455",
+        "baud": 115200,
+        "lf_sample": "stop bit center",
+        "anchor_fitted_ns_per_mcu_us": 999.9791741625381,
+        "max_matching_residual_us": 2000,
+        "wire_status_inputs": 627,
+        "correctly_matched_status": 623,
+        "matched_reply_us": {
+          "n": 623,
+          "min": 4109.034722222328,
+          "mean": 196322.1744092199,
+          "p99": 426881.3597222214,
+          "max": 508669.4097222214
+        },
+        "over_250ms": 130,
+        "max_fit_residual_us": 1001.8075259170532
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+digraph G {
+graph [bgcolor="white",pad="0.04",nodesep="0.27",ranksep="0.33"]; node [shape=box,style="rounded",fontname="Helvetica",fontsize=12,margin="0.09,0.05"]; edge [fontname="Helvetica",fontsize=10,arrowsize=.7];
+rankdir=LR; init [label="",shape=point]; init->idle; idle->sampling [label="SAMPLE"]; sampling->idle [label="ADC_DONE [8] або\nSAMPLE_TIMEOUT"];
+}

@@ -1,0 +1,241 @@
+SENSOR round=1 k=0 release_us=805024 launch_us=805185 grant_us=880298
+SENSOR round=1 k=1 release_us=825023 launch_us=880433 grant_us=880488
+SENSOR round=1 k=2 release_us=845028 launch_us=880624 grant_us=880679
+SENSOR round=1 k=3 release_us=865028 launch_us=880815 grant_us=880871
+SENSOR round=1 k=4 release_us=885028 launch_us=885193 grant_us=885241
+SENSOR round=1 k=5 release_us=905028 launch_us=905192 grant_us=905241
+SENSOR round=1 k=6 release_us=925028 launch_us=925194 grant_us=925243
+ROUND n=1 mode=M qpeak=3 ownerq=0 drop=0 logger_prio=4 log0=800157 log1=880185 med0=881153 med1=1000142 work=50000 hash=1540135342
+SENSOR round=2 k=0 release_us=1305023 launch_us=1305185 grant_us=1380312
+SENSOR round=2 k=1 release_us=1325023 launch_us=1380448 grant_us=1380503
+SENSOR round=2 k=2 release_us=1345028 launch_us=1380639 grant_us=1380695
+SENSOR round=2 k=3 release_us=1365027 launch_us=1380832 grant_us=1380887
+SENSOR round=2 k=4 release_us=1385028 launch_us=1385192 grant_us=1385241
+SENSOR round=2 k=5 release_us=1405027 launch_us=1405191 grant_us=1405242
+SENSOR round=2 k=6 release_us=1425028 launch_us=1425194 grant_us=1425243
+ROUND n=2 mode=M qpeak=3 ownerq=0 drop=0 logger_prio=4 log0=1300156 log1=1380199 med0=1381163 med1=1500125 work=50000 hash=1540135342
+SENSOR round=3 k=0 release_us=1805028 launch_us=1805188 grant_us=1880327
+SENSOR round=3 k=1 release_us=1825028 launch_us=1880462 grant_us=1880518
+SENSOR round=3 k=2 release_us=1845032 launch_us=1880654 grant_us=1880710
+SENSOR round=3 k=3 release_us=1865032 launch_us=1880846 grant_us=1880901
+SENSOR round=3 k=4 release_us=1885032 launch_us=1885196 grant_us=1885245
+SENSOR round=3 k=5 release_us=1905032 launch_us=1905196 grant_us=1905245
+SENSOR round=3 k=6 release_us=1925033 launch_us=1925196 grant_us=1925246
+ROUND n=3 mode=M qpeak=3 ownerq=0 drop=0 logger_prio=4 log0=1800165 log1=1880214 med0=1881181 med1=2000676 work=50000 hash=1540135342
+SENSOR round=4 k=0 release_us=2305028 launch_us=2305189 grant_us=2380325
+SENSOR round=4 k=1 release_us=2325027 launch_us=2380461 grant_us=2380516
+SENSOR round=4 k=2 release_us=2345032 launch_us=2380650 grant_us=2380705
+SENSOR round=4 k=3 release_us=2365032 launch_us=2380841 grant_us=2380896
+SENSOR round=4 k=4 release_us=2385032 launch_us=2385196 grant_us=2385245
+SENSOR round=4 k=5 release_us=2405032 launch_us=2405195 grant_us=2405244
+SENSOR round=4 k=6 release_us=2425032 launch_us=2425197 grant_us=2425246
+ROUND n=4 mode=M qpeak=3 ownerq=0 drop=0 logger_prio=4 log0=2300164 log1=2380212 med0=2381174 med1=2500640 work=50000 hash=1540135342
+SENSOR round=5 k=0 release_us=2805028 launch_us=2805188 grant_us=2880327
+SENSOR round=5 k=1 release_us=2825028 launch_us=2880462 grant_us=2880518
+SENSOR round=5 k=2 release_us=2845032 launch_us=2880654 grant_us=2880709
+SENSOR round=5 k=3 release_us=2865032 launch_us=2880844 grant_us=2880900
+SENSOR round=5 k=4 release_us=2885032 launch_us=2885196 grant_us=2885245
+SENSOR round=5 k=5 release_us=2905032 launch_us=2905195 grant_us=2905244
+SENSOR round=5 k=6 release_us=2925033 launch_us=2925196 grant_us=2925246
+ROUND n=5 mode=M qpeak=3 ownerq=0 drop=0 logger_prio=4 log0=2800165 log1=2880214 med0=2881179 med1=3000674 work=50000 hash=1540135342
+SENSOR round=6 k=0 release_us=3305028 launch_us=3305189 grant_us=3380325
+SENSOR round=6 k=1 release_us=3325027 launch_us=3380461 grant_us=3380516
+SENSOR round=6 k=2 release_us=3345032 launch_us=3380650 grant_us=3380705
+SENSOR round=6 k=3 release_us=3365032 launch_us=3380840 grant_us=3380895
+SENSOR round=6 k=4 release_us=3385032 launch_us=3385196 grant_us=3385246
+SENSOR round=6 k=5 release_us=3405032 launch_us=3405195 grant_us=3405244
+SENSOR round=6 k=6 release_us=3425032 launch_us=3425197 grant_us=3425246
+ROUND n=6 mode=M qpeak=3 ownerq=0 drop=0 logger_prio=4 log0=3300164 log1=3380212 med0=3381176 med1=3500643 work=50000 hash=1540135342
+SENSOR round=7 k=0 release_us=3805028 launch_us=3805189 grant_us=3880309
+SENSOR round=7 k=1 release_us=3825028 launch_us=3880444 grant_us=3880500
+SENSOR round=7 k=2 release_us=3845033 launch_us=3880637 grant_us=3880692
+SENSOR round=7 k=3 release_us=3865032 launch_us=3880828 grant_us=3880884
+SENSOR round=7 k=4 release_us=3885033 launch_us=3885196 grant_us=3885245
+SENSOR round=7 k=5 release_us=3905032 launch_us=3905197 grant_us=3905246
+SENSOR round=7 k=6 release_us=3925033 launch_us=3925198 grant_us=3925248
+ROUND n=7 mode=M qpeak=3 ownerq=0 drop=0 logger_prio=4 log0=3800166 log1=3880196 med0=3881171 med1=4000727 work=50000 hash=1540135342
+SENSOR round=8 k=0 release_us=4305028 launch_us=4305189 grant_us=4380327
+SENSOR round=8 k=1 release_us=4325028 launch_us=4380463 grant_us=4380519
+SENSOR round=8 k=2 release_us=4345032 launch_us=4380653 grant_us=4380708
+SENSOR round=8 k=3 release_us=4365032 launch_us=4380844 grant_us=4380899
+SENSOR round=8 k=4 release_us=4385032 launch_us=4385196 grant_us=4385245
+SENSOR round=8 k=5 release_us=4405032 launch_us=4405195 grant_us=4405244
+SENSOR round=8 k=6 release_us=4425033 launch_us=4425198 grant_us=4425248
+ROUND n=8 mode=M qpeak=3 ownerq=0 drop=0 logger_prio=4 log0=4300165 log1=4380214 med0=4381179 med1=4500705 work=50000 hash=1540135342
+SENSOR round=9 k=0 release_us=4805028 launch_us=4805189 grant_us=4880327
+SENSOR round=9 k=1 release_us=4825028 launch_us=4880462 grant_us=4880518
+SENSOR round=9 k=2 release_us=4845032 launch_us=4880654 grant_us=4880709
+SENSOR round=9 k=3 release_us=4865032 launch_us=4880844 grant_us=4880900
+SENSOR round=9 k=4 release_us=4885032 launch_us=4885195 grant_us=4885245
+SENSOR round=9 k=5 release_us=4905032 launch_us=4905195 grant_us=4905244
+SENSOR round=9 k=6 release_us=4925033 launch_us=4925196 grant_us=4925246
+ROUND n=9 mode=M qpeak=3 ownerq=0 drop=0 logger_prio=4 log0=4800165 log1=4880214 med0=4881179 med1=5000673 work=50000 hash=1540135342
+SENSOR round=10 k=0 release_us=5305028 launch_us=5305189 grant_us=5380325
+SENSOR round=10 k=1 release_us=5325027 launch_us=5380461 grant_us=5380516
+SENSOR round=10 k=2 release_us=5345032 launch_us=5380651 grant_us=5380705
+SENSOR round=10 k=3 release_us=5365032 launch_us=5380841 grant_us=5380895
+SENSOR round=10 k=4 release_us=5385032 launch_us=5385196 grant_us=5385245
+SENSOR round=10 k=5 release_us=5405032 launch_us=5405195 grant_us=5405244
+SENSOR round=10 k=6 release_us=5425032 launch_us=5425197 grant_us=5425246
+ROUND n=10 mode=M qpeak=3 ownerq=0 drop=0 logger_prio=4 log0=5300164 log1=5380212 med0=5381176 med1=5500641 work=50000 hash=1540135342
+SENSOR round=11 k=0 release_us=5805028 launch_us=5805189 grant_us=5880309
+SENSOR round=11 k=1 release_us=5825028 launch_us=5880444 grant_us=5880500
+SENSOR round=11 k=2 release_us=5845033 launch_us=5880637 grant_us=5880693
+SENSOR round=11 k=3 release_us=5865032 launch_us=5880829 grant_us=5880884
+SENSOR round=11 k=4 release_us=5885033 launch_us=5885196 grant_us=5885245
+SENSOR round=11 k=5 release_us=5905032 launch_us=5905196 grant_us=5905245
+SENSOR round=11 k=6 release_us=5925033 launch_us=5925197 grant_us=5925246
+ROUND n=11 mode=M qpeak=3 ownerq=0 drop=0 logger_prio=4 log0=5800166 log1=5880196 med0=5881171 med1=6000725 work=50000 hash=1540135342
+SENSOR round=12 k=0 release_us=6305028 launch_us=6305189 grant_us=6380327
+SENSOR round=12 k=1 release_us=6325028 launch_us=6380463 grant_us=6380519
+SENSOR round=12 k=2 release_us=6345032 launch_us=6380653 grant_us=6380708
+SENSOR round=12 k=3 release_us=6365032 launch_us=6380844 grant_us=6380900
+SENSOR round=12 k=4 release_us=6385032 launch_us=6385196 grant_us=6385245
+SENSOR round=12 k=5 release_us=6405032 launch_us=6405195 grant_us=6405244
+SENSOR round=12 k=6 release_us=6425033 launch_us=6425197 grant_us=6425246
+ROUND n=12 mode=M qpeak=3 ownerq=0 drop=0 logger_prio=4 log0=6300165 log1=6380214 med0=6381179 med1=6500704 work=50000 hash=1540135342
+SENSOR round=13 k=0 release_us=6805028 launch_us=6805189 grant_us=6880309
+SENSOR round=13 k=1 release_us=6825028 launch_us=6880444 grant_us=6880500
+SENSOR round=13 k=2 release_us=6845033 launch_us=6880637 grant_us=6880692
+SENSOR round=13 k=3 release_us=6865032 launch_us=6880828 grant_us=6880884
+SENSOR round=13 k=4 release_us=6885033 launch_us=6885196 grant_us=6885246
+SENSOR round=13 k=5 release_us=6905032 launch_us=6905196 grant_us=6905245
+SENSOR round=13 k=6 release_us=6925033 launch_us=6925197 grant_us=6925246
+ROUND n=13 mode=M qpeak=3 ownerq=0 drop=0 logger_prio=4 log0=6800166 log1=6880196 med0=6881171 med1=7000726 work=50000 hash=1540135342
+SENSOR round=14 k=0 release_us=7305028 launch_us=7305189 grant_us=7380327
+SENSOR round=14 k=1 release_us=7325028 launch_us=7380463 grant_us=7380519
+SENSOR round=14 k=2 release_us=7345032 launch_us=7380653 grant_us=7380708
+SENSOR round=14 k=3 release_us=7365032 launch_us=7380844 grant_us=7380899
+SENSOR round=14 k=4 release_us=7385032 launch_us=7385197 grant_us=7385246
+SENSOR round=14 k=5 release_us=7405032 launch_us=7405196 grant_us=7405245
+SENSOR round=14 k=6 release_us=7425033 launch_us=7425197 grant_us=7425246
+ROUND n=14 mode=M qpeak=3 ownerq=0 drop=0 logger_prio=4 log0=7300165 log1=7380214 med0=7381179 med1=7500705 work=50000 hash=1540135342
+SENSOR round=15 k=0 release_us=7805029 launch_us=7805189 grant_us=7880309
+SENSOR round=15 k=1 release_us=7825029 launch_us=7880444 grant_us=7880500
+SENSOR round=15 k=2 release_us=7845033 launch_us=7880637 grant_us=7880692
+SENSOR round=15 k=3 release_us=7865033 launch_us=7880828 grant_us=7880884
+SENSOR round=15 k=4 release_us=7885033 launch_us=7885196 grant_us=7885246
+SENSOR round=15 k=5 release_us=7905033 launch_us=7905197 grant_us=7905246
+SENSOR round=15 k=6 release_us=7925034 launch_us=7925198 grant_us=7925248
+ROUND n=15 mode=M qpeak=3 ownerq=0 drop=0 logger_prio=4 log0=7800167 log1=7880196 med0=7881172 med1=8000788 work=50000 hash=1540135342
+SENSOR round=16 k=0 release_us=8305029 launch_us=8305189 grant_us=8380309
+SENSOR round=16 k=1 release_us=8325028 launch_us=8380444 grant_us=8380500
+SENSOR round=16 k=2 release_us=8345033 launch_us=8380637 grant_us=8380692
+SENSOR round=16 k=3 release_us=8365033 launch_us=8380829 grant_us=8380885
+SENSOR round=16 k=4 release_us=8385033 launch_us=8385196 grant_us=8385246
+SENSOR round=16 k=5 release_us=8405033 launch_us=8405195 grant_us=8405245
+SENSOR round=16 k=6 release_us=8425033 launch_us=8425198 grant_us=8425248
+ROUND n=16 mode=M qpeak=3 ownerq=0 drop=0 logger_prio=4 log0=8300166 log1=8380196 med0=8381171 med1=8500756 work=50000 hash=1540135342
+SENSOR round=17 k=0 release_us=8805033 launch_us=8805192 grant_us=8880329
+SENSOR round=17 k=1 release_us=8825032 launch_us=8880463 grant_us=8880519
+SENSOR round=17 k=2 release_us=8845037 launch_us=8880654 grant_us=8880710
+SENSOR round=17 k=3 release_us=8865037 launch_us=8880846 grant_us=8880901
+SENSOR round=17 k=4 release_us=8885037 launch_us=8885201 grant_us=8885250
+SENSOR round=17 k=5 release_us=8905037 launch_us=8905200 grant_us=8905250
+SENSOR round=17 k=6 release_us=8925037 launch_us=8925202 grant_us=8925252
+ROUND n=17 mode=M qpeak=3 ownerq=0 drop=0 logger_prio=4 log0=8800174 log1=8880215 med0=8881186 med1=9001299 work=50000 hash=1540135342
+SENSOR round=18 k=0 release_us=9305032 launch_us=9305193 grant_us=9380334
+SENSOR round=18 k=1 release_us=9325032 launch_us=9380471 grant_us=9380527
+SENSOR round=18 k=2 release_us=9345037 launch_us=9380662 grant_us=9380717
+SENSOR round=18 k=3 release_us=9365036 launch_us=9380854 grant_us=9380910
+SENSOR round=18 k=4 release_us=9385037 launch_us=9385201 grant_us=9385250
+SENSOR round=18 k=5 release_us=9405036 launch_us=9405200 grant_us=9405249
+SENSOR round=18 k=6 release_us=9425037 launch_us=9425202 grant_us=9425251
+ROUND n=18 mode=M qpeak=3 ownerq=0 drop=0 logger_prio=4 log0=9300174 log1=9380221 med0=9381194 med1=9501276 work=50000 hash=1540135342
+SENSOR round=19 k=0 release_us=9805033 launch_us=9805192 grant_us=9880321
+SENSOR round=19 k=1 release_us=9825033 launch_us=9880456 grant_us=9880510
+SENSOR round=19 k=2 release_us=9845037 launch_us=9880649 grant_us=9880703
+SENSOR round=19 k=3 release_us=9865037 launch_us=9880840 grant_us=9880895
+SENSOR round=19 k=4 release_us=9885037 launch_us=9885201 grant_us=9885250
+SENSOR round=19 k=5 release_us=9905037 launch_us=9905201 grant_us=9905250
+SENSOR round=19 k=6 release_us=9925038 launch_us=9925203 grant_us=9925253
+ROUND n=19 mode=M qpeak=3 ownerq=0 drop=0 logger_prio=4 log0=9800175 log1=9880209 med0=9881181 med1=10001354 work=50000 hash=1540135342
+SENSOR round=20 k=0 release_us=10305033 launch_us=10305193 grant_us=10380321
+SENSOR round=20 k=1 release_us=10325033 launch_us=10380456 grant_us=10380511
+SENSOR round=20 k=2 release_us=10345037 launch_us=10380648 grant_us=10380703
+SENSOR round=20 k=3 release_us=10365037 launch_us=10380840 grant_us=10380895
+SENSOR round=20 k=4 release_us=10385037 launch_us=10385201 grant_us=10385250
+SENSOR round=20 k=5 release_us=10405037 launch_us=10405200 grant_us=10405250
+SENSOR round=20 k=6 release_us=10425038 launch_us=10425203 grant_us=10425252
+ROUND n=20 mode=M qpeak=3 ownerq=0 drop=0 logger_prio=4 log0=10300175 log1=10380209 med0=10381181 med1=10501325 work=50000 hash=1540135342
+SENSOR round=21 k=0 release_us=10805033 launch_us=10805192 grant_us=10880321
+SENSOR round=21 k=1 release_us=10825033 launch_us=10880456 grant_us=10880510
+SENSOR round=21 k=2 release_us=10845037 launch_us=10880648 grant_us=10880703
+SENSOR round=21 k=3 release_us=10865037 launch_us=10880839 grant_us=10880894
+SENSOR round=21 k=4 release_us=10885037 launch_us=10885201 grant_us=10885251
+SENSOR round=21 k=5 release_us=10905037 launch_us=10905201 grant_us=10905250
+SENSOR round=21 k=6 release_us=10925038 launch_us=10925203 grant_us=10925252
+ROUND n=21 mode=M qpeak=3 ownerq=0 drop=0 logger_prio=4 log0=10800175 log1=10880209 med0=10881181 med1=11001354 work=50000 hash=1540135342
+SENSOR round=22 k=0 release_us=11305033 launch_us=11305193 grant_us=11380321
+SENSOR round=22 k=1 release_us=11325033 launch_us=11380456 grant_us=11380511
+SENSOR round=22 k=2 release_us=11345037 launch_us=11380648 grant_us=11380703
+SENSOR round=22 k=3 release_us=11365037 launch_us=11380840 grant_us=11380895
+SENSOR round=22 k=4 release_us=11385037 launch_us=11385202 grant_us=11385252
+SENSOR round=22 k=5 release_us=11405037 launch_us=11405201 grant_us=11405250
+SENSOR round=22 k=6 release_us=11425038 launch_us=11425203 grant_us=11425252
+ROUND n=22 mode=M qpeak=3 ownerq=0 drop=0 logger_prio=4 log0=11300175 log1=11380209 med0=11381181 med1=11501326 work=50000 hash=1540135342
+SENSOR round=23 k=0 release_us=11805034 launch_us=11805194 grant_us=11880333
+SENSOR round=23 k=1 release_us=11825033 launch_us=11880469 grant_us=11880524
+SENSOR round=23 k=2 release_us=11845038 launch_us=11880659 grant_us=11880714
+SENSOR round=23 k=3 release_us=11865038 launch_us=11880850 grant_us=11880905
+SENSOR round=23 k=4 release_us=11885038 launch_us=11885202 grant_us=11885252
+SENSOR round=23 k=5 release_us=11905038 launch_us=11905203 grant_us=11905252
+SENSOR round=23 k=6 release_us=11925038 launch_us=11925204 grant_us=11925254
+ROUND n=23 mode=M qpeak=3 ownerq=0 drop=0 logger_prio=4 log0=11800176 log1=11880220 med0=11881190 med1=12001429 work=50000 hash=1540135342
+SENSOR round=24 k=0 release_us=12305033 launch_us=12305193 grant_us=12380320
+SENSOR round=24 k=1 release_us=12325033 launch_us=12380455 grant_us=12380510
+SENSOR round=24 k=2 release_us=12345038 launch_us=12380648 grant_us=12380702
+SENSOR round=24 k=3 release_us=12365037 launch_us=12380840 grant_us=12380895
+SENSOR round=24 k=4 release_us=12385038 launch_us=12385202 grant_us=12385252
+SENSOR round=24 k=5 release_us=12405037 launch_us=12405201 grant_us=12405250
+SENSOR round=24 k=6 release_us=12425038 launch_us=12425205 grant_us=12425254
+ROUND n=24 mode=M qpeak=3 ownerq=0 drop=0 logger_prio=4 log0=12300176 log1=12380207 med0=12381181 med1=12501387 work=50000 hash=1540135342
+SENSOR round=25 k=0 release_us=12805033 launch_us=12805193 grant_us=12880321
+SENSOR round=25 k=1 release_us=12825033 launch_us=12880456 grant_us=12880510
+SENSOR round=25 k=2 release_us=12845037 launch_us=12880648 grant_us=12880703
+SENSOR round=25 k=3 release_us=12865037 launch_us=12880840 grant_us=12880894
+SENSOR round=25 k=4 release_us=12885037 launch_us=12885201 grant_us=12885250
+SENSOR round=25 k=5 release_us=12905037 launch_us=12905201 grant_us=12905250
+SENSOR round=25 k=6 release_us=12925038 launch_us=12925203 grant_us=12925252
+ROUND n=25 mode=M qpeak=3 ownerq=0 drop=0 logger_prio=4 log0=12800175 log1=12880209 med0=12881181 med1=13001354 work=50000 hash=1540135342
+SENSOR round=26 k=0 release_us=13305033 launch_us=13305193 grant_us=13380334
+SENSOR round=26 k=1 release_us=13325033 launch_us=13380471 grant_us=13380526
+SENSOR round=26 k=2 release_us=13345037 launch_us=13380662 grant_us=13380717
+SENSOR round=26 k=3 release_us=13365037 launch_us=13380853 grant_us=13380909
+SENSOR round=26 k=4 release_us=13385037 launch_us=13385201 grant_us=13385250
+SENSOR round=26 k=5 release_us=13405037 launch_us=13405200 grant_us=13405250
+SENSOR round=26 k=6 release_us=13425038 launch_us=13425203 grant_us=13425252
+ROUND n=26 mode=M qpeak=3 ownerq=0 drop=0 logger_prio=4 log0=13300175 log1=13380220 med0=13381193 med1=13501336 work=50000 hash=1540135342
+SENSOR round=27 k=0 release_us=13805034 launch_us=13805194 grant_us=13880333
+SENSOR round=27 k=1 release_us=13825033 launch_us=13880469 grant_us=13880524
+SENSOR round=27 k=2 release_us=13845038 launch_us=13880660 grant_us=13880715
+SENSOR round=27 k=3 release_us=13865038 launch_us=13880850 grant_us=13880906
+SENSOR round=27 k=4 release_us=13885038 launch_us=13885202 grant_us=13885252
+SENSOR round=27 k=5 release_us=13905038 launch_us=13905202 grant_us=13905252
+SENSOR round=27 k=6 release_us=13925038 launch_us=13925203 grant_us=13925253
+ROUND n=27 mode=M qpeak=3 ownerq=0 drop=0 logger_prio=4 log0=13800176 log1=13880220 med0=13881192 med1=14001426 work=50000 hash=1540135342
+SENSOR round=28 k=0 release_us=14305033 launch_us=14305193 grant_us=14380330
+SENSOR round=28 k=1 release_us=14325033 launch_us=14380466 grant_us=14380521
+SENSOR round=28 k=2 release_us=14345038 launch_us=14380655 grant_us=14380710
+SENSOR round=28 k=3 release_us=14365037 launch_us=14380847 grant_us=14380903
+SENSOR round=28 k=4 release_us=14385038 launch_us=14385202 grant_us=14385252
+SENSOR round=28 k=5 release_us=14405037 launch_us=14405201 grant_us=14405250
+SENSOR round=28 k=6 release_us=14425038 launch_us=14425203 grant_us=14425253
+ROUND n=28 mode=M qpeak=3 ownerq=0 drop=0 logger_prio=4 log0=14300176 log1=14380217 med0=14381188 med1=14501393 work=50000 hash=1540135342
+SENSOR round=29 k=0 release_us=14805034 launch_us=14805194 grant_us=14880333
+SENSOR round=29 k=1 release_us=14825033 launch_us=14880469 grant_us=14880524
+SENSOR round=29 k=2 release_us=14845038 launch_us=14880659 grant_us=14880714
+SENSOR round=29 k=3 release_us=14865038 launch_us=14880850 grant_us=14880905
+SENSOR round=29 k=4 release_us=14885038 launch_us=14885203 grant_us=14885252
+SENSOR round=29 k=5 release_us=14905038 launch_us=14905202 grant_us=14905252
+SENSOR round=29 k=6 release_us=14925038 launch_us=14925203 grant_us=14925253
+ROUND n=29 mode=M qpeak=3 ownerq=0 drop=0 logger_prio=4 log0=14800176 log1=14880220 med0=14881190 med1=15001427 work=50000 hash=1540135342
+SENSOR round=30 k=0 release_us=15305033 launch_us=15305193 grant_us=15380320
+SENSOR round=30 k=1 release_us=15325033 launch_us=15380455 grant_us=15380510
+SENSOR round=30 k=2 release_us=15345038 launch_us=15380648 grant_us=15380702
+SENSOR round=30 k=3 release_us=15365037 launch_us=15380840 grant_us=15380895
+SENSOR round=30 k=4 release_us=15385038 launch_us=15385203 grant_us=15385253
+SENSOR round=30 k=5 release_us=15405037 launch_us=15405201 grant_us=15405250
+SENSOR round=30 k=6 release_us=15425038 launch_us=15425203 grant_us=15425253
+ROUND n=30 mode=M qpeak=3 ownerq=0 drop=0 logger_prio=4 log0=15300176 log1=15380207 med0=15381181 med1=15501386 work=50000 hash=1540135342
+DONE rounds=30 requests=210

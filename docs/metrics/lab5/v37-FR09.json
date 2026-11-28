@@ -1,0 +1,24 @@
+{
+  "nominal_first_ms": {
+    "NTC": 8,
+    "BMP": 374,
+    "DHT": 2511
+  },
+  "nominal": "stands/v37-nominal-sd-short/native-uart.log",
+  "fault_first_ms": {
+    "NTC": 8,
+    "BMP": 2370,
+    "DHT": 2511
+  },
+  "hold_sda_ms": 1800,
+  "limits_ms": {
+    "NTC": 500,
+    "BMP": 1000,
+    "DHT": 4000
+  },
+  "bmp_over_deadline_ms": 1370,
+  "restored": true,
+  "duration_target_reached": false,
+  "source": "stands/v37-boot-sda",
+  "status": "failed"
+}

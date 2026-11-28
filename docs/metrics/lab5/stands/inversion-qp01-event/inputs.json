@@ -1,0 +1,27 @@
+{
+  "scenario": "QP-01: isolated mutex versus QP bus owner, priority inversion",
+  "board": "Nucleo-C031C6/48MHz",
+  "capture": {
+    "D0": "Sensor release",
+    "D1": "Sensor launch",
+    "D2": "Sensor bus grant",
+    "D3": "Medium task active",
+    "D4": "wire CS",
+    "D5": "wire SCK",
+    "D6": "wire MOSI",
+    "D7": "UART TX"
+  },
+  "duration_ms": 16000,
+  "initial_image_zero": true,
+  "elf_sha256": "710c251862b43816d11d9e752282609150f48b6d0d98957974953f3cf8242fb6",
+  "input_files": {
+    "diagram.json": "docs/metrics/lab5/stands/inversion-qp01-event/diagram.json",
+    "dew-stimulus.chip.json": "docs/metrics/lab5/stands/inversion-qp01-event/dew-stimulus.chip.json",
+    "dew-stimulus.chip.wasm": "docs/metrics/lab5/stands/inversion-qp01-event/dew-stimulus.chip.wasm",
+    "journal.initial.img": "docs/metrics/lab5/stands/inversion-qp01-event/journal.initial.img.gz",
+    "journal.img": "docs/metrics/lab5/stands/inversion-qp01-event/journal.img.gz",
+    "raw-uart.log": "docs/metrics/lab5/stands/inversion-qp01-event/raw-uart.log",
+    "native-uart.log": "docs/metrics/lab5/stands/inversion-qp01-event/native-uart.log",
+    "raw.vcd": "docs/captures/lab5/inversion-qp01-event.vcd.gz"
+  }
+}

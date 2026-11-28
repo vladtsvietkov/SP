@@ -1,0 +1,4 @@
+digraph G {
+graph [bgcolor="white",pad="0.04",nodesep="0.27",ranksep="0.33"]; node [shape=box,style="rounded",fontname="Helvetica",fontsize=12,margin="0.09,0.05"]; edge [fontname="Helvetica",fontsize=10,arrowsize=.7];
+rankdir=TB; C [label="Controller · оцінка й LED"]; O [label="Output · UART і журнал"]; N [label="NTC"]; D [label="DHT"]; B [label="BMP · GPIO I²C"]; chip [shape=plaintext,label="ADC1 IRQ"]; dht [shape=plaintext,label="EXTI → TIM14 IRQ"]; u [shape=plaintext,label="USART2 IRQ"]; spi [shape=plaintext,label="SPI1 IRQ"]; {rank=same; N;D;B;} chip->N [label="ADC_DONE"]; dht->D [label="DHT_DONE"]; B->B [label="I2C_STEP / DONE"]; N->C [label="NTC_VALUE"];D->C [label="DHT_VALUE"];B->C [label="BMP_VALUE"]; C->O [label="STORE, STATE, SNAPSHOT,\nOUTPUT, відповіді"]; O->C [label="STORE_DONE,\nCONTROLLER_QUERY"]; O->B [label="UART_LINE: nack / recover"];u->O [label="UART_LINE, UART_EMPTY"];O->spi [label="буфер + ticket"];spi->O [label="SPI_DONE"];
+}

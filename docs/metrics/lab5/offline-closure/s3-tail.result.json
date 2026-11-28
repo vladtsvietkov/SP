@@ -1,0 +1,71 @@
+{
+  "stand": "stands/v37-product-S3",
+  "sha256": {
+    "firmware.elf": "ae996a97ba3886e4e8f5c5ea5f3c429b7c6a94e0838c377a257f8446c31baa7a",
+    "inputs.json": "41949dfe083696a72310b62ee224f6004d2ba906c43a5c41875246a6026e0db3",
+    "raw.vcd": "b530c8450fa0ef4eb9b1989c4a39ee2dc077073cf24c5ad3a9aab73c84497455",
+    "native-uart.log": "821f3c67f32c73aaed2975875da2d9a59e52f7b67ce3b9f6409a75b41aa28422",
+    "raw-uart.log": "df97674d710cb97f5b99d1e27a1141333e753c3592d1be43e97069c809bd080b"
+  },
+  "vcd_end_ms": 1036179.0107,
+  "validated_product_window_ms": [
+    0,
+    304000.0
+  ],
+  "stimulus_duration_ms": 306000,
+  "wire_rx_after_stimulus": [
+    {
+      "line": "stats",
+      "lf_ms": 306200.5165152778
+    },
+    {
+      "line": "mem",
+      "lf_ms": 307200.34291527775
+    },
+    {
+      "line": "export",
+      "lf_ms": 308200.6033402778
+    }
+  ],
+  "wire_rx_last_lf_ms": 308200.6033402778,
+  "native_complete_live_rows": 1034,
+  "rfc_live_rows": 305,
+  "rfc_last_live_mcu_ms": 306123,
+  "additional_live_rows": 729,
+  "additional_live_first_mcu_ms": 307123,
+  "last_complete_live_mcu_ms": 1035129,
+  "additional_live_valid7_rows": 729,
+  "native_tail_line_types": {
+    "LIVE": 729,
+    "CLOCK": 729
+  },
+  "native_tail_msp_max_B": 704,
+  "native_tail_bytes_after_rfc": 199889,
+  "fatal_lines": [],
+  "sd_and_uart_counters_at_rfc_end": {
+    "errors": 1,
+    "sd_err": 35,
+    "lost": 3,
+    "ore": 0,
+    "drop": 0,
+    "pool_drop": 475
+  },
+  "sd_and_uart_counters_at_native_end": {
+    "errors": 1,
+    "sd_err": 35,
+    "lost": 3,
+    "ore": 0,
+    "drop": 0,
+    "pool_drop": 478
+  },
+  "adc_completions_in_validated_product_window": 1216,
+  "adc_completions_after_stimulus": 2921,
+  "post_stimulus_adc_interval_us": {
+    "n": 2920,
+    "min": 249908.25,
+    "mean": 249994.7926027397,
+    "p99": 250081.05,
+    "max": 250081.05
+  },
+  "scope": "The same analyzer export shows continued MCU progress after the finite S3 stimulus. The fixed-load S3 comparison ends at 304000 ms. The tail supplies no load-ramp, FR10 PSP, rehearsal or continuous same-day S2 evidence."
+}

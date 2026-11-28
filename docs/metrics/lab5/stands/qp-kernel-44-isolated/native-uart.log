@@ -1,0 +1,72 @@
+BOOT DewWindow lab5 id=lab5-32be1189659204b0 QP/C8.1.6 FreeRTOS11.1.0 ms=4 sysclk=48000000 baud=115200
+SENSOR NTC ms=8 error=0 duration_us=2452
+SENSOR NTC ms=258 error=0 duration_us=2326
+SENSOR BMP ms=374 error=0 duration_us=364255
+SENSOR NTC ms=508 error=0 duration_us=2327
+SENSOR NTC ms=758 error=0 duration_us=2327
+LIVE ms=1005 state=0 valid=3 surface=2400 dew=0 margin=0 w=0 pressure=101327 ntc_age=247 bmp_age=631 dht_age=1005 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=1
+CLOCK ms=1038 us=1038157 wraps=1038 clamp=8 stack=592 heap=0 busy_pm=406 tx_err=0
+SENSOR NTC ms=1008 error=0 duration_us=2323
+SENSOR BMP ms=1163 error=0 duration_us=153438
+SENSOR NTC ms=1258 error=0 duration_us=2327
+SENSOR NTC ms=1508 error=0 duration_us=2327
+SENSOR NTC ms=1758 error=0 duration_us=2325
+LIVE ms=2005 state=0 valid=3 surface=2400 dew=0 margin=0 w=0 pressure=101327 ntc_age=247 bmp_age=842 dht_age=2005 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=2
+CLOCK ms=2038 us=2038197 wraps=2038 clamp=15 stack=592 heap=0 busy_pm=297 tx_err=0
+SENSOR NTC ms=2008 error=0 duration_us=2319
+SENSOR BMP ms=2162 error=0 duration_us=152470
+SENSOR NTC ms=2258 error=0 duration_us=2326
+SENSOR NTC ms=2510 error=0 duration_us=3998
+SENSOR DHT ms=2511 error=0 duration_us=6155
+STATE ms=2517 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=7 bmp_age=355 dht_age=6 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0
+SENSOR NTC ms=2758 error=0 duration_us=2323
+LIVE ms=3044 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=286 bmp_age=882 dht_age=533 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=3
+CLOCK ms=3046 us=3046213 wraps=3046 clamp=25 stack=600 heap=0 busy_pm=283 tx_err=0
+SENSOR NTC ms=3008 error=0 duration_us=2326
+SENSOR BMP ms=3186 error=0 duration_us=171795
+SENSOR NTC ms=3258 error=0 duration_us=2322
+SENSOR NTC ms=3508 error=0 duration_us=2322
+SENSOR NTC ms=3758 error=0 duration_us=2323
+LIVE ms=4044 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=286 bmp_age=858 dht_age=1533 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=4
+CLOCK ms=4046 us=4046108 wraps=4046 clamp=32 stack=600 heap=0 busy_pm=289 tx_err=0
+LIVE ms=5050 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=292 bmp_age=864 dht_age=2539 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=5
+CLOCK ms=5052 us=5052457 wraps=5052 clamp=39 stack=600 heap=0 busy_pm=292 tx_err=0
+STATUS ms=5997 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=239 bmp_age=804 dht_age=986 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 lf_us=5996151 reply_us=3218
+LIVE ms=6159 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=401 bmp_age=966 dht_age=1148 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=6
+CLOCK ms=6161 us=6161384 wraps=6161 clamp=46 stack=600 heap=0 busy_pm=307 tx_err=0
+LIMITS approach=200 dry=300 risk=0 clear=100 hold_ms=5000 lf_us=6396159 reply_us=915
+ERR journal_unavailable lf_us=6796341 reply_us=846
+LIVE ms=7188 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=180 bmp_age=880 dht_age=2177 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=7
+CLOCK ms=7190 us=7190724 wraps=7190 clamp=57 stack=600 heap=0 busy_pm=322 tx_err=0
+ERR journal_unavailable lf_us=7296178 reply_us=760
+ACK tasks lf_us=7896103 reply_us=740
+TASK name=Output us=66568 switches=61 free_words=179 reserve_words=256 priority=1 q_peak=3 rtc_n=65 rtc_max_us=79762 window_us=7899075
+TASK name=BMP us=1340147 switches=95 free_words=71 reserve_words=160 priority=2 q_peak=1 rtc_n=5815 rtc_max_us=9449 window_us=7914069
+TASK name=Control us=785267 switches=358 free_words=75 reserve_words=192 priority=3 q_peak=6 rtc_n=361 rtc_max_us=8907 window_us=7931122
+TASK name=NTC us=93048 switches=36 free_words=82 reserve_words=160 priority=4 q_peak=1 rtc_n=288 rtc_max_us=1198 window_us=7946271
+TASK name=DHT us=104390 switches=11 free_words=59 reserve_words=128 priority=5 q_peak=1 rtc_n=482 rtc_max_us=288 window_us=7960609
+TASK name=IDLE us=5519026 switches=299 free_words=59 reserve_words=80 priority=0 window_us=7974880
+MEM stack=600 reserve=1024 heap=0 rx=64 QSTAT poolMin=10 ORE=0 rxDrop=0 poolDrop=0 journal=1352 export=640 defer_min=5 defer_capacity=5
+OS tick_hz=1000 ticks=7998 tick_us=417875 tick_max_us=208 heap=0 stack_check=2
+LIVE ms=8190 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=182 bmp_age=1005 dht_age=679 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=8
+CLOCK ms=8191 us=8191939 wraps=8191 clamp=67 stack=628 heap=0 busy_pm=324 tx_err=0
+ACK tasks lf_us=8895964 reply_us=1299
+TASK name=Output us=397334 switches=536 free_words=158 reserve_words=256 priority=1 q_peak=3 rtc_n=760 rtc_max_us=79762 window_us=8900356
+TASK name=BMP us=1480397 switches=106 free_words=71 reserve_words=160 priority=2 q_peak=1 rtc_n=6429 rtc_max_us=9449 window_us=8920998
+TASK name=Control us=925408 switches=403 free_words=75 reserve_words=192 priority=3 q_peak=6 rtc_n=406 rtc_max_us=8907 window_us=8937557
+TASK name=NTC us=104259 switches=40 free_words=82 reserve_words=160 priority=4 q_peak=1 rtc_n=324 rtc_max_us=1198 window_us=8956431
+TASK name=DHT us=104390 switches=11 free_words=59 reserve_words=128 priority=5 q_peak=1 rtc_n=482 rtc_max_us=288 window_us=8972994
+TASK name=IDLE us=5811101 switches=766 free_words=59 reserve_words=80 priority=0 window_us=8988879
+MEM stack=688 reserve=1024 heap=0 rx=64 QSTAT poolMin=9 ORE=0 rxDrop=0 poolDrop=0 journal=1352 export=640 defer_min=5 defer_capacity=5
+OS tick_hz=1000 ticks=9120 tick_us=493592 tick_max_us=322 heap=0 stack_check=2
+LIVE ms=9190 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=182 bmp_age=1005 dht_age=1679 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=9
+CLOCK ms=9193 us=9192988 wraps=9192 clamp=158 stack=688 heap=0 busy_pm=368 tx_err=0
+ACK stats lf_us=10096149 reply_us=96437
+LIVE ms=10193 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=183 bmp_age=1007 dht_age=182 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=10
+CLOCK ms=10195 us=10195852 wraps=10195 clamp=242 stack=704 heap=0 busy_pm=396 tx_err=0
+STAT ntc n=41 min=2313 avg=2499 max=4113
+PERIOD ntc n=40 min_us=150416 avg_us=249999 max_us=349587 late_ms=102 missed=0 first_ms=8 errors=0
+STAT bmp n=11 min=152470 avg=186335 max=364255
+PERIOD bmp n=10 min_us=887955 avg_us=1001057 max_us=1105574 late_ms=122 missed=0 first_ms=374 errors=0
+STAT dht n=4 min=6116 avg=6131 max=6155
+PERIOD dht n=3 min_us=2499989 avg_us=2499997 max_us=2500003 late_ms=2 missed=0 first_ms=2511 errors=0

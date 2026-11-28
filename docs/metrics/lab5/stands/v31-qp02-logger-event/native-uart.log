@@ -1,0 +1,113 @@
+BOOT DewWindow lab5 id=lab5-5b18bc7c3cbf66bc QP/C8.1.6 FreeRTOS11.1.0 ms=4 sysclk=48000000 baud=115200
+SENSOR NTC ms=8 error=0 duration_us=2461
+SENSOR NTC ms=258 error=0 duration_us=2344
+SENSOR BMP ms=375 error=0 duration_us=365378
+SENSOR NTC ms=508 error=0 duration_us=2335
+SENSOR NTC ms=758 error=0 duration_us=2335
+LIVE ms=1005 state=0 valid=3 surface=2400 dew=0 margin=0 w=0 pressure=101327 ntc_age=247 bmp_age=630 dht_age=1005 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=1
+CLOCK ms=1038 us=1038217 wraps=1038 clamp=12 stack=592 heap=0 busy_pm=407 tx_err=0
+SENSOR NTC ms=1008 error=0 duration_us=2327
+SENSOR BMP ms=1163 error=0 duration_us=153591
+SENSOR NTC ms=1258 error=0 duration_us=2335
+SENSOR NTC ms=1508 error=0 duration_us=2322
+CARD ms=1522 ok=1 id=0 flags=0 sequence=0 sector=2048 us=1522807 error=0 empty_seed=1
+SENSOR NTC ms=1758 error=0 duration_us=2319
+LIVE ms=2005 state=0 valid=3 surface=2400 dew=0 margin=0 w=0 pressure=101327 ntc_age=247 bmp_age=842 dht_age=2005 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=2
+CLOCK ms=2038 us=2038083 wraps=2038 clamp=19 stack=600 heap=0 busy_pm=305 tx_err=0
+SENSOR NTC ms=2008 error=0 duration_us=2316
+SENSOR BMP ms=2163 error=0 duration_us=153368
+SENSOR NTC ms=2258 error=0 duration_us=2318
+SENSOR NTC ms=2510 error=0 duration_us=4070
+SENSOR DHT ms=2511 error=0 duration_us=6100
+STATE ms=2517 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=7 bmp_age=354 dht_age=6 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0
+SENSOR NTC ms=2758 error=0 duration_us=2324
+LIVE ms=3044 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=286 bmp_age=881 dht_age=533 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=3
+CLOCK ms=3046 us=3046077 wraps=3046 clamp=25 stack=600 heap=0 busy_pm=289 tx_err=0
+SENSOR NTC ms=3008 error=0 duration_us=2321
+SENSOR BMP ms=3186 error=0 duration_us=171657
+SENSOR NTC ms=3258 error=0 duration_us=2322
+SENSOR NTC ms=3508 error=0 duration_us=2322
+SENSOR NTC ms=3758 error=0 duration_us=2319
+LIVE ms=4044 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=286 bmp_age=858 dht_age=1533 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=4
+CLOCK ms=4045 us=4045896 wraps=4045 clamp=28 stack=600 heap=0 busy_pm=293 tx_err=0
+LIVE ms=5050 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=292 bmp_age=865 dht_age=2539 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=5
+CLOCK ms=5052 us=5052296 wraps=5052 clamp=33 stack=600 heap=0 busy_pm=295 tx_err=0
+BENCH mode=1 lf_us=5996596 reply_us=799
+LIVE ms=6044 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=286 bmp_age=851 dht_age=1033 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=6
+CLOCK ms=6045 us=6045925 wraps=6045 clamp=35 stack=600 heap=0 busy_pm=296 tx_err=0
+LIVE ms=7044 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=286 bmp_age=859 dht_age=2033 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=7
+CLOCK ms=7046 us=7046279 wraps=7046 clamp=40 stack=600 heap=0 busy_pm=296 tx_err=0
+STATE ms=7048 state=3 valid=7 surface=1398 dew=1575 margin=-177 w=1116 pressure=101327 ntc_age=40 bmp_age=863 dht_age=2037 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0
+LIVE ms=8044 state=3 valid=7 surface=1398 dew=1575 margin=-177 w=1116 pressure=101327 ntc_age=286 bmp_age=857 dht_age=533 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=8
+CLOCK ms=8046 us=8046107 wraps=8046 clamp=45 stack=600 heap=0 busy_pm=298 tx_err=0
+LIVE ms=9044 state=3 valid=7 surface=1398 dew=1575 margin=-177 w=1116 pressure=101327 ntc_age=286 bmp_age=858 dht_age=1533 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=9
+CLOCK ms=9046 us=9046060 wraps=9046 clamp=53 stack=600 heap=0 busy_pm=298 tx_err=0
+LIVE ms=10050 state=3 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=292 bmp_age=864 dht_age=2539 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=10
+CLOCK ms=10052 us=10052465 wraps=10052 clamp=59 stack=600 heap=0 busy_pm=298 tx_err=0
+LIVE ms=11044 state=3 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=286 bmp_age=852 dht_age=1033 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=11
+CLOCK ms=11046 us=11046128 wraps=11046 clamp=62 stack=600 heap=0 busy_pm=299 tx_err=0
+LIVE ms=12044 state=3 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=286 bmp_age=858 dht_age=2033 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=12
+CLOCK ms=12046 us=12046138 wraps=12046 clamp=65 stack=600 heap=0 busy_pm=299 tx_err=0
+LIVE ms=13044 state=3 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=286 bmp_age=858 dht_age=533 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=13
+CLOCK ms=13046 us=13046101 wraps=13046 clamp=70 stack=600 heap=0 busy_pm=299 tx_err=0
+LIVE ms=14044 state=3 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=286 bmp_age=858 dht_age=1533 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=14
+CLOCK ms=14046 us=14046258 wraps=14046 clamp=74 stack=600 heap=0 busy_pm=299 tx_err=0
+STATE ms=14125 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=117 bmp_age=939 dht_age=1614 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0
+LIMITS approach=200 dry=300 risk=0 clear=100 hold_ms=5000 lf_us=14230249 reply_us=3946
+LIMITS approach=200 dry=300 risk=0 clear=100 hold_ms=5000 lf_us=14240024 reply_us=2052
+LIMITS approach=200 dry=300 risk=0 clear=100 hold_ms=5000 lf_us=14250944 reply_us=970
+SD ms=14333 ok=1 id=1 flags=7 sequence=1 sector=2049 us=319309 error=0 bench_mode=1 hold_qpeak=1
+LIVE ms=15050 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=292 bmp_age=863 dht_age=2539 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=15
+CLOCK ms=15052 us=15052338 wraps=15052 clamp=86 stack=624 heap=0 busy_pm=304 tx_err=0
+LIVE ms=16044 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=286 bmp_age=851 dht_age=1033 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=16
+CLOCK ms=16045 us=16045946 wraps=16045 clamp=91 stack=624 heap=0 busy_pm=304 tx_err=0
+LIVE ms=17044 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=286 bmp_age=858 dht_age=2033 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=17
+CLOCK ms=17046 us=17045948 wraps=17045 clamp=96 stack=624 heap=0 busy_pm=303 tx_err=0
+LIVE ms=18044 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=286 bmp_age=858 dht_age=533 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=18
+CLOCK ms=18045 us=18045945 wraps=18045 clamp=100 stack=624 heap=0 busy_pm=303 tx_err=0
+LIVE ms=19044 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=286 bmp_age=858 dht_age=1533 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=19
+CLOCK ms=19046 us=19045964 wraps=19045 clamp=103 stack=624 heap=0 busy_pm=303 tx_err=0
+LIVE ms=20050 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=292 bmp_age=864 dht_age=2539 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=20
+CLOCK ms=20052 us=20052366 wraps=20052 clamp=107 stack=624 heap=0 busy_pm=303 tx_err=0
+LIVE ms=21044 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=286 bmp_age=851 dht_age=1033 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=21
+CLOCK ms=21046 us=21045975 wraps=21045 clamp=110 stack=624 heap=0 busy_pm=303 tx_err=0
+EPISODES count=1 lf_us=21996495 reply_us=1006
+EP id=1 start=7011 duration=7000 peak=177 flags=7
+END count=1 export_us=47471
+LIVE ms=22044 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=286 bmp_age=858 dht_age=2033 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=22
+CLOCK ms=22046 us=22046922 wraps=22046 clamp=114 stack=624 heap=0 busy_pm=303 tx_err=0
+LIVE ms=23044 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=286 bmp_age=858 dht_age=533 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=23
+CLOCK ms=23046 us=23045964 wraps=23045 clamp=119 stack=624 heap=0 busy_pm=303 tx_err=0
+ACK tasks lf_us=23496440 reply_us=861
+TASK name=Output us=212913 switches=185 free_words=156 reserve_words=256 priority=1 q_peak=3 rtc_n=249 rtc_max_us=80531 window_us=23499490
+TASK name=BMP us=3602138 switches=266 free_words=71 reserve_words=160 priority=2 q_peak=1 rtc_n=15639 rtc_max_us=4111 window_us=23515301
+TASK name=Control us=2919252 switches=1071 free_words=75 reserve_words=192 priority=3 q_peak=2 rtc_n=1070 rtc_max_us=8900 window_us=23531311
+TASK name=NTC us=276211 switches=105 free_words=82 reserve_words=160 priority=4 q_peak=1 rtc_n=855 rtc_max_us=1240 window_us=23546856
+TASK name=DHT us=11943 switches=28 free_words=59 reserve_words=128 priority=5 q_peak=1 rtc_n=27 rtc_max_us=289 window_us=23561504
+TASK name=IDLE us=16388731 switches=890 free_words=59 reserve_words=80 priority=0 window_us=23575742
+MEM stack=624 reserve=1024 heap=0 rx=64 QSTAT poolMin=10 ORE=0 rxDrop=0 poolDrop=0 journal=1352 export=640 defer_min=5 defer_capacity=5
+OS tick_hz=1000 ticks=23603 tick_us=1073106 tick_max_us=276 heap=0 stack_check=2
+LIVE ms=24044 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=286 bmp_age=858 dht_age=1533 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=24
+CLOCK ms=24046 us=24045968 wraps=24045 clamp=123 stack=624 heap=0 busy_pm=304 tx_err=0
+LIVE ms=25050 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=292 bmp_age=864 dht_age=2539 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=25
+CLOCK ms=25052 us=25052367 wraps=25052 clamp=129 stack=624 heap=0 busy_pm=304 tx_err=0
+LIVE ms=26044 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=286 bmp_age=851 dht_age=1033 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=26
+CLOCK ms=26046 us=26045986 wraps=26045 clamp=131 stack=624 heap=0 busy_pm=304 tx_err=0
+LIVE ms=27044 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=286 bmp_age=858 dht_age=2033 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=27
+CLOCK ms=27046 us=27046064 wraps=27046 clamp=137 stack=624 heap=0 busy_pm=303 tx_err=0
+LIVE ms=28044 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=286 bmp_age=858 dht_age=533 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=28
+CLOCK ms=28046 us=28045966 wraps=28045 clamp=142 stack=624 heap=0 busy_pm=303 tx_err=0
+LIVE ms=29044 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=286 bmp_age=858 dht_age=1533 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=29
+CLOCK ms=29046 us=29045987 wraps=29045 clamp=148 stack=624 heap=0 busy_pm=303 tx_err=0
+LIVE ms=30050 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=292 bmp_age=864 dht_age=2539 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=30
+CLOCK ms=30052 us=30052387 wraps=30052 clamp=155 stack=624 heap=0 busy_pm=303 tx_err=0
+LIVE ms=31044 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=286 bmp_age=851 dht_age=1033 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=31
+CLOCK ms=31046 us=31045990 wraps=31045 clamp=163 stack=624 heap=0 busy_pm=303 tx_err=0
+LIVE ms=32044 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=286 bmp_age=858 dht_age=2033 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=32
+CLOCK ms=32046 us=32045992 wraps=32045 clamp=165 stack=624 heap=0 busy_pm=303 tx_err=0
+LIVE ms=33044 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=286 bmp_age=858 dht_age=533 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=33
+CLOCK ms=33046 us=33045971 wraps=33045 clamp=171 stack=624 heap=0 busy_pm=303 tx_err=0
+LIVE ms=34044 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=286 bmp_age=858 dht_age=1533 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=34
+CLOCK ms=34046 us=34045987 wraps=34045 clamp=176 stack=624 heap=0 busy_pm=303 tx_err=0
+LIVE ms=35050 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=292 bmp_age=864 dht_age=2539 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=35
+CLOCK ms=35052 us=35052360 wraps=35052 clamp=181 stack=624 heap=0 busy_pm=303 tx_err=0

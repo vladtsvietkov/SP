@@ -1,0 +1,433 @@
+{
+  "method": "Product App/Platform of the nominal build. Physical lines follow Lab4, including conditional diagnostic blocks inside linked product source files. Code lines remove comments and blank lines. External drivers, Devices, middleware, generated Core, alternate runtimes and standalone experiments excluded. Shared count is audited named mutable application/adapter objects with multi-context runtime access; arrays and structures count once, including disjoint elements. Distinct declarations of the same name count separately. Excludes read-only-after-start handles, hardware registers, kernel-owned queues/stacks/TCBs and library memory. Receive buffer of SPI is populated and consumed solely by IRQ. Fatal diagnostic buffers counted separately where compiled. States count coordinating product modes / AO handlers including superstates. Four risk modes in the two polling/task versions reach the other three modes under the thresholds or validity change. QP counts distinct external handler-target pairs; no initial or internal edges. Common subordinate journal/CLI protocols are listed separately. Periodic extension is a design exercise counting logical edits, not changed lines.",
+  "qp_states": {
+    "ntc": "idle sampling",
+    "dht": "idle starting capturing",
+    "bmp": "sensor idle transfer converting fault",
+    "controller": "monitoring healthy dry approach risk degraded",
+    "output": "active ready sending"
+  },
+  "qp_edges": {
+    "ntc": [
+      "idle>sampling",
+      "sampling>idle"
+    ],
+    "dht": [
+      "idle>starting",
+      "starting>capturing",
+      "capturing>idle"
+    ],
+    "bmp": [
+      "idle>transfer",
+      "transfer>idle",
+      "transfer>converting",
+      "transfer>fault",
+      "converting>transfer",
+      "fault>transfer",
+      "sensor>idle"
+    ],
+    "controller": [
+      "monitoring>dry",
+      "monitoring>approach",
+      "monitoring>risk",
+      "monitoring>degraded"
+    ],
+    "output": [
+      "ready>sending",
+      "sending>ready"
+    ]
+  },
+  "common_submachines": {
+    "journal": [
+      "scan>idle",
+      "idle>write",
+      "write>verify",
+      "write>idle (error)",
+      "verify>idle (success/error)"
+    ],
+    "line_parser": [
+      "collect>discard",
+      "discard>collect"
+    ],
+    "export": [
+      "idle>stream",
+      "stream>idle"
+    ],
+    "hysteresis": [
+      "holding>timing",
+      "timing>holding or finish"
+    ]
+  },
+  "versions": {
+    "lab3": {
+      "source": "baselines/lab3/source.tar.gz",
+      "archive_sha256": "dd15d4afa183f1d4388d0b3f872b0cac89a3666ae4fc06af6a8ad34934f98854",
+      "elf_sha256": "c13bbdf7ec8b076911101e758b7ba38167c3c1c3a2c8b9c6ca5dec5ca7b86dab",
+      "files": {
+        "firmware/App/dew.c": {
+          "sha256": "b9da618cfb9c4370d102563a9f94a8ffbd95488d190df7370578d0142f36d3ff",
+          "physical": 16,
+          "nonblank_noncomment": 15
+        },
+        "firmware/App/dew.h": {
+          "sha256": "7493b4ad88df345d9549c572bf718b08a30f30259754da923a4ab66f0c2e7a0a",
+          "physical": 8,
+          "nonblank_noncomment": 7
+        },
+        "firmware/App/episode.c": {
+          "sha256": "a8910b4102a9cc54be14f4bcb02dc9496b8f38f09a93b4b52ce10685e01df583",
+          "physical": 44,
+          "nonblank_noncomment": 42
+        },
+        "firmware/App/episode.h": {
+          "sha256": "15ef59e57dc807aba4ad824df16bfbcfa0d049193c95c7eae8f82ea590129a78",
+          "physical": 19,
+          "nonblank_noncomment": 18
+        },
+        "firmware/App/journal.c": {
+          "sha256": "8652c8ab1ba7bda5965ba75b2891cecf56e6d3e3a880f426a7e21a3fae5305ae",
+          "physical": 131,
+          "nonblank_noncomment": 120
+        },
+        "firmware/App/journal.h": {
+          "sha256": "d66822363be060d4836cd7e57cb52558b063b994bb51b95cc8deee53bac19c88",
+          "physical": 22,
+          "nonblank_noncomment": 21
+        },
+        "firmware/Platform/board.c": {
+          "sha256": "48961be8041c6a0481a619825905d5bacca607a786fc9f186005e9e7c7122f3a",
+          "physical": 41,
+          "nonblank_noncomment": 40
+        },
+        "firmware/Platform/board.h": {
+          "sha256": "89d89fbcc4c949fd930cd679fe10e53e582f5c29b9554e71768b66b389a63e31",
+          "physical": 10,
+          "nonblank_noncomment": 9
+        },
+        "firmware/Platform/gpio_i2c.c": {
+          "sha256": "93d85164cedb6528e12efaec2bfd0aa39d9f486d682b941a79fdd40b67fcd0d6",
+          "physical": 51,
+          "nonblank_noncomment": 50
+        },
+        "firmware/Platform/gpio_i2c.h": {
+          "sha256": "bf7db02c665211ecbe27df44d104cb78046bff3d017562a6f5c2c2757a9e95aa",
+          "physical": 4,
+          "nonblank_noncomment": 4
+        },
+        "firmware/Platform/runtime.c": {
+          "sha256": "36b9047b6423a1754527727e08a650f11dbe59686ad5def0590b5670216f2ba4",
+          "physical": 471,
+          "nonblank_noncomment": 439
+        },
+        "firmware/Platform/runtime.h": {
+          "sha256": "0e31567ada5feb2377cba6facbb18eaa29052020c1a6969f849c012ac457fa89",
+          "physical": 6,
+          "nonblank_noncomment": 6
+        },
+        "firmware/Platform/sampling.c": {
+          "sha256": "5b6db5edcaabc65d76bb434772fda046674304cf409596c15c440289294ea319",
+          "physical": 94,
+          "nonblank_noncomment": 82
+        },
+        "firmware/Platform/sampling.h": {
+          "sha256": "c534729a0f04813896d5f30431ff800479d31df695e09ca36cc10701c1b7d65b",
+          "physical": 11,
+          "nonblank_noncomment": 11
+        }
+      },
+      "physical_lines": 928,
+      "code_lines": 864,
+      "coordination_states": 4,
+      "coordination_transitions": 12,
+      "shared_objects": {
+        "RX IRQ / loop": "rx_overrun rx_dropped rx_in rx_out rx_bytes rx_lf",
+        "clock IRQ / loop": "clock_last clock_clamps"
+      },
+      "shared_count": 8,
+      "mutexes": 0,
+      "other_semaphores": 0,
+      "periodic_extension_sites": [
+        "Platform/runtime.c: file-scope next deadline and period",
+        "Platform/runtime.c: action body",
+        "runtime_step: release check, advance deadline, call action"
+      ]
+    },
+    "lab4": {
+      "source": "baselines/lab4/source.tar.gz",
+      "archive_sha256": "6002d9dee9f79ff9677fc377672382e7e2ec103e89cec130c81b00b987769987",
+      "elf_sha256": "4cac6368e8e87c76dd10c27d46ba0472ba570a47e11ad01fe54a34218bf65daa",
+      "files": {
+        "firmware/App/dew.c": {
+          "sha256": "b9da618cfb9c4370d102563a9f94a8ffbd95488d190df7370578d0142f36d3ff",
+          "physical": 16,
+          "nonblank_noncomment": 15
+        },
+        "firmware/App/dew.h": {
+          "sha256": "7493b4ad88df345d9549c572bf718b08a30f30259754da923a4ab66f0c2e7a0a",
+          "physical": 8,
+          "nonblank_noncomment": 7
+        },
+        "firmware/App/episode.c": {
+          "sha256": "a8910b4102a9cc54be14f4bcb02dc9496b8f38f09a93b4b52ce10685e01df583",
+          "physical": 44,
+          "nonblank_noncomment": 42
+        },
+        "firmware/App/episode.h": {
+          "sha256": "15ef59e57dc807aba4ad824df16bfbcfa0d049193c95c7eae8f82ea590129a78",
+          "physical": 19,
+          "nonblank_noncomment": 18
+        },
+        "firmware/App/journal.c": {
+          "sha256": "8652c8ab1ba7bda5965ba75b2891cecf56e6d3e3a880f426a7e21a3fae5305ae",
+          "physical": 131,
+          "nonblank_noncomment": 120
+        },
+        "firmware/App/journal.h": {
+          "sha256": "d66822363be060d4836cd7e57cb52558b063b994bb51b95cc8deee53bac19c88",
+          "physical": 22,
+          "nonblank_noncomment": 21
+        },
+        "firmware/Platform/FreeRTOSConfig.h": {
+          "sha256": "f6f04b1be6b62ee70ceeeb5ab9f5301a6326cb481f8c8b63aab91158e0012f58",
+          "physical": 60,
+          "nonblank_noncomment": 60
+        },
+        "firmware/Platform/board.c": {
+          "sha256": "afdd0bf1aec1440feef7b208d7badec918a50ac0620546dcdffd3ad92c79d8f7",
+          "physical": 44,
+          "nonblank_noncomment": 43
+        },
+        "firmware/Platform/board.h": {
+          "sha256": "89d89fbcc4c949fd930cd679fe10e53e582f5c29b9554e71768b66b389a63e31",
+          "physical": 10,
+          "nonblank_noncomment": 9
+        },
+        "firmware/Platform/gpio_i2c.c": {
+          "sha256": "93d85164cedb6528e12efaec2bfd0aa39d9f486d682b941a79fdd40b67fcd0d6",
+          "physical": 51,
+          "nonblank_noncomment": 50
+        },
+        "firmware/Platform/gpio_i2c.h": {
+          "sha256": "bf7db02c665211ecbe27df44d104cb78046bff3d017562a6f5c2c2757a9e95aa",
+          "physical": 4,
+          "nonblank_noncomment": 4
+        },
+        "firmware/Platform/os_clock.c": {
+          "sha256": "68e6a0396a0fb71f3195b43a8008bddc6803cf9e215f9a4c0b1e69c4fa52f1b6",
+          "physical": 73,
+          "nonblank_noncomment": 64
+        },
+        "firmware/Platform/os_clock.h": {
+          "sha256": "ef0499a70e9c7ebc6f1f6a566c6ce666e2738c387bd0d9927fcee889317a9838",
+          "physical": 9,
+          "nonblank_noncomment": 9
+        },
+        "firmware/Platform/runtime.c": {
+          "sha256": "de9b364ca484b493f7d35e137a8116cb1726473dc09fd94c2b0c42ea2eabfcfe",
+          "physical": 641,
+          "nonblank_noncomment": 598
+        },
+        "firmware/Platform/runtime.h": {
+          "sha256": "0e31567ada5feb2377cba6facbb18eaa29052020c1a6969f849c012ac457fa89",
+          "physical": 6,
+          "nonblank_noncomment": 6
+        },
+        "firmware/Platform/sampling.c": {
+          "sha256": "b0016cb8d86331c9786b0bff6e0a986b154b6d981ed47787dd8a3f293bda55c2",
+          "physical": 128,
+          "nonblank_noncomment": 113
+        },
+        "firmware/Platform/sampling.h": {
+          "sha256": "72a29dd244097054c334ed3dbae97bd2da254881fca76fa1c46b465906441c40",
+          "physical": 12,
+          "nonblank_noncomment": 12
+        }
+      },
+      "physical_lines": 1278,
+      "code_lines": 1191,
+      "coordination_states": 4,
+      "coordination_transitions": 12,
+      "shared_objects": {
+        "RX IRQ / app": "rx_overrun rx_dropped rx_in rx_out rx_bytes rx_lf",
+        "TX IRQ / app / DHT": "tx_bytes tx_in tx_out",
+        "DHT IRQ / DHT task": "dht_frame dht_highs dht_rising dht_active dht_lost",
+        "BMP / app": "want_nack",
+        "SD / app": "disk spent",
+        "sensor tasks / app": "sample_lost",
+        "scheduler / app": "cpu_us switches",
+        "clock / reporting": "last_us dw_clock_clamps dw_tick_count dw_tick_total_us dw_tick_max_us"
+      },
+      "shared_count": 25,
+      "mutexes": 1,
+      "other_semaphores": 0,
+      "periodic_extension_sites": [
+        "Platform/runtime.c: static stack and TCB",
+        "Platform/runtime.c: task entry, delay-until period and action",
+        "runtime_start: create static task at its priority",
+        "trace and reporting: register task and retain separate IDLE accounting"
+      ]
+    },
+    "lab5": {
+      "source": "builds/full-v37-staged-sd-nominal/source.tar.gz",
+      "archive_sha256": "bfd993157bdfe0f8f36eac6b9167dab2e4cf8a4ffe4a3f3d3b7ef85202787d4a",
+      "elf_sha256": "ae996a97ba3886e4e8f5c5ea5f3c429b7c6a94e0838c377a257f8446c31baa7a",
+      "files": {
+        "firmware/App/ao_bmp.c": {
+          "sha256": "0c78ddb633987d347088e98c39b24018b401bd14dc1ed1f8ed2faf03a6e06e6f",
+          "physical": 155,
+          "nonblank_noncomment": 155
+        },
+        "firmware/App/ao_controller.c": {
+          "sha256": "9f7f5ee49c744ed3b72d16dba560dcc0295fb77e7f39eaeba6790d25945cc1d8",
+          "physical": 137,
+          "nonblank_noncomment": 137
+        },
+        "firmware/App/ao_dht.c": {
+          "sha256": "37347d84989374dafb42259d33445de78138623203dbe25ddb82a5466f3cfd78",
+          "physical": 64,
+          "nonblank_noncomment": 64
+        },
+        "firmware/App/ao_ntc.c": {
+          "sha256": "45f014f49b58dd8038f636bd71f6d6eebdabe84c55c359b2c631e6d2c08802ed",
+          "physical": 68,
+          "nonblank_noncomment": 68
+        },
+        "firmware/App/ao_output.c": {
+          "sha256": "c62882c8192a8cbf7b077bcde878663297f5f5f2b1cdd444f6de7f4a498ad677",
+          "physical": 308,
+          "nonblank_noncomment": 303
+        },
+        "firmware/App/dew.c": {
+          "sha256": "b9da618cfb9c4370d102563a9f94a8ffbd95488d190df7370578d0142f36d3ff",
+          "physical": 16,
+          "nonblank_noncomment": 15
+        },
+        "firmware/App/dew.h": {
+          "sha256": "7493b4ad88df345d9549c572bf718b08a30f30259754da923a4ab66f0c2e7a0a",
+          "physical": 8,
+          "nonblank_noncomment": 7
+        },
+        "firmware/App/dw_events.h": {
+          "sha256": "4c5941b448f2a3619390ed704d3978255867f7a512b8650a9b1372cdd40c86d0",
+          "physical": 78,
+          "nonblank_noncomment": 78
+        },
+        "firmware/App/episode.c": {
+          "sha256": "a8910b4102a9cc54be14f4bcb02dc9496b8f38f09a93b4b52ce10685e01df583",
+          "physical": 44,
+          "nonblank_noncomment": 42
+        },
+        "firmware/App/episode.h": {
+          "sha256": "15ef59e57dc807aba4ad824df16bfbcfa0d049193c95c7eae8f82ea590129a78",
+          "physical": 19,
+          "nonblank_noncomment": 18
+        },
+        "firmware/App/fixed_math.c": {
+          "sha256": "99d3082c343f52ae8a57b5a5e9b0905bfdf589d37f4e2cdc8430c6eb4421dd50",
+          "physical": 46,
+          "nonblank_noncomment": 43
+        },
+        "firmware/App/fixed_math.h": {
+          "sha256": "c7308f00a2371a505629dc902fb368ec2bd7321a8a5e777b3567d97d127d5b5b",
+          "physical": 8,
+          "nonblank_noncomment": 8
+        },
+        "firmware/App/journal.c": {
+          "sha256": "ee167d2730b418dab25109943a9da7846e8508d5d4ccc70a2f345f1027d0dd6b",
+          "physical": 146,
+          "nonblank_noncomment": 133
+        },
+        "firmware/App/journal.h": {
+          "sha256": "c257e1e7599e51d4c54ec53752a67edf1874cf11ec0fa49a8976cfd3e442f3e1",
+          "physical": 24,
+          "nonblank_noncomment": 23
+        },
+        "firmware/App/qp_config.h": {
+          "sha256": "ea5524ffec1a5dd503e7ef25d6f34ce6c5051f3c1257631aae8a00143ca6843b",
+          "physical": 9,
+          "nonblank_noncomment": 9
+        },
+        "firmware/Platform/FreeRTOSConfig.h": {
+          "sha256": "d923c304074a119ba46e1d17674536d7ba84047b240ed7b9face7013423c225d",
+          "physical": 64,
+          "nonblank_noncomment": 64
+        },
+        "firmware/Platform/board.c": {
+          "sha256": "21f36dce9d46b442a6241b7d0d5849ed99161ee713499286bddfc4d53f80dc2a",
+          "physical": 40,
+          "nonblank_noncomment": 33
+        },
+        "firmware/Platform/board.h": {
+          "sha256": "0095c05ee06ce0e568e253ac2be334d89a6b4bf2e222eea296ed222dd4d1299a",
+          "physical": 9,
+          "nonblank_noncomment": 8
+        },
+        "firmware/Platform/math_errno.c": {
+          "sha256": "7d9a2390f02e9968005120a0a2af006ff97822f6e730e1b06143d5e621a5077f",
+          "physical": 9,
+          "nonblank_noncomment": 5
+        },
+        "firmware/Platform/os_clock.c": {
+          "sha256": "68e6a0396a0fb71f3195b43a8008bddc6803cf9e215f9a4c0b1e69c4fa52f1b6",
+          "physical": 73,
+          "nonblank_noncomment": 64
+        },
+        "firmware/Platform/os_clock.h": {
+          "sha256": "ef0499a70e9c7ebc6f1f6a566c6ce666e2738c387bd0d9927fcee889317a9838",
+          "physical": 9,
+          "nonblank_noncomment": 9
+        },
+        "firmware/Platform/qp_bsp.c": {
+          "sha256": "1816bfa5743b4e205c1082d4db9dbdf8390860f4d04ea7e629213c8042c46d7a",
+          "physical": 341,
+          "nonblank_noncomment": 334
+        },
+        "firmware/Platform/qp_dht.c": {
+          "sha256": "a2f517476b16860a3525b3a649001cb6ad8b70d5a7dcc19684eb2b6f70631ea2",
+          "physical": 56,
+          "nonblank_noncomment": 52
+        },
+        "firmware/Platform/qp_i2c.c": {
+          "sha256": "3502c510527d3fb7afe8a3b8e13369311deb3497c79cff84271c7683d12e6145",
+          "physical": 43,
+          "nonblank_noncomment": 40
+        },
+        "firmware/Platform/qp_spi.c": {
+          "sha256": "49518c1787ce1255cd139b855c4df8b608310fe4eba26e7208697b61b63c7421",
+          "physical": 67,
+          "nonblank_noncomment": 65
+        },
+        "firmware/Platform/runtime.h": {
+          "sha256": "0e31567ada5feb2377cba6facbb18eaa29052020c1a6969f849c012ac457fa89",
+          "physical": 6,
+          "nonblank_noncomment": 6
+        }
+      },
+      "physical_lines": 1847,
+      "code_lines": 1783,
+      "coordination_states": 19,
+      "coordination_transitions": 18,
+      "shared_objects": {
+        "TX IRQ / Output": "tx tx_in tx_out",
+        "ISR / Output counters": "ore rx_drop pool_drop",
+        "DHT / EXTI / TIM14": "frame highs rising active lost",
+        "SPI / Output": "transmit current_ticket length sent received active dw_spi_early_rx",
+        "trace / report": "cpu_us switches switched_at queue_peak rtc_at rtc_n rtc_max",
+        "clock / reporting": "last_us dw_clock_clamps dw_tick_count dw_tick_total_us dw_tick_max_us",
+        "fatal instrumentation, multiple calling contexts": "post_failure pool_invalid"
+      },
+      "shared_count": 32,
+      "mutexes": 0,
+      "other_semaphores": 0,
+      "periodic_extension_sites": [
+        "App: define a distinct periodic signal",
+        "App: AO storage, handler, ctor and QTimeEvt",
+        "Platform/qp_bsp.c: stack and queue storage",
+        "runtime_start: construct and start with a distinct priority",
+        "trace and reporting: extend AO registry, counters and stack reporting for sixth AO",
+        "firmware/Makefile: include the new AO translation unit",
+        "Platform/FreeRTOSConfig.h: extend nominal max priority to fit a sixth uniquely prioritised AO"
+      ]
+    }
+  }
+}

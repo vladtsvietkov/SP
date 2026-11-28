@@ -1,0 +1,30 @@
+{
+  "stand": "v37-task-trace-r2",
+  "elf": "ae996a97ba3886e4e8f5c5ea5f3c429b7c6a94e0838c377a257f8446c31baa7a",
+  "vcd": "9d062cadb9c452f019ca62961b8a5c3451010e53f3ca7dd44f6ae63d6bec8f71",
+  "duration_ms": 22650.0557,
+  "switch_in_ns": [
+    [
+      7009667875,
+      2
+    ],
+    [
+      7010736850,
+      3
+    ],
+    [
+      7013761250,
+      2
+    ]
+  ],
+  "controller_evaluation_ns": [
+    7009760525,
+    7015885575
+  ],
+  "ntc_adc_ns": [
+    7010840025,
+    7013293300
+  ],
+  "channel_semantics": "Bits PA8..10 rise on the same VCD timestamp for a switch-in. OR positive bits at that timestamp. Index 0 does not assert any bit. PA4 is exclusive to Controller.evaluate. PA1 is the ADC acquisition window. IRQ time is included between edges.",
+  "verdict": "Controller evaluated with PA4 high, NTC priority 4 ran inside the Controller priority 3 window, and Controller resumed before PA4 fell."
+}

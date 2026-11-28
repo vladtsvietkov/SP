@@ -1,0 +1,27 @@
+{
+  "scenario": "Post-SD nominal commands, NTC ADC at 0 V for 3 seconds, valid-input recovery",
+  "board": "Nucleo-C031C6/48MHz",
+  "capture": {
+    "D0": "closed-write",
+    "D1": "SD-CS",
+    "D2": "UART-RX",
+    "D3": "NTC fault injection active",
+    "D4": "ADC marker",
+    "D5": "LED",
+    "D6": "evaluation",
+    "D7": "UART-TX"
+  },
+  "duration_ms": 36000,
+  "initial_image_zero": true,
+  "elf_sha256": "ae996a97ba3886e4e8f5c5ea5f3c429b7c6a94e0838c377a257f8446c31baa7a",
+  "input_files": {
+    "diagram.json": "docs/metrics/lab5/stands/v37-nominal-sd-short/diagram.json",
+    "dew-stimulus.chip.json": "docs/metrics/lab5/stands/v37-nominal-sd-short/dew-stimulus.chip.json",
+    "dew-stimulus.chip.wasm": "docs/metrics/lab5/stands/v37-nominal-sd-short/dew-stimulus.chip.wasm",
+    "journal.initial.img": "docs/metrics/lab5/stands/v37-nominal-sd-short/journal.initial.img.gz",
+    "journal.img": "docs/metrics/lab5/stands/v37-nominal-sd-short/journal.img.gz",
+    "raw-uart.log": "docs/metrics/lab5/stands/v37-nominal-sd-short/raw-uart.log",
+    "native-uart.log": "docs/metrics/lab5/stands/v37-nominal-sd-short/native-uart.log",
+    "raw.vcd": "docs/captures/lab5/v37-nominal-sd-short.vcd.gz"
+  }
+}

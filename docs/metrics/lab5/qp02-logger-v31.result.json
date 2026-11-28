@@ -1,0 +1,278 @@
+{
+  "experiment": "QP-02 Logger comparison",
+  "status": "verified",
+  "level": "Wokwi 4.1.0 simulator",
+  "validated_utc": "2026-11-26T00:37:24.951593+00:00",
+  "build_id": "lab5-5b18bc7c3cbf66bc",
+  "build": "builds/full-v31-qp02-logger-scan-isolated/result.json",
+  "board": "Nucleo-C031C6, 48 MHz, FreeRTOS tick 1000 Hz, USART2 115200 8N1",
+  "method": {
+    "common_inputs": {
+      "firmware.elf": "e0ba50e2f5a527dd6437ece7342ddff91c6906b59b2c08e94728f9d78318157b",
+      "firmware.hex": "dc1c8572970f39332770f8ea9c234e32497ce9d3ec9added1254b3fd1552539e",
+      "wokwi.toml": "518b211b875cfcdb17dbd707cd11e574427e24819e8e1c70d86e669633f1f7fb",
+      "dew-stimulus.chip.json": "3b31557f55e845c303fca35593a551a88e66f4538e30694ee70e40db0738bf1f",
+      "dew-stimulus.chip.wasm": "2b87019a60e455c0b52f1fa9abb2ee4ce737c6580acbfacbcf948b85351a1c18",
+      "journal.initial.img": "bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8"
+    },
+    "diagram_difference": "only stimulus mode",
+    "measurements": "VCD high interval on D6, D2 stop-bit center to D7 first start bit, firmware STORE to successful readback and SD log in MCU microseconds",
+    "hold": "45 ms configured in both modes after actual CMD24 data acceptance; modeled wait",
+    "n": {
+      "runs_per_mode": 1,
+      "uart_requests_per_mode": 3,
+      "committed_records_per_mode": 1
+    },
+    "initial_media": "4 MiB zero-filled, empty diagnostic index after SPI card initialization; startup scan and open-record checkpoints excluded",
+    "paired_window": "identical inputs through the paired measurement and export; STOP timestamps differ after that window",
+    "scope": "Response of Output AO to limits during SD hold. Separate ALARM arrival during hold and 5 ms bus wait/Sensor are not measured."
+  },
+  "event_driven": {
+    "mode": 1,
+    "end_vcd_ms": 36050.12125,
+    "hold_ms": 44.913975,
+    "hold_vcd_ms": [
+      14229.69145,
+      14274.605425
+    ],
+    "write_vcd_ms": [
+      14129.193675,
+      14295.2277
+    ],
+    "hold_output_queue_peak": 1,
+    "log_to_done_mcu_us": 319309,
+    "adc_edges_during_hold": 2,
+    "stimulus_cold_vcd_ms": [
+      7000.0,
+      9000.0
+    ],
+    "risk_state": [
+      "STATE ms=7048 state=3 valid=7 surface=1398 dew=1575 margin=-177 w=1116 pressure=101327 ntc_age=40 bmp_age=863 dht_age=2037 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0"
+    ],
+    "probes": [
+      {
+        "rx_lf_from_hold_us": 5603.340277778626,
+        "tx_start_from_hold_us": 9259.725,
+        "reply_latency_us": 3656.3847222213744,
+        "tx_during_hold": true,
+        "reply": "LIMITS approach=200 dry=300 risk=0 clear=100 hold_ms=5000 lf_us=14230249 reply_us=3946"
+      },
+      {
+        "rx_lf_from_hold_us": 15603.340277778625,
+        "tx_start_from_hold_us": 17305.85,
+        "reply_latency_us": 1702.5097222213744,
+        "tx_during_hold": true,
+        "reply": "LIMITS approach=200 dry=300 risk=0 clear=100 hold_ms=5000 lf_us=14240024 reply_us=2052"
+      },
+      {
+        "rx_lf_from_hold_us": 25603.340277778625,
+        "tx_start_from_hold_us": 26992.1,
+        "reply_latency_us": 1388.7597222213744,
+        "tx_during_hold": true,
+        "reply": "LIMITS approach=200 dry=300 risk=0 clear=100 hold_ms=5000 lf_us=14250944 reply_us=970"
+      }
+    ],
+    "closed_record": {
+      "sector": 2049,
+      "sequence": 1,
+      "id": 1,
+      "start": 7011,
+      "duration": 7000,
+      "peak": 177,
+      "flags": 7,
+      "crc32": "e3397e55"
+    },
+    "export_records": [
+      {
+        "id": 1,
+        "start": 7011,
+        "duration": 7000,
+        "peak": 177,
+        "flags": 7
+      }
+    ],
+    "card": "CARD ms=1522 ok=1 id=0 flags=0 sequence=0 sector=2048 us=1522807 error=0 empty_seed=1",
+    "uart_corresponding_lines": 92,
+    "vcd_sha256": "cbb444da9c51abe74794f170b863f231b24ca927aa7f73c7ba04d8f0a720a452",
+    "elf_sha256": "e0ba50e2f5a527dd6437ece7342ddff91c6906b59b2c08e94728f9d78318157b",
+    "journal_sha256": "d4509c4b73ac104ef411a4098ff8d05000552dad22f412f3abcd3bad0a3ec569",
+    "last_live_MCU_ms": 35050,
+    "mutated_SD_sectors": [
+      2049
+    ],
+    "qstat": {
+      "stack": 624,
+      "reserve": 1024,
+      "heap": 0,
+      "rx": 64,
+      "poolMin": 10,
+      "ORE": 0,
+      "rxDrop": 0,
+      "poolDrop": 0,
+      "journal": 1352,
+      "export": 640,
+      "defer_min": 5,
+      "defer_capacity": 5
+    },
+    "output_task": {
+      "us": 212913,
+      "switches": 185,
+      "free_words": 156,
+      "reserve_words": 256,
+      "priority": 1,
+      "q_peak": 3,
+      "rtc_n": 249,
+      "rtc_max_us": 80531,
+      "window_us": 23499490
+    },
+    "stand": "stands/v31-qp02-logger-event"
+  },
+  "blocking": {
+    "mode": 2,
+    "end_vcd_ms": 26275.13715,
+    "hold_ms": 44.768725,
+    "hold_vcd_ms": [
+      14229.69145,
+      14274.460175
+    ],
+    "write_vcd_ms": [
+      14129.193675,
+      14300.27915
+    ],
+    "hold_output_queue_peak": 3,
+    "log_to_done_mcu_us": 324215,
+    "adc_edges_during_hold": 2,
+    "stimulus_cold_vcd_ms": [
+      7000.0,
+      9000.0
+    ],
+    "risk_state": [
+      "STATE ms=7048 state=3 valid=7 surface=1398 dew=1575 margin=-177 w=1116 pressure=101327 ntc_age=40 bmp_age=863 dht_age=2037 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0"
+    ],
+    "probes": [
+      {
+        "rx_lf_from_hold_us": 5603.340277778626,
+        "tx_start_from_hold_us": 46235.95,
+        "reply_latency_us": 40632.60972222137,
+        "tx_during_hold": false,
+        "reply": "LIMITS approach=200 dry=300 risk=0 clear=100 hold_ms=5000 lf_us=14230263 reply_us=40857"
+      },
+      {
+        "rx_lf_from_hold_us": 15603.340277778625,
+        "tx_start_from_hold_us": 54735.1,
+        "reply_latency_us": 39131.75972222137,
+        "tx_during_hold": false,
+        "reply": "LIMITS approach=200 dry=300 risk=0 clear=100 hold_ms=5000 lf_us=14240254 reply_us=32224"
+      },
+      {
+        "rx_lf_from_hold_us": 25603.340277778625,
+        "tx_start_from_hold_us": 63094.175,
+        "reply_latency_us": 37490.83472222138,
+        "tx_during_hold": false,
+        "reply": "LIMITS approach=200 dry=300 risk=0 clear=100 hold_ms=5000 lf_us=14250254 reply_us=23599"
+      }
+    ],
+    "closed_record": {
+      "sector": 2049,
+      "sequence": 1,
+      "id": 1,
+      "start": 7011,
+      "duration": 7000,
+      "peak": 177,
+      "flags": 7,
+      "crc32": "e3397e55"
+    },
+    "export_records": [
+      {
+        "id": 1,
+        "start": 7011,
+        "duration": 7000,
+        "peak": 177,
+        "flags": 7
+      }
+    ],
+    "card": "CARD ms=1522 ok=1 id=0 flags=0 sequence=0 sector=2048 us=1522807 error=0 empty_seed=1",
+    "uart_corresponding_lines": 93,
+    "vcd_sha256": "4cc9c7ff05f8393c8b5ad2b96ebc18c9acca9e87a69b9340e0005e127799d070",
+    "elf_sha256": "e0ba50e2f5a527dd6437ece7342ddff91c6906b59b2c08e94728f9d78318157b",
+    "journal_sha256": "d4509c4b73ac104ef411a4098ff8d05000552dad22f412f3abcd3bad0a3ec569",
+    "last_live_MCU_ms": 26044,
+    "mutated_SD_sectors": [
+      2049
+    ],
+    "qstat": {
+      "stack": 624,
+      "reserve": 1024,
+      "heap": 0,
+      "rx": 64,
+      "poolMin": 8,
+      "ORE": 0,
+      "rxDrop": 0,
+      "poolDrop": 0,
+      "journal": 1352,
+      "export": 640,
+      "defer_min": 5,
+      "defer_capacity": 5
+    },
+    "output_task": {
+      "us": 215205,
+      "switches": 212,
+      "free_words": 154,
+      "reserve_words": 256,
+      "priority": 1,
+      "q_peak": 4,
+      "rtc_n": 247,
+      "rtc_max_us": 80531,
+      "window_us": 23499486
+    },
+    "stand": "stands/v31-qp02-logger-block"
+  },
+  "artifact_sha256": {
+    "v31-qp02-logger-event": {
+      "inputs.json": "35264e711cf50ca07e8d0b03f7d5d6bfe163b067d39d8c2e7174b8230e5749f3",
+      "preflight.json": "56d607e7964844ed08991a4bb8dea605790715a8d11c78405e81e8754d878bee",
+      "diagram.json": "1ab3b5c52327b085882d8e30d2704c55500c0a934b38caeba3903109978ab96d",
+      "firmware.elf": "e0ba50e2f5a527dd6437ece7342ddff91c6906b59b2c08e94728f9d78318157b",
+      "firmware.hex": "dc1c8572970f39332770f8ea9c234e32497ce9d3ec9added1254b3fd1552539e",
+      "wokwi.toml": "518b211b875cfcdb17dbd707cd11e574427e24819e8e1c70d86e669633f1f7fb",
+      "dew-stimulus.chip.json": "3b31557f55e845c303fca35593a551a88e66f4538e30694ee70e40db0738bf1f",
+      "dew-stimulus.chip.wasm": "2b87019a60e455c0b52f1fa9abb2ee4ce737c6580acbfacbcf948b85351a1c18",
+      "journal.initial.img": "bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8",
+      "journal.img": "d4509c4b73ac104ef411a4098ff8d05000552dad22f412f3abcd3bad0a3ec569",
+      "raw-uart.log": "6c0bfbb6d019930cd349e6a563b10b985cc4f48e128a88571c4561c7b94f4e60",
+      "native-uart.log": "67fdbfc552fd03f1961c167c241b9cac26786c4d7f1d17c1aaa0c79cfa7237f4",
+      "raw.vcd": "cbb444da9c51abe74794f170b863f231b24ca927aa7f73c7ba04d8f0a720a452",
+      "probe.result.json": "2f5678c0e617e66b74adebe2d09cc1299f84ecd3a7a18f42a5b4a99009dff22c",
+      "vscode-control.events.jsonl": "caaccba29af1216355c78e96548bfa9ab7a56df7c1cc77a051b89a0f3ecebdad"
+    },
+    "v31-qp02-logger-block": {
+      "inputs.json": "c42797c745adbacbe622e70ff51a80ac0a3f8a703e13af247206854c3d6e1435",
+      "preflight.json": "970bd456f4f4bf68faad894c67b32302888ea7cadea62f69d60c15484a006fa8",
+      "diagram.json": "48c3de8cbdde50a882f3617c8247f920f5381629c41427e51eb58e99645892a7",
+      "firmware.elf": "e0ba50e2f5a527dd6437ece7342ddff91c6906b59b2c08e94728f9d78318157b",
+      "firmware.hex": "dc1c8572970f39332770f8ea9c234e32497ce9d3ec9added1254b3fd1552539e",
+      "wokwi.toml": "518b211b875cfcdb17dbd707cd11e574427e24819e8e1c70d86e669633f1f7fb",
+      "dew-stimulus.chip.json": "3b31557f55e845c303fca35593a551a88e66f4538e30694ee70e40db0738bf1f",
+      "dew-stimulus.chip.wasm": "2b87019a60e455c0b52f1fa9abb2ee4ce737c6580acbfacbcf948b85351a1c18",
+      "journal.initial.img": "bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8",
+      "journal.img": "d4509c4b73ac104ef411a4098ff8d05000552dad22f412f3abcd3bad0a3ec569",
+      "raw-uart.log": "9d55dfcb91c55ae6e2bb4f2bb547e3300e911792b329349e8d5fe7a9620fd323",
+      "native-uart.log": "9b29e6e2319d5b01aea10bb761a3f3b25bdb330bd2bbf1e18a8e02b27b5e2d38",
+      "raw.vcd": "4cc9c7ff05f8393c8b5ad2b96ebc18c9acca9e87a69b9340e0005e127799d070",
+      "probe.result.json": "0dca74a9dd8e4ea32f7a45c03d8c0be9eae8358d2655df2bfa84ce04216e982a",
+      "vscode-control.events.jsonl": "c238752d2392530e42d43f2ef84f8c0a04a43af1d8b57afc7896c0d81cfe9029"
+    }
+  },
+  "previous_failed_run": {
+    "stand": "stands/v30-qp02-logger-event",
+    "card_token_errors": 7,
+    "sd_changed": false,
+    "sha256": {
+      "raw.vcd": "71ddf475c68010b67941364124fc9e652e0c69120fcf185ff1ef458297b54992",
+      "raw-uart.log": "95aa6b52e5808e9ac852a12c3bdf1f1b67a2d36a7243a76c7b036ae716f0cf2d",
+      "native-uart.log": "2e93ab8e5b80261d0a3a69296b381c968496c0e38e0fb7554a61df69d579a67b",
+      "journal.initial.img": "bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8",
+      "journal.img": "bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8"
+    }
+  }
+}

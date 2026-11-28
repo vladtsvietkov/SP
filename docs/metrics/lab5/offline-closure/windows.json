@@ -1,0 +1,221 @@
+{
+  "method": "Complete PA1 pulses, absolute deviation of adjacent starts from 250 ms (Lab 3 interval-jitter estimator). PA1 falling edge to next PA4 falling edge, without causal event IDs. All timestamps VCD ns. Percentile nearest rank. CLOCK uses MCU ms and the latest available cumulative busy_pm; MSP maximum is only the observed lower bound. Different measurement paths for CPU in the three architectures.",
+  "runs": {
+    "S1": [
+      {
+        "stand": "lab3-product-S1",
+        "raw_sha256": "29a74070748cd758fbe443e306fc3fd9e7ecf714f462a5434122cc8b546a5d0d",
+        "elf": "c13bbdf7ec8b076911101e758b7ba38167c3c1c3a2c8b9c6ca5dec5ca7b86dab",
+        "seconds": 200,
+        "ntc_period_us": {
+          "n": 799,
+          "min": 217722.35,
+          "mean": 249928.6522841051,
+          "p99": 266467.4,
+          "max": 293206.175
+        },
+        "ntc_abs_period_error_us": {
+          "n": 799,
+          "min": 1.4500000000116415,
+          "mean": 5371.619806007514,
+          "p99": 21676.025000000023,
+          "max": 43206.17499999999
+        },
+        "adc_end_to_next_evaluation_end_us": {
+          "n": 800,
+          "min": 256.75,
+          "mean": 2766.9088125,
+          "p99": 2804.425,
+          "max": 2805.675
+        },
+        "adc_completions": 800,
+        "write_mark_us": {
+          "n": 0
+        },
+        "clock_rows": 199,
+        "msp_used_B": 464,
+        "last_busy_pm": 120
+      },
+      {
+        "stand": "lab4-product-S1",
+        "raw_sha256": "90e950edfbb4e91e7d98338584a1537687662cb266a27c26790e9bd7b3a1eec0",
+        "elf": "4cac6368e8e87c76dd10c27d46ba0472ba570a47e11ad01fe54a34218bf65daa",
+        "seconds": 200,
+        "ntc_period_us": {
+          "n": 799,
+          "min": 249971.35,
+          "mean": 249994.79227158948,
+          "p99": 250011.825,
+          "max": 250018.225
+        },
+        "ntc_abs_period_error_us": {
+          "n": 799,
+          "min": 2.5750000000116415,
+          "mean": 7.344524405513579,
+          "p99": 22.22500000000582,
+          "max": 28.64999999999418
+        },
+        "adc_end_to_next_evaluation_end_us": {
+          "n": 800,
+          "min": 462.225,
+          "mean": 3114.55565625,
+          "p99": 3304.85,
+          "max": 3306.45
+        },
+        "adc_completions": 800,
+        "write_mark_us": {
+          "n": 0
+        },
+        "clock_rows": 199,
+        "msp_used_B": 328,
+        "last_busy_pm": 109
+      },
+      {
+        "stand": "v37-product-S1",
+        "raw_sha256": "39e49acb8bed19ef6110ba17cf06e5bf0192e3a54bb2e69a2ffec6f32c759622",
+        "elf": "ae996a97ba3886e4e8f5c5ea5f3c429b7c6a94e0838c377a257f8446c31baa7a",
+        "seconds": 200,
+        "ntc_period_us": {
+          "n": 799,
+          "min": 249888.075,
+          "mean": 249994.64746558198,
+          "p99": 250081.05,
+          "max": 250223.45
+        },
+        "ntc_abs_period_error_us": {
+          "n": 799,
+          "min": 2.4500000000116415,
+          "mean": 42.09208385482214,
+          "p99": 91.47500000000582,
+          "max": 223.45000000001164
+        },
+        "adc_end_to_next_evaluation_end_us": {
+          "n": 800,
+          "min": 741.725,
+          "mean": 2500.788125,
+          "p99": 4016.6,
+          "max": 4018.35
+        },
+        "adc_completions": 800,
+        "write_mark_us": {
+          "n": 0
+        },
+        "clock_rows": 199,
+        "msp_used_B": 704,
+        "last_busy_pm": 307
+      }
+    ],
+    "S3": [
+      {
+        "stand": "lab3-product-S3",
+        "raw_sha256": "7046179a157b8bca375d1445208c679dd5248abc756544799115a5ffd4fadc12",
+        "elf": "c13bbdf7ec8b076911101e758b7ba38167c3c1c3a2c8b9c6ca5dec5ca7b86dab",
+        "seconds": 70,
+        "ntc_period_us": {
+          "n": 279,
+          "min": 217722.35,
+          "mean": 249805.39516129033,
+          "p99": 276351.85,
+          "max": 293206.175
+        },
+        "ntc_abs_period_error_us": {
+          "n": 279,
+          "min": 1.4750000000058208,
+          "mean": 13253.081541218644,
+          "p99": 32234.75,
+          "max": 43206.17499999999
+        },
+        "adc_end_to_next_evaluation_end_us": {
+          "n": 280,
+          "min": 256.75,
+          "mean": 2701.1639285714286,
+          "p99": 2808.9,
+          "max": 2809.675
+        },
+        "adc_completions": 280,
+        "write_mark_us": {
+          "n": 8,
+          "min": 55912.5,
+          "mean": 55914.56875,
+          "p99": 55916.375,
+          "max": 55916.375
+        },
+        "clock_rows": 69,
+        "msp_used_B": 480,
+        "last_busy_pm": 450
+      },
+      {
+        "stand": "lab4-S3-wire-prefix",
+        "raw_sha256": "aa312e482e2a6eebcf9ccac0ac879f3b5ad37e31d377b90de7bc9b3dfa9124bb",
+        "elf": "4cac6368e8e87c76dd10c27d46ba0472ba570a47e11ad01fe54a34218bf65daa",
+        "seconds": 70,
+        "ntc_period_us": {
+          "n": 279,
+          "min": 249965.5,
+          "mean": 249994.79345878135,
+          "p99": 250018.325,
+          "max": 250024.075
+        },
+        "ntc_abs_period_error_us": {
+          "n": 279,
+          "min": 2.6749999999883585,
+          "mean": 8.686648745524344,
+          "p99": 28.75,
+          "max": 34.5
+        },
+        "adc_end_to_next_evaluation_end_us": {
+          "n": 280,
+          "min": 462.225,
+          "mean": 3079.6916964285715,
+          "p99": 3321.975,
+          "max": 3324.25
+        },
+        "adc_completions": 280,
+        "write_mark_us": {
+          "n": 8,
+          "min": 95770.85,
+          "mean": 95924.490625,
+          "p99": 96083.425,
+          "max": 96083.425
+        },
+        "clock_rows": 69,
+        "msp_used_B": 344,
+        "last_busy_pm": 289
+      },
+      {
+        "stand": "v37-product-S3",
+        "raw_sha256": "b530c8450fa0ef4eb9b1989c4a39ee2dc077073cf24c5ad3a9aab73c84497455",
+        "elf": "ae996a97ba3886e4e8f5c5ea5f3c429b7c6a94e0838c377a257f8446c31baa7a",
+        "seconds": 70,
+        "ntc_period_us": {
+          "n": 279,
+          "min": 249886.675,
+          "mean": 249994.37876344085,
+          "p99": 250104.7,
+          "max": 250223.45
+        },
+        "ntc_abs_period_error_us": {
+          "n": 279,
+          "min": 1.25,
+          "mean": 48.7262544802882,
+          "p99": 111.92499999998836,
+          "max": 223.45000000001164
+        },
+        "adc_end_to_next_evaluation_end_us": {
+          "n": 280,
+          "min": 741.725,
+          "mean": 2530.1326785714286,
+          "p99": 4142.85,
+          "max": 4161.675
+        },
+        "adc_completions": 280,
+        "write_mark_us": {
+          "n": 0
+        },
+        "clock_rows": 69,
+        "msp_used_B": 704,
+        "last_busy_pm": 371
+      }
+    ]
+  }
+}

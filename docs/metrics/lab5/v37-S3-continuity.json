@@ -1,0 +1,120 @@
+{
+  "stand": "stands/v37-product-S3",
+  "build": "builds/full-v37-staged-sd-nominal/result.json",
+  "setup": "Wokwi 4.1.0 C031C6, native 1 ns VCD and RFC2217 115200 8N1",
+  "hashes": {
+    "firmware.elf": "ae996a97ba3886e4e8f5c5ea5f3c429b7c6a94e0838c377a257f8446c31baa7a",
+    "firmware.hex": "b508d78dde47c5e757b43ba43d45241f54ba0ebdfb57cf3c08d11212b7241591",
+    "firmware.bin": "275d2a551223c8144b70e0d2506840defb021192ca7417cf2082434debe1eb53",
+    "raw-uart.log": "df97674d710cb97f5b99d1e27a1141333e753c3592d1be43e97069c809bd080b",
+    "raw.vcd": "b530c8450fa0ef4eb9b1989c4a39ee2dc077073cf24c5ad3a9aab73c84497455",
+    "native-uart.log": "821f3c67f32c73aaed2975875da2d9a59e52f7b67ce3b9f6409a75b41aa28422",
+    "journal.img": "8b97bafb13ff60f441f3e5d468a9d661ea624a22e2e7adee4e220cc6dac55ebc",
+    "inputs.json": "41949dfe083696a72310b62ee224f6004d2ba906c43a5c41875246a6026e0db3"
+  },
+  "uart_window": {
+    "rfc_boot": [
+      "BOOT DewWindow lab5 id=lab5-5bb7a70e31ed15c7 QP/C8.1.6 FreeRTOS11.1.0 ms=4 sysclk=48000000 baud=115200"
+    ],
+    "live_rows": 305,
+    "first": {
+      "ms": 1005,
+      "state": 0,
+      "valid": 3,
+      "surface": 2400,
+      "dew": 0,
+      "margin": 0,
+      "w": 0,
+      "pressure": 101327,
+      "ntc_age": 247,
+      "bmp_age": 631,
+      "dht_age": 1005,
+      "errors": 0,
+      "sd_err": 0,
+      "lost": 0,
+      "ore": 0,
+      "drop": 0,
+      "pool_drop": 0,
+      "n": 1
+    },
+    "last": {
+      "ms": 306123,
+      "state": 1,
+      "valid": 7,
+      "surface": 2400,
+      "dew": 1575,
+      "margin": 825,
+      "w": 1116,
+      "pressure": 101327,
+      "ntc_age": 365,
+      "bmp_age": 936,
+      "dht_age": 1112,
+      "errors": 1,
+      "sd_err": 35,
+      "lost": 3,
+      "ore": 0,
+      "drop": 0,
+      "pool_drop": 475,
+      "n": 305
+    },
+    "elapsed_ms": 305118,
+    "gap_ms": {
+      "n": 304,
+      "min": 848,
+      "mean": 1003.6776315789474,
+      "p99": 1139,
+      "max": 1806
+    },
+    "sequence_discontinuities": 0,
+    "all_complete_rfc_lines_in_vcd": true,
+    "raw_full_stream_is_exact_vcd_substring": true
+  },
+  "end_of_vcd_ms": 1036179.0107,
+  "expected_product_window_ms": 304000,
+  "media": {
+    "sha256": "8b97bafb13ff60f441f3e5d468a9d661ea624a22e2e7adee4e220cc6dac55ebc",
+    "bytes": 4194304,
+    "valid_slots": [
+      {
+        "sector": 2113,
+        "sequence": 1,
+        "id": 1,
+        "start": 8011,
+        "duration": 0,
+        "peak": 177,
+        "flags": 23,
+        "crc32": "ead0c7e6"
+      }
+    ],
+    "closed": [],
+    "latest_open": {
+      "sector": 2113,
+      "sequence": 1,
+      "id": 1,
+      "start": 8011,
+      "duration": 0,
+      "peak": 177,
+      "flags": 23,
+      "crc32": "ead0c7e6"
+    }
+  },
+  "card_errors": {
+    "101": 26,
+    "16": 4,
+    "3": 1,
+    "1": 4
+  },
+  "card_errors_scope": "CARD reports in UART; final counter may include failures whose report was lost",
+  "sd_replies": [],
+  "fatal": [],
+  "health": {
+    "sd_err": 35,
+    "lost": 3,
+    "pool_drop": 475,
+    "errors": 1,
+    "ore": 0,
+    "drop": 0
+  },
+  "status": "continuous interval acquired; product storage and command failures",
+  "scope": "SD writeback was saved at native Stop, after the RFC window. Late VCD coverage does not extend the validated RFC interval."
+}

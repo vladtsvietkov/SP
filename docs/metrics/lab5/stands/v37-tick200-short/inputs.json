@@ -1,0 +1,28 @@
+{
+  "scenario": "Post-SD nominal commands, NTC ADC at 0 V for 3 seconds, valid-input recovery",
+  "board": "Nucleo-C031C6/48MHz",
+  "capture": {
+    "D0": "closed-write",
+    "D1": "SD-CS",
+    "D2": "UART-RX",
+    "D3": "NTC fault injection active",
+    "D4": "ADC marker",
+    "D5": "LED",
+    "D6": "evaluation",
+    "D7": "UART-TX"
+  },
+  "duration_ms": 36000,
+  "initial_image_zero": true,
+  "expected_baud": 115200,
+  "elf_sha256": "6660f60fec0765674967caab03a2033b28dee9790051595eed271d3fa88d4470",
+  "input_files": {
+    "diagram.json": "docs/metrics/lab5/stands/v37-tick200-short/diagram.json",
+    "dew-stimulus.chip.json": "docs/metrics/lab5/stands/v37-tick200-short/dew-stimulus.chip.json",
+    "dew-stimulus.chip.wasm": "docs/metrics/lab5/stands/v37-tick200-short/dew-stimulus.chip.wasm",
+    "journal.initial.img": "docs/metrics/lab5/stands/v37-tick200-short/journal.initial.img.gz",
+    "journal.img": "docs/metrics/lab5/stands/v37-tick200-short/journal.img.gz",
+    "raw-uart.log": "docs/metrics/lab5/stands/v37-tick200-short/raw-uart.log",
+    "native-uart.log": "docs/metrics/lab5/stands/v37-tick200-short/native-uart.log",
+    "raw.vcd": "docs/captures/lab5/v37-tick200-short.vcd.gz"
+  }
+}

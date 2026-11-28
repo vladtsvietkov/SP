@@ -1,0 +1,28 @@
+BOOT DewWindow lab5 id=lab5-1f1ca00e49a67643 QP/C8.1.6 FreeRTOS11.1.0 ms=4 sysclk=48000000 baud=115200
+SENSOR NTC ms=8 error=0 duration_us=2494
+SENSOR NTC ms=258 error=0 duration_us=2374
+SENSOR BMP ms=381 error=0 duration_us=371181
+SENSOR NTC ms=508 error=0 duration_us=2360
+SENSOR NTC ms=758 error=0 duration_us=2360
+LIVE ms=1005 state=0 valid=3 surface=2400 dew=0 margin=0 w=0 pressure=101327 ntc_age=247 bmp_age=624 dht_age=1005 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=1
+CLOCK ms=1038 us=1038727 wraps=1038 clamp=6 stack=600 heap=0 busy_pm=414 tx_err=0
+SENSOR NTC ms=1008 error=0 duration_us=2356
+SENSOR BMP ms=1166 error=0 duration_us=156402
+SENSOR NTC ms=1258 error=0 duration_us=2360
+SENSOR NTC ms=1508 error=0 duration_us=2342
+SENSOR NTC ms=1758 error=0 duration_us=2346
+LIVE ms=2037 state=0 valid=3 surface=2400 dew=0 margin=0 w=0 pressure=101327 ntc_age=279 bmp_age=871 dht_age=2037 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=2
+CLOCK ms=2039 us=2039221 wraps=2039 clamp=57 stack=724 heap=0 busy_pm=406 tx_err=0
+SENSOR NTC ms=2008 error=0 duration_us=2350
+SENSOR BMP ms=2166 error=0 duration_us=156626
+SENSOR NTC ms=2258 error=0 duration_us=2361
+SENSOR NTC ms=2510 error=0 duration_us=4074
+SENSOR DHT ms=2511 error=0 duration_us=6052
+STATE ms=2517 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=7 bmp_age=351 dht_age=6 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0
+SENSOR NTC ms=2758 error=0 duration_us=2362
+LIVE ms=3045 state=1 valid=7 surface=2400 dew=1575 margin=825 w=1116 pressure=101327 ntc_age=287 bmp_age=879 dht_age=534 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0 n=3
+CLOCK ms=3048 us=3047967 wraps=3047 clamp=158 stack=740 heap=0 busy_pm=478 tx_err=0
+SENSOR NTC ms=3008 error=0 duration_us=2357
+SENSOR BMP ms=3189 error=0 duration_us=173937
+SENSOR NTC ms=3258 error=0 duration_us=2361
+SENSOR NTC ms=3508 error=0 duration_us=2361

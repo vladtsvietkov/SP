@@ -1,0 +1,120 @@
+{
+  "status": "verified",
+  "experiment": "alarm",
+  "scope": "Second physical NTC cold input during genuine SPI write; separate Controller RISK and Output STATE paths.",
+  "engine": "Wokwi 4.1.0",
+  "board": "Nucleo-C031C6 @ 48 MHz, 1000 Hz tick",
+  "build_id": "lab5-5b18bc7c3cbf66bc",
+  "build": "builds/full-v31-qp02-logger-scan-isolated/result.json",
+  "diagram_difference": "stimulus mode only",
+  "event_driven": {
+    "stand": "stands/alarm-qp02-event",
+    "mode": "event",
+    "end_vcd_ms": 16758.436175,
+    "last_live_mcu_ms": 16044,
+    "rfc2217_lines_corresponding": 61,
+    "sha256": {
+      "inputs.json": "8a00b2d3df3067055404a5f23895041f68e5d505f44de3e4993f15e4cf5cc377",
+      "firmware.elf": "e0ba50e2f5a527dd6437ece7342ddff91c6906b59b2c08e94728f9d78318157b",
+      "firmware.hex": "dc1c8572970f39332770f8ea9c234e32497ce9d3ec9added1254b3fd1552539e",
+      "diagram.json": "abe2e29c9cba85183760a6e2255f8adeff713f4bc5f44e022472fda6f0ad93e9",
+      "dew-stimulus.chip.wasm": "7f137fcce358a0929781e15addea7fb2478f1681e4233608c8254ad08c6e32f3",
+      "wokwi.toml": "518b211b875cfcdb17dbd707cd11e574427e24819e8e1c70d86e669633f1f7fb",
+      "journal.initial.img": "bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8",
+      "journal.img": "d4509c4b73ac104ef411a4098ff8d05000552dad22f412f3abcd3bad0a3ec569",
+      "preflight.json": "eca885655c2de2df4553d2bd0978d1cc404fc0bac4dc298332606b2f23821b67",
+      "raw.vcd": "62282bb293dce5c658a376ab8d599de484804218d4509c4ca0f76320b5e5e43f",
+      "raw-uart.log": "a8c671959715df6f98848ac0faed52040aafde99f84e25df7c2ae9a24376c4b9",
+      "native-uart.log": "a8c671959715df6f98848ac0faed52040aafde99f84e25df7c2ae9a24376c4b9",
+      "vscode-control.events.jsonl": "89a943ae128d3bae0f561be604f6126cbb6fa0226bc726e5075a0cc04b0844c0"
+    },
+    "hold_vcd_ns": [
+      14229691450,
+      14274631250
+    ],
+    "write_vcd_ns": [
+      14129193675,
+      14296228675
+    ],
+    "cold_input_vcd_ns": 14234691450,
+    "adc_complete_vcd_ns": 14262998925,
+    "led_vcd_ns": 14268471300,
+    "state_tx_vcd_ns": [
+      14271386475,
+      14287900040.277779
+    ],
+    "tx_starts_during_hold": true,
+    "tx_ends_during_hold": false,
+    "state_uart": "STATE ms=14264 state=3 valid=7 surface=1398 dew=1575 margin=-177 w=1116 pressure=101327 ntc_age=6 bmp_age=77 dht_age=1753 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0",
+    "journal_record": {
+      "sector": 2049,
+      "sequence": 1,
+      "id": 1,
+      "start": 7011,
+      "duration": 7000,
+      "peak": 177,
+      "flags": 7,
+      "crc32": "e3397e55"
+    },
+    "modeled_wait_ms": 44.9398,
+    "input_to_led_us": 33779.85,
+    "led_to_uart_us": 2915.175,
+    "input_to_uart_us": 36695.025,
+    "adc_to_led_us": 5472.375
+  },
+  "blocking": {
+    "stand": "stands/alarm-qp02-block",
+    "mode": "block",
+    "end_vcd_ms": 21633.9793,
+    "last_live_mcu_ms": 21044,
+    "rfc2217_lines_corresponding": 61,
+    "sha256": {
+      "inputs.json": "a3d5e350570b730fe58ef6d93fa7e4acf112a2f98284fbc4aeb263dcc3e748a8",
+      "firmware.elf": "e0ba50e2f5a527dd6437ece7342ddff91c6906b59b2c08e94728f9d78318157b",
+      "firmware.hex": "dc1c8572970f39332770f8ea9c234e32497ce9d3ec9added1254b3fd1552539e",
+      "diagram.json": "1d9c36ccf1bf0fa0a82a945754104637063fb5e575444af4ba1991a441aa8891",
+      "dew-stimulus.chip.wasm": "7f137fcce358a0929781e15addea7fb2478f1681e4233608c8254ad08c6e32f3",
+      "wokwi.toml": "518b211b875cfcdb17dbd707cd11e574427e24819e8e1c70d86e669633f1f7fb",
+      "journal.initial.img": "bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8",
+      "journal.img": "d4509c4b73ac104ef411a4098ff8d05000552dad22f412f3abcd3bad0a3ec569",
+      "preflight.json": "038456e635887d6bb90c0014ca9d08dfe9126620f7eb84bc8a320c011c00811d",
+      "raw.vcd": "274ed63f3cf94193bb0ff457add2fcd1b5ebd15e629eda99861a5ec791acb553",
+      "raw-uart.log": "e8e1f83f410133a8662ba8177660a28e92b1daa7988b21d45c1368e0469f79c6",
+      "native-uart.log": "73934e4a5e4fd1be68cd85306ad63ab3a43320efc1d61211db9f145e3228e1df",
+      "vscode-control.events.jsonl": "209e67a2257855f3ab6580ef884ddf5b1d44bb0ebedf8f6332e0be5c82c04793"
+    },
+    "hold_vcd_ns": [
+      14229691450,
+      14274460175
+    ],
+    "write_vcd_ns": [
+      14129193675,
+      14299227875
+    ],
+    "cold_input_vcd_ns": 14234691450,
+    "adc_complete_vcd_ns": 14262979925,
+    "led_vcd_ns": 14268436300,
+    "state_tx_vcd_ns": [
+      14277128625,
+      14293867015.277779
+    ],
+    "tx_starts_during_hold": false,
+    "tx_ends_during_hold": false,
+    "state_uart": "STATE ms=14270 state=3 valid=7 surface=1398 dew=1575 margin=-177 w=1116 pressure=101327 ntc_age=12 bmp_age=83 dht_age=1759 errors=0 sd_err=0 lost=0 ore=0 drop=0 pool_drop=0",
+    "journal_record": {
+      "sector": 2049,
+      "sequence": 1,
+      "id": 1,
+      "start": 7011,
+      "duration": 7000,
+      "peak": 177,
+      "flags": 7,
+      "crc32": "e3397e55"
+    },
+    "modeled_wait_ms": 44.768725,
+    "input_to_led_us": 33744.85,
+    "led_to_uart_us": 8692.325,
+    "input_to_uart_us": 42437.175,
+    "adc_to_led_us": 5456.375
+  }
+}

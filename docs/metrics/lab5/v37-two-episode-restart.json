@@ -1,0 +1,27 @@
+{
+  "elf": "ae996a97ba3886e4e8f5c5ea5f3c429b7c6a94e0838c377a257f8446c31baa7a",
+  "seed_sha256": "9cc5ca080f2e4f94ca06d8e164bf8b559b0a9b5213b5521d412526d5473e16f5",
+  "after_sha256": "9cc5ca080f2e4f94ca06d8e164bf8b559b0a9b5213b5521d412526d5473e16f5",
+  "source_stand": "v37-S2-fault",
+  "restart_stand": "v37-two-episode-restart",
+  "vcd_sha256": "d2a6d70c6b444a6217e2e17d8aa36aa648a91de884c5f10f0e5f7dc591f77642",
+  "uart_sha256": "d18bea2cc96cfdf2ac0a04d597d4ba332f24d7998c049c742c5f13be8ad6dab8",
+  "exported": [
+    {
+      "id": 1,
+      "start": 20014,
+      "duration": 5991,
+      "peak": 177,
+      "flags": 15
+    },
+    {
+      "id": 2,
+      "start": 29009,
+      "duration": 16005,
+      "peak": 177,
+      "flags": 7
+    }
+  ],
+  "export_end": "END count=2 export_us=17609",
+  "scope": "Cold boot after a completed write, recovery of two committed episodes. Torn writes and rollover not exercised here."
+}
