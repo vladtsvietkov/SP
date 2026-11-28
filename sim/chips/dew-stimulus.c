@@ -6,6 +6,7 @@ static timer_t ticker, during_write;
 static uart_dev_t uart;
 static uint32_t mode, end_ms, rng = 0x63d931u, cold_until, last_slot, last_ms;
 static unsigned cold, seeded, final_cmd, fault_bits, flooded_write;
+static unsigned metric_checkpoint;
 static uint8_t flood[896];
 
 static uint32_t ms(void) { return (uint32_t)(get_sim_nanos() / 1000000u); }
@@ -66,6 +67,9 @@ static void tick(void *unused)
         }
     }
     if (mode == 4) {
+        static const uint32_t checkpoints[] = {55000,79500,99500,119500,139500,159500,179500};
+        int checkpoint_due = metric_checkpoint < sizeof(checkpoints)/sizeof(checkpoints[0]) &&
+            t >= checkpoints[metric_checkpoint];
         unsigned bits = (t >= 25000 && t < 32000 ? 1u : 0u) |
             (t >= 42000 && t < 45000 ? 2u : 0u) |
             (t >= 14000 && t < 17500 ? 4u : 0u);
@@ -80,8 +84,9 @@ static void tick(void *unused)
         if (t >= 60000 && t < 180000) {
             static const unsigned periods[] = {1000,200,100,50,20,10};
             unsigned step = (t-60000)/20000;
-            if (t-last_ms >= periods[step]) { last_ms=t; command("status\n"); }
+            if (t-last_ms >= periods[step]) { last_ms=t; if (!checkpoint_due) command("status\n"); }
         }
+        if (checkpoint_due) { command("stats\nmem\n"); metric_checkpoint++; }
         if (t >= 190000 && t < 190010) uart_write(uart,flood,sizeof(flood));
     }
     if (mode == 5 && !cold && t >= 6500) cold_input(1);

@@ -87,11 +87,18 @@ def main():
             continue
         predicted = native(int(match[1]))
         i = nearest(predicted)
-        if abs(stamps[i]-predicted) > 200000 or first_tx < stamps[i]:
+        # At 1..20 Hz commands are separated by >=50 ms. A 2 ms window
+        # tolerates the measured sub-tick LF timestamp phase error while
+        # remaining far below half the spacing. Keep the stricter window
+        # for dense traffic, where nearest-neighbour matches can be ambiguous.
+        tolerance = 2000000 if 60e9 <= predicted < 140e9 else 200000
+        if abs(stamps[i]-predicted) > tolerance or first_tx < stamps[i]:
             continue
         replies.append({"rx_end_ns": stamps[i], "tx_start_ns": first_tx,
                         "wire_us": (first_tx-stamps[i])/1000, "log_us": int(match[2]),
-                        "rx": rx[i][2], "tx": line.split()[0]})
+                        "rx": rx[i][2], "tx": line.split()[0],
+                        "match_error_ns": stamps[i]-predicted,
+                        "matching_tolerance_ns": tolerance})
     ramp = []
     for i, frequency in enumerate((1,5,10,20,50,100)):
         lower, upper = (60+20*i)*1e9, (80+20*i)*1e9
@@ -105,7 +112,8 @@ def main():
                      "reply_mcu_us":stats([r["reply_us"] for r in status_rows]),
                      "reply_wire_us":stats([r["wire_us"] for r in observed])})
     result = {"vcd_end_ms":stop/1e6, "rx_decoded_lines":len(rx), "tx_decoded_lines":len(tx),
-              "time_offset_ns_at_limits":offset, "max_time_match_error_ns":200000,
+              "time_offset_ns_at_limits":offset,
+              "matching_tolerance_ns":{"low_rate_60_140s":2000000,"other":200000},
               "fit": {"native_ns_per_mcu_us":slope,"intercept_ns":intercept,"anchors":len(anchors)},
               "all_wire_us":stats([r["wire_us"] for r in replies]),
               "wire_minus_log_us":stats([r["wire_us"]-r["log_us"] for r in replies]),

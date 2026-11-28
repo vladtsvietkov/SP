@@ -1,6 +1,11 @@
 IMAGE ?= stm32c0-wokwi-build:local
 DOCKER ?= docker
-DW_BUILD_ID ?= lab3-local
+DW_BUILD_ID ?= lab4-local
+DW_TICK_HZ ?= 1000
+DW_STACK_CHECK ?= 2
+BUILD_DIR ?= build-product-1000
+DW_DIAGNOSTIC ?= 0
+RUNTIME_SOURCE ?= Platform/runtime.c
 
 .PHONY: image build clean
 
@@ -10,7 +15,7 @@ image:
 build: image
 	$(DOCKER) run --rm -v "$(CURDIR):/workspace" -w /workspace \
 		--user "$(shell id -u):$(shell id -g)" $(IMAGE) \
-		make -C firmware all DW_BUILD_ID=$(DW_BUILD_ID)
+		make -C firmware all DW_BUILD_ID=$(DW_BUILD_ID) DW_TICK_HZ=$(DW_TICK_HZ) DW_STACK_CHECK=$(DW_STACK_CHECK) BUILD_DIR=$(BUILD_DIR) DW_DIAGNOSTIC=$(DW_DIAGNOSTIC) RUNTIME_SOURCE=$(RUNTIME_SOURCE)
 
 clean:
 	$(MAKE) -C firmware clean
@@ -30,6 +35,8 @@ test: check-layers
 	./build-tests/test
 	$(HOST_CC) -std=c11 -Wall -Wextra -Werror -Ifirmware/App firmware/App/episode.c firmware/App/journal.c tests/test_lab3.c -o build-tests/test_lab3
 	./build-tests/test_lab3
+	$(HOST_CC) -std=c11 -Wall -Wextra -Werror -Ifirmware/Devices -Ifirmware/App firmware/Devices/sd.c firmware/App/journal.c tests/test_storage_powercut.c -o build-tests/test_storage_powercut
+	./build-tests/test_storage_powercut
 coverage: test
 	python3 tools/coverage.py
 check-layers:

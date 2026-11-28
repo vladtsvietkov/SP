@@ -56,7 +56,7 @@ ENTRY(Reset_Handler)
 _estack = ORIGIN(RAM) + LENGTH(RAM);    /* end of RAM */
 /* Generate a link error if heap and stack don't fit into RAM */
 _Min_Heap_Size = 0x0;    /* no runtime heap in DewWindow */
-_Min_Stack_Size = 0x600; /* monitored MSP reserve */
+_Min_Stack_Size = 0x400; /* monitored IRQ MSP; task PSP stacks are static */
 
 /* Specify the memory areas */
 MEMORY

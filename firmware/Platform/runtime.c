@@ -4,9 +4,15 @@
 #include "dew.h"
 #include "journal.h"
 #include <string.h>
+#include "FreeRTOS.h"
+#include "task.h"
+#include "queue.h"
+#include "semphr.h"
+#include "os_clock.h"
 
 extern UART_HandleTypeDef huart2;
-extern uint32_t _estack, _Min_Stack_Size;
+extern uint8_t _estack;
+extern uint32_t _Min_Stack_Size;
 #ifndef DW_BUILD_ID
 #define DW_BUILD_ID "lab3-local"
 #endif
@@ -27,19 +33,17 @@ typedef struct {
 } channel;
 static channel sensor[3];
 static spread spent[TASKS], eval_latency, reply_latency, commit_latency, export_duration;
-static uint32_t clock_last, clock_clamps;
 static uint32_t boot_us, last_loop, next_report, report_seq;
-static uint64_t work_us;
 static uint32_t *paint_low, *paint_high;
 static uint32_t stack_peak;
 static volatile uint32_t rx_overrun, rx_dropped;
 static volatile uint16_t rx_in, rx_out;
-static uint8_t rx_bytes[256];
-static uint32_t rx_lf[256];
+static uint8_t rx_bytes[128];
+static uint32_t rx_lf[128];
 static char command[64], output[384];
 static unsigned command_len, out_len;
 static int command_discard, export_running;
-static uint32_t seen_loss, tx_fail, export_at, commit_at, checkpoint_at;
+static uint32_t seen_loss, tx_fail, export_at, checkpoint_at;
 static dw_episode export_copy[DW_JOURNAL_COUNT], ending[4];
 static unsigned export_n, export_i, ending_in, ending_out, ending_n, lost_episodes;
 static dw_risk risk;
@@ -50,30 +54,57 @@ static float surface;
 static int32_t temperature, humidity, bmp_temp, pressure;
 static uint8_t valid_mask, sd_online, disk_announced;
 
-static uint32_t now_us(void)
+typedef struct {
+    uint32_t kind, i, started, completed, late, missed, ms;
+    int32_t first, second;
+    dw_error error;
+} message;
+static QueueHandle_t events, jobs;
+static StaticQueue_t events_ctl, jobs_ctl;
+static uint8_t event_bytes[8 * sizeof(message)], job_bytes[4 * sizeof(dw_episode)];
+static SemaphoreHandle_t journal_lock;
+static StaticSemaphore_t journal_ctl;
+static StaticTask_t tcbs[5], idle_tcb;
+static StackType_t ntc_stack[160], bmp_stack[160], dht_stack[128];
+static StackType_t app_stack[256], sd_stack[192], idle_stack[80];
+static TaskHandle_t handles[5];
+static uint64_t cpu_us[6];
+static uint32_t switched_at, switches[6], sample_lost;
+static uint8_t tx_bytes[512];
+static volatile uint16_t tx_in, tx_out;
+static volatile uint8_t want_nack;
+static uint32_t now_us(void) { return dw_clock_us(); }
+static void os_report(void);
+static void app_task(void *);
+static void sd_task(void *);
+static void sensor_task(void *);
+
+void dw_trace_out(void *tcb)
 {
-    uint32_t mask = __get_PRIMASK();
-    __disable_irq();
-    uint32_t ms = HAL_GetTick();
-    uint32_t value = SysTick->VAL;
-    if (SCB->ICSR & SCB_ICSR_PENDSTSET_Msk) {
-        ms++;
-        value = SysTick->VAL;
-    }
-    uint32_t reload = SysTick->LOAD;
-    uint32_t phase = value && value <= reload ? (reload-value)/48u : 0;
-    uint32_t ticks = ms*1000u + phase;
-    /* A sample exactly at counter reload can read zero; bound the timestamp
-       to the last observation without allowing a uint32 underflow in metrics. */
-    if ((int32_t)(ticks-clock_last) < 0) { ticks = clock_last; clock_clamps++; }
-    clock_last = ticks;
-    __set_PRIMASK(mask);
-    return ticks;
+    uint32_t dt = now_us() - switched_at;
+    for (unsigned i=0; i<6; i++)
+        if (tcb == (i<5 ? (void *)&tcbs[i] : (void *)&idle_tcb)) cpu_us[i] += dt;
+}
+void dw_trace_in(void *tcb)
+{
+    switched_at = now_us();
+    unsigned index = 5;
+    for (unsigned i=0; i<5; i++) if (tcb == &tcbs[i]) index=i;
+    switches[index]++;
+    GPIOA->BSRR = 7u << (8+16);
+    GPIOA->BSRR = (index & 7u) << 8;
 }
 
 void USART2_IRQHandler(void)
 {
     uint32_t isr = USART2->ISR;
+    BaseType_t woken = pdFALSE;
+    if ((isr & USART_ISR_TXE_TXFNF) && (USART2->CR1 & USART_CR1_TXEIE_TXFNFIE)) {
+        if (tx_out != tx_in) {
+            USART2->TDR = tx_bytes[tx_out];
+            tx_out = (tx_out + 1u) & 511u;
+        } else USART2->CR1 &= ~USART_CR1_TXEIE_TXFNFIE;
+    }
     if (isr & USART_ISR_ORE) {
         USART2->ICR = USART_ICR_ORECF;
         rx_overrun++;
@@ -81,7 +112,7 @@ void USART2_IRQHandler(void)
     if (isr & USART_ISR_RXNE_RXFNE) {
         uint8_t c = (uint8_t)USART2->RDR;
         uint16_t i = rx_in;
-        uint16_t next = (i + 1u) & 255u;
+        uint16_t next = (i + 1u) & 127u;
         if (next == rx_out) {
             rx_dropped++;
         } else {
@@ -89,8 +120,10 @@ void USART2_IRQHandler(void)
             if (c == '\n') rx_lf[i] = now_us();
             __DMB();
             rx_in = next;
+            if (c == '\n' && handles[3]) vTaskNotifyGiveFromISR(handles[3], &woken);
         }
     }
+    portYIELD_FROM_ISR(woken);
 }
 
 void runtime_paint_stack(void)
@@ -120,7 +153,6 @@ static void accounted(unsigned task, uint32_t start)
 {
     uint32_t elapsed = now_us() - start;
     add(&spent[task], elapsed);
-    work_us += elapsed;
 }
 
 static void text(const char *s)
@@ -147,7 +179,19 @@ static void signed_kv(const char *key, int32_t value)
 static void send(void)
 {
     output[out_len++] = '\r'; output[out_len++] = '\n';
-    if (HAL_UART_Transmit(&huart2, (uint8_t *)output, out_len, 60) != HAL_OK) tx_fail++;
+    if (xTaskGetSchedulerState() != taskSCHEDULER_RUNNING) {
+        if (HAL_UART_Transmit(&huart2,(uint8_t *)output,out_len,60) != HAL_OK) tx_fail++;
+    } else {
+        for (unsigned i=0;i<out_len;i++) {
+            uint16_t next=(tx_in+1u)&511u;
+            while (next==tx_out) vTaskDelay(1);
+            tx_bytes[tx_in]=(uint8_t)output[i];
+            taskENTER_CRITICAL();
+            tx_in=next;
+            USART2->CR1 |= USART_CR1_TXEIE_TXFNFIE;
+            taskEXIT_CRITICAL();
+        }
+    }
     out_len = 0;
 }
 
@@ -212,97 +256,180 @@ static void evaluate(uint32_t completed)
     accounted(EVAL,start);
 }
 
-static void sample(unsigned i)
+static void publish_sample(const message *m)
 {
-    channel *ch = &sensor[i];
-    uint32_t ms = HAL_GetTick(), start = now_us();
-    uint32_t late = ms - ch->due, skipped = late / periods[i];
-    ch->due += (skipped + 1u) * periods[i];
-    ch->missed += skipped;
-    add(&ch->lateness, late);
-    if (ch->prev_us) add(&ch->gap, start - ch->prev_us);
-    ch->prev_us = start;
-    dw_error e;
-    if (i == NTC) {
-        GPIOA->BSRR = GPIO_PIN_1;
-        e = sample_ntc(&surface);
-        GPIOA->BSRR = (uint32_t)GPIO_PIN_1 << 16;
-    } else if (i == BMP) {
-        e = sample_bmp(&bmp_temp,&pressure);
-    } else {
-        e = sample_dht(&temperature,&humidity);
+    unsigned i=m->i;
+    channel *ch=&sensor[i];
+    add(&ch->lateness,m->late);
+    ch->missed+=m->missed;
+    if (ch->prev_us) add(&ch->gap,m->started-ch->prev_us);
+    ch->prev_us=m->started;
+    uint32_t dt=m->completed-m->started;
+    add(&ch->duration,dt); add(&spent[i],dt);
+    if (i==NTC) { int32_t bits=m->first; memcpy(&surface,&bits,sizeof surface); }
+    else if (i==BMP) { bmp_temp=m->first; pressure=m->second; }
+    else { temperature=m->first; humidity=m->second; }
+    ch->valid=!m->error;
+    if (m->error) ch->errors++;
+    else { ch->last_ms=m->ms; if (!ch->first_ms) ch->first_ms=m->ms; }
+    evaluate(m->completed);
+    if (m->error!=ch->error || ch->duration.n==1) {
+        text("SENSOR "); text(names[i]); kv("ms",m->ms); kv("error",m->error);
+        kv("duration_us",dt); kv("errors",ch->errors); send();
     }
-    uint32_t done = now_us();
-    add(&ch->duration,done-start);
-    add(&spent[i],done-start);
-    work_us += done-start;
-    ch->valid = !e;
-    if (e) ch->errors++;
-    else {
-        ch->last_ms = HAL_GetTick();
-        if (!ch->first_ms) ch->first_ms = ch->last_ms;
-    }
-    evaluate(done);
-    if (e != ch->error || ch->duration.n == 1) {
-        text("SENSOR "); text(names[i]); kv("ms",HAL_GetTick()); kv("error",e);
-        kv("duration_us",done-start); kv("errors",ch->errors); send();
-    }
-    ch->error = e;
+    ch->error=m->error;
 }
 
-static int sector_read(void *ctx,uint32_t sector,uint8_t *b) { return sd_read(ctx,sector,b); }
-static int sector_write(void *ctx,uint32_t sector,uint8_t *b) { return sd_write(ctx,sector,b); }
-
-static int storage(void)
+static void sensor_task(void *arg)
 {
-    if (!sd_online) return 0;
-    uint32_t ms = HAL_GetTick();
-    if (disk.complete && !disk.phase) {
-        dw_episode *e = 0;
-        if (ending_n) e = &ending[ending_out];
-        else if (risk.active && (int32_t)(ms - checkpoint_at) >= 0) e = &risk.current;
-        if (!e) return 0;
-        if (!e->id) e->id = ++id_cursor;
-        if (!dw_journal_submit(&disk,e)) return 0;
-        if (ending_n) { ending_out = (ending_out + 1u) & 3u; ending_n--; }
-        else checkpoint_at = ms + 1000;
-        commit_at = now_us();
+    unsigned i=(uintptr_t)arg;
+    TickType_t last=xTaskGetTickCount();
+    uint32_t due=HAL_GetTick()+(i==NTC?20u:i==BMP?50u:2500u);
+    vTaskDelay(pdMS_TO_TICKS(i==NTC?20u:i==BMP?50u:2500u));
+    last=xTaskGetTickCount();
+    for (;;) {
+        message m={.i=i,.started=now_us()};
+        uint32_t ms=HAL_GetTick();
+        m.late=ms>=due?ms-due:0;
+        m.missed=m.late/periods[i];
+        due+=(m.missed+1)*periods[i];
+        if (i==NTC) {
+            float value=0;
+            GPIOA->BSRR=GPIO_PIN_1;
+            m.error=sample_ntc(&value);
+            GPIOA->BSRR=(uint32_t)GPIO_PIN_1<<16;
+            memcpy(&m.first,&value,sizeof value);
+        } else if (i==BMP) {
+            sample_bmp_fault(want_nack);
+            m.error=sample_bmp(&m.first,&m.second);
+        } else {
+            /* A TX-empty interrupt every UART byte can stretch a 26 us DHT
+               pulse across the decoder threshold. RX and the OS tick remain
+               enabled; buffered output resumes immediately after the frame. */
+            USART2->CR1 &= ~USART_CR1_TXEIE_TXFNFIE;
+            m.error=sample_dht(&m.first,&m.second);
+            if (tx_out!=tx_in) USART2->CR1 |= USART_CR1_TXEIE_TXFNFIE;
+        }
+        m.completed=now_us(); m.ms=HAL_GetTick();
+        if (xQueueSend(events,&m,0)!=pdTRUE) sample_lost++;
+        xTaskNotifyGive(handles[3]);
+        xTaskDelayUntil(&last,pdMS_TO_TICKS(periods[i]));
     }
-    uint32_t start = now_us();
-    int closed_write = disk.phase == 1 && !(disk.pending.episode.flags & DW_OPEN);
-    if (closed_write) GPIOA->BSRR = GPIO_PIN_7;
-    int result = dw_journal_step(&disk,&sample_card,sector_read,sector_write);
-    if (closed_write) GPIOA->BSRR = (uint32_t)GPIO_PIN_7 << 16;
-    uint32_t elapsed = now_us() - start;
-    if (disk.complete && !disk_announced) {
-        disk_announced = 1;
-        id_cursor = disk.latest_id;
-        dw_episode pending = disk.open.episode;
+}
+
+/* Only the SD task mutates the journal.  Release its metadata mutex while
+   the bus is waiting; memory commits resume after taking it back. */
+static int sector_read(void *ctx,uint32_t sector,uint8_t *b)
+{
+    xSemaphoreGive(journal_lock);
+    int ok=sd_read(ctx,sector,b);
+    xSemaphoreTake(journal_lock,portMAX_DELAY);
+    return ok;
+}
+static int sector_write(void *ctx,uint32_t sector,uint8_t *b)
+{
+    xSemaphoreGive(journal_lock);
+    int ok=sd_write(ctx,sector,b);
+    xSemaphoreTake(journal_lock,portMAX_DELAY);
+    return ok;
+}
+
+static void schedule_storage(void)
+{
+    uint32_t ms=HAL_GetTick();
+    if (!disk_announced || !sd_online) return;
+    dw_episode e;
+    if (ending_n) {
+        e=ending[ending_out];
+        if (xQueueSend(jobs,&e,0)==pdTRUE) {
+            ending_out=(ending_out+1u)&3u; ending_n--;
+        }
+    } else if (risk.active && (int32_t)(ms-checkpoint_at)>=0) {
+        e=risk.current;
+        if (!e.id) risk.current.id=e.id=++id_cursor;
+        if (xQueueSend(jobs,&e,0)==pdTRUE) checkpoint_at=ms+1000;
+    }
+}
+
+static void storage_event(const message *m)
+{
+    if (m->kind==1) {
+        sd_online=m->first; disk_announced=1; id_cursor=m->i;
+        text("CARD"); kv("ok",sd_online); kv("init_us",m->completed); send();
+        if (!sd_online) return;
+        dw_episode pending=disk.open.episode;
         if (pending.id) {
-            unsigned idx = (pending.id - 1) % DW_JOURNAL_COUNT;
-            if (disk.closed[idx].episode.id != pending.id &&
-                (int32_t)(pending.id - disk.closed[idx].episode.id) > 0) {
-                pending.flags = (pending.flags & ~DW_OPEN) | DW_INTERRUPTED;
+            unsigned idx=(pending.id-1)%DW_JOURNAL_COUNT;
+            if (disk.closed[idx].episode.id!=pending.id &&
+                (int32_t)(pending.id-disk.closed[idx].episode.id)>0) {
+                pending.flags=(pending.flags&~DW_OPEN)|DW_INTERRUPTED;
                 queue_end(pending);
             }
         }
-        text("JOURNAL"); kv("ready",1); kv("ms",HAL_GetTick()); kv("id",disk.latest_id);
+        text("JOURNAL"); kv("ready",1); kv("ms",m->ms); kv("id",m->i);
         kv("scan_errors",disk.errors); send();
+    } else {
+        uint32_t total=m->completed-m->started;
+        if (m->first==DW_STORE_COMMIT) add(&commit_latency,total);
+        text("SD"); kv("ms",m->ms); kv("ok",m->first==DW_STORE_COMMIT);
+        kv("id",m->i); kv("flags",m->missed); kv("sequence",m->late);
+        kv("sector",m->second); kv("us",total); kv("io_us",m->error); send();
     }
-    if (result == DW_STORE_COMMIT || result == DW_STORE_ERROR) {
-        uint32_t total = now_us() - commit_at;
-        if (result == DW_STORE_COMMIT) add(&commit_latency,total);
-        text("SD"); kv("ms",HAL_GetTick()); kv("ok",result == DW_STORE_COMMIT);
-        kv("id",disk.pending.episode.id); kv("flags",disk.pending.episode.flags);
-        kv("sequence",disk.pending.sequence); kv("sector",DW_JOURNAL_FIRST+disk.target);
-        kv("us",total); kv("io_us",elapsed); send();
+}
+
+static void sd_task(void *unused)
+{
+    (void)unused;
+    uint32_t init=now_us();
+    int online=sd_init(&sample_card);
+    if (online) {
+        while (!disk.complete) {
+            xSemaphoreTake(journal_lock,portMAX_DELAY);
+            uint32_t start=now_us();
+            dw_journal_step(&disk,&sample_card,sector_read,sector_write);
+            add(&spent[STORE],now_us()-start);
+            xSemaphoreGive(journal_lock);
+            vTaskDelay(1);
+        }
     }
-    accounted(STORE,start);
-    return 1;
+    message m={.kind=1,.first=online,.i=disk.latest_id,
+        .completed=now_us()-init,.ms=HAL_GetTick()};
+    xQueueSend(events,&m,portMAX_DELAY); xTaskNotifyGive(handles[3]);
+    for (;;) {
+        dw_episode e;
+        xQueueReceive(jobs,&e,portMAX_DELAY);
+        uint32_t submitted=now_us();
+        xSemaphoreTake(journal_lock,portMAX_DELAY);
+        int accepted=dw_journal_submit(&disk,&e);
+        xSemaphoreGive(journal_lock);
+        if (!accepted) continue;
+        int result;
+        uint32_t io;
+        do {
+            uint32_t start=now_us();
+            xSemaphoreTake(journal_lock,portMAX_DELAY);
+            int closed=disk.phase==1 && !(disk.pending.episode.flags&DW_OPEN);
+            if (closed) GPIOA->BSRR=GPIO_PIN_7;
+            result=dw_journal_step(&disk,&sample_card,sector_read,sector_write);
+            if (closed) GPIOA->BSRR=(uint32_t)GPIO_PIN_7<<16;
+            xSemaphoreGive(journal_lock);
+            io=now_us()-start;
+            add(&spent[STORE],io);
+            if (result==DW_STORE_WROTE) vTaskDelay(1);
+        } while (result==DW_STORE_WROTE);
+        m=(message){.kind=2,.i=e.id,.started=submitted,.completed=now_us(),
+            .late=disk.pending.sequence,.missed=e.flags,.ms=HAL_GetTick(),
+            .first=result,.second=DW_JOURNAL_FIRST+disk.target,.error=(dw_error)io};
+        xQueueSend(events,&m,portMAX_DELAY); xTaskNotifyGive(handles[3]);
+    }
 }
 
 static void metric(const char *name,const spread *s)
 {
+    taskENTER_CRITICAL();
+    spread snapshot=*s;
+    taskEXIT_CRITICAL();
+    s=&snapshot;
     text("STAT "); text(name); kv("n",s->n); kv("min",s->lo);
     kv("avg",s->n ? (uint32_t)(s->sum / s->n) : 0); kv("max",s->hi); send();
 }
@@ -353,20 +480,24 @@ static void reply(uint32_t rx, int discard)
         if (export_running) text("ERR export_busy");
         else if (!disk.complete) text("ERR journal_unavailable");
         else {
+            xSemaphoreTake(journal_lock,portMAX_DELAY);
             export_n = dw_journal_export(&disk,export_copy);
+            xSemaphoreGive(journal_lock);
             export_i = 0; export_running = 1; export_at = rx;
             text("EPISODES"); kv("count",export_n);
         }
     } else if (!strcmp(command,"stats") || !strcmp(command,"STATS")) { text("ACK stats"); more = 1; }
     else if (!strcmp(command,"mem") || !strcmp(command,"MEM")) { text("ACK mem"); more = 2; }
-    else if (!strcmp(command,"nack")) { sample_bmp_fault(1); text("ACK nack"); }
-    else if (!strcmp(command,"recover")) { sample_bmp_fault(0); text("ACK recover"); }
+    else if (!strcmp(command,"nack")) { want_nack=1; text("ACK nack"); }
+    else if (!strcmp(command,"recover")) { want_nack=0; text("ACK recover"); }
+    else if (!strcmp(command,"TASKS") || !strcmp(command,"tasks")) { text("ACK tasks"); more=3; }
     else text("ERR unknown");
     uint32_t latency = now_us() - rx;
     add(&reply_latency,latency);
     kv("lf_us",rx); kv("reply_us",latency); send();
     if (more == 1) stats();
-    if (more == 2) mem();
+    if (more == 2) { mem(); os_report(); }
+    if (more == 3) os_report();
     accounted(CLI,start);
 }
 
@@ -381,7 +512,7 @@ static int cli(void)
         uint8_t c = rx_bytes[i];
         uint32_t lf = c == '\n' ? rx_lf[i] : 0;
         __DMB();
-        rx_out = (i + 1u) & 255u;
+        rx_out = (i + 1u) & 127u;
         if (c == '\r') continue;
         if (c == '\n') {
             command[command_len] = 0;
@@ -420,52 +551,91 @@ static void report(void)
     live("LIVE"); kv("n",++report_seq); kv("sd_err",disk.errors); kv("lost",lost_episodes);
     send();
     text("CLOCK"); kv("ms",ms); kv("us",start); kv("wraps",start/1000u);
-    kv("clamp",clock_clamps);
+    kv("clamp",dw_clock_clamps);
     kv("stack",stack_peak); kv("heap",0); kv("tx_err",tx_fail);
-    kv("busy_pm",start != boot_us ? (uint32_t)((work_us*1000u)/(start-boot_us)) : 0);
+    kv("busy_pm",start != boot_us ? 1000u-(uint32_t)(cpu_us[5]*1000u/(start-boot_us)) : 0);
     send();
     accounted(REPORT,start);
 }
 
+static void os_report(void)
+{
+    static const char *const task_names[]={"ntc","bmp","dht","app","sd","IDLE"};
+    static const uint16_t words[]={160,160,128,256,192,80};
+    for (unsigned i=0;i<6;i++) {
+        taskENTER_CRITICAL();
+        uint64_t us=cpu_us[i]; uint32_t count=switches[i];
+        taskEXIT_CRITICAL();
+        TaskHandle_t h=i<5?handles[i]:xTaskGetIdleTaskHandle();
+        text("TASK"); text(" name="); text(task_names[i]); kv("us",(uint32_t)us);
+        kv("switches",count); kv("free_words",uxTaskGetStackHighWaterMark(h));
+        kv("reserve_words",words[i]); kv("priority",uxTaskPriorityGet(h)); send();
+    }
+    text("OS"); kv("tick_hz",configTICK_RATE_HZ); kv("ticks",dw_tick_count);
+    kv("tick_us",dw_tick_total_us); kv("tick_max_us",dw_tick_max_us);
+    kv("sample_lost",sample_lost); kv("heap",0); kv("stack_check",configCHECK_FOR_STACK_OVERFLOW); send();
+}
+
+static void app_task(void *unused)
+{
+    (void)unused;
+    for (;;) {
+        uint32_t t=now_us();
+        if (last_loop) add(&spent[LOOP],t-last_loop);
+        last_loop=t;
+        message m;
+        while (xQueueReceive(events,&m,0)==pdTRUE) {
+            if (!m.kind) publish_sample(&m); else storage_event(&m);
+        }
+        uint32_t ms=HAL_GetTick();
+        if (mask_at(ms)!=valid_mask) evaluate(now_us());
+        led(ms);
+        cli(); schedule_storage(); export_step();
+        if ((int32_t)(HAL_GetTick()-next_report)>=0) report();
+        if (rx_in!=rx_out || export_running) vTaskDelay(1);
+        else ulTaskNotifyTake(pdTRUE,pdMS_TO_TICKS(10)+1);
+    }
+}
+
 void runtime_start(void)
 {
-    HAL_NVIC_SetPriority(SysTick_IRQn,0,0);
-    HAL_NVIC_SetPriority(USART2_IRQn,1,0);
+    dw_clock_start();
+    HAL_NVIC_SetPriority(USART2_IRQn,3,0);
     HAL_NVIC_EnableIRQ(USART2_IRQn);
     USART2->CR1 |= USART_CR1_RXNEIE_RXFNEIE;
     USART2->CR3 |= USART_CR3_EIE;
-    boot_us = now_us();
     sample_init();
-    uint32_t ms = HAL_GetTick();
-    sensor[NTC].due = ms + 20;
-    sensor[BMP].due = ms + 50;
-    sensor[DHT].due = ms + 2500;
-    next_report = ms + 1000;
-    text("BOOT DewWindow lab3 id=" DW_BUILD_ID); kv("ms",ms);
+    boot_us=now_us(); next_report=HAL_GetTick()+1000;
+    events=xQueueCreateStatic(8,sizeof(message),event_bytes,&events_ctl);
+    jobs=xQueueCreateStatic(4,sizeof(dw_episode),job_bytes,&jobs_ctl);
+    journal_lock=xSemaphoreCreateMutexStatic(&journal_ctl);
+    configASSERT(events && jobs && journal_lock);
+    handles[0]=xTaskCreateStatic(sensor_task,"ntc",160,(void *)NTC,4,ntc_stack,&tcbs[0]);
+    handles[1]=xTaskCreateStatic(sensor_task,"bmp",160,(void *)BMP,2,bmp_stack,&tcbs[1]);
+    handles[2]=xTaskCreateStatic(sensor_task,"dht",128,(void *)DHT,5,dht_stack,&tcbs[2]);
+    handles[3]=xTaskCreateStatic(app_task,"app",256,0,3,app_stack,&tcbs[3]);
+    handles[4]=xTaskCreateStatic(sd_task,"sd",192,0,1,sd_stack,&tcbs[4]);
+    text("BOOT DewWindow lab4 id=" DW_BUILD_ID); kv("ms",HAL_GetTick());
     kv("sysclk",SystemCoreClock); kv("baud",115200); send();
-    uint32_t init = now_us();
-    sd_online = sd_init(&sample_card);
-    text("CARD"); kv("ok",sd_online); kv("init_us",now_us()-init); send();
+    vTaskStartScheduler();
+    dw_assert("scheduler",0);
 }
 
-void runtime_step(void)
+void runtime_step(void) {}
+
+void vApplicationGetIdleTaskMemory(StaticTask_t **tcb,StackType_t **stack,uint32_t *size)
 {
-    uint32_t t = now_us();
-    if (last_loop) add(&spent[LOOP],t-last_loop);
-    last_loop = t;
-    int worked = 0;
-    for (unsigned i = 0; i < 3; i++) {
-        if ((int32_t)(HAL_GetTick() - sensor[i].due) >= 0) { sample(i); worked = 1; }
-    }
-    uint32_t ms = HAL_GetTick();
-    if (mask_at(ms) != valid_mask) evaluate(now_us());
-    led(ms);
-    worked |= cli();
-    worked |= storage();
-    worked |= export_step();
-    if ((int32_t)(HAL_GetTick()-next_report) >= 0) { report(); worked = 1; }
-    if (!worked) {
-        uint32_t tick = HAL_GetTick();
-        while (HAL_GetTick() == tick && rx_in == rx_out) {}
-    }
+    *tcb=&idle_tcb; *stack=idle_stack; *size=80;
 }
+
+static void fatal(const char *reason)
+{
+    __disable_irq();
+    const char *p="FATAL ";
+    while (*p) { while (!(USART2->ISR&USART_ISR_TXE_TXFNF)) {} USART2->TDR=*p++; }
+    while (*reason) { while (!(USART2->ISR&USART_ISR_TXE_TXFNF)) {} USART2->TDR=*reason++; }
+    while (!(USART2->ISR&USART_ISR_TXE_TXFNF)) {} USART2->TDR='\n';
+    for (;;) {}
+}
+void dw_assert(const char *file,unsigned line) { (void)file; (void)line; fatal("assert"); }
+void vApplicationStackOverflowHook(TaskHandle_t task,char *name) { (void)task; fatal(name); }

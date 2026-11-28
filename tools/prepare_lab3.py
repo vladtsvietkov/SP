@@ -22,7 +22,7 @@ def main():
     parser.add_argument("directory", type=Path)
     parser.add_argument("--duration-ms", type=int, required=True)
     parser.add_argument("--port", type=int, default=4449)
-    parser.add_argument("--firmware", type=Path, default=ROOT / "firmware/build")
+    parser.add_argument("--firmware", type=Path, default=ROOT / "firmware/build-product-1000")
     parser.add_argument("--fixture", type=Path, default=ROOT / "sim/chips")
     parser.add_argument("--image", type=Path)
     a = parser.parse_args()

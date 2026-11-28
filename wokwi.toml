@@ -1,12 +1,12 @@
 [wokwi]
 version = 1
-firmware = 'firmware/build/firmware.hex'
-elf = 'firmware/build/firmware.elf'
+firmware = 'firmware/build-product-1000/firmware.hex'
+elf = 'firmware/build-product-1000/firmware.elf'
 vcdFile = 'wokwi.vcd'
-rfc2217ServerPort = 4447
+rfc2217ServerPort = 48509
 
 [[sdcard]]
 part = 'storage'
-image = 'media/dew-demo.img'
+image = 'media/dew-lab4-demo.img'
 size = '4M'
 writeback = true

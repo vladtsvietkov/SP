@@ -53,6 +53,7 @@ def main():
     previous_progress = -30000
     states, commits, replies, errors, rows, exports = [], [], [], [], [], []
     periods, stats, memory, health = {}, {}, {}, {}
+    tasks, os_metrics = {}, {}
     banners, identities, bad = [], [], []
     gaps, latencies = [], []
     wall_gaps_ms = []
@@ -91,6 +92,15 @@ def main():
                         continue
                     values = {k: int(v) for k,v in re.findall(r"\b(\w+)=(-?\d+)(?= |$)", line)}
                     head = tokens[0]
+                    if head == "FATAL":
+                        bad.append({"fatal":line})
+                        raise StopIteration
+                    elif head == "TASK":
+                        task_name = re.search(r"\bname=(\S+)",line)
+                        if task_name:
+                            tasks[task_name.group(1)] = values
+                    elif head == "OS":
+                        os_metrics = values
                     if head == "BOOT":
                         banners.append(line)
                         if last:
@@ -118,6 +128,9 @@ def main():
                             save(root/"progress.json",{"mcu_elapsed_ms":elapsed,"live":last,"utc":utc(),
                                 "mcu_delta_ms":last["ms"]-first["ms"],"bad_gaps":len(bad)})
                             previous_progress = elapsed
+                        if values["ms"] >= cfg["duration_ms"] + 10000:
+                            bad.append("final END/statistics missing at MCU stop margin")
+                            raise StopIteration
                     elif head == "CLOCK" and "wraps" in values:
                         first_clock = first_clock or values
                         if last_clock:
@@ -171,6 +184,7 @@ def main():
         "diagnostic_host_live_gap_ms":summary(wall_gaps_ms),
         "firmware_identity_ok":identity_ok,"banners":banners,"identities":identities,
         "periods":periods,"stats":stats,"memory":memory,"health":health,"states":states,
+        "tasks":tasks,"os_metrics":os_metrics,
         "sd_commits":commits,"sensor_status_changes":errors,"reply_us":summary(latencies),
         "replies":replies,"exports":exports})
     result["continuous"] = elapsed >= minimum and not bad and identity_ok and "transport_error" not in result

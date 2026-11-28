@@ -14,6 +14,11 @@
 # target
 ######################################
 TARGET = firmware
+RUNTIME_SOURCE ?= Platform/runtime.c
+DW_DIAGNOSTIC ?= 0
+ifeq ($(DW_DIAGNOSTIC),5)
+HEAP_SOURCE = Middlewares/FreeRTOS/portable/MemMang/heap_4.c
+endif
 
 
 ######################################
@@ -29,14 +34,21 @@ OPT = -Os
 # paths
 #######################################
 # Build path
-BUILD_DIR = build
+BUILD_DIR ?= build-product-1000
 
 ######################################
 # source
 ######################################
 # C sources
 C_SOURCES =  \
-Platform/runtime.c \
+$(HEAP_SOURCE) \
+Platform/os_clock.c \
+Middlewares/FreeRTOS/tasks.c \
+Middlewares/FreeRTOS/queue.c \
+Middlewares/FreeRTOS/list.c \
+Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c \
+Middlewares/FreeRTOS/portable/GCC/ARM_CM0/portasm.c \
+$(RUNTIME_SOURCE) \
 Platform/sampling.c \
 Platform/gpio_i2c.c \
 Devices/sensors.c \
@@ -124,6 +136,8 @@ AS_INCLUDES =
 
 # C includes
 C_INCLUDES =  \
+-IMiddlewares/FreeRTOS/include \
+-IMiddlewares/FreeRTOS/portable/GCC/ARM_CM0 \
 -IPlatform \
 -IDevices \
 -IApp \
@@ -138,8 +152,13 @@ C_INCLUDES =  \
 ASFLAGS = $(MCU) $(AS_DEFS) $(AS_INCLUDES) $(OPT) -Wall -fdata-sections -ffunction-sections
 
 CFLAGS += $(MCU) $(C_DEFS) $(C_INCLUDES) $(OPT) -Wall -Wextra -fstack-usage -Wstack-usage=512 -fdata-sections -ffunction-sections
+CFLAGS += -flto -DDW_TICK_HZ=$(DW_TICK_HZ) -DDW_STACK_CHECK=$(DW_STACK_CHECK) -DDW_DIAGNOSTIC=$(DW_DIAGNOSTIC)
+DW_TICK_HZ ?= 1000
+DW_STACK_CHECK ?= 2
+$(BUILD_DIR)/portasm.o $(BUILD_DIR)/port.o: CFLAGS += -fno-lto
+$(BUILD_DIR)/port.o: CFLAGS += -DSysTick_Handler=xPortSysTickHandler
 DW_BUILD_ID ?= lab3-local
-$(BUILD_DIR)/runtime.o: CFLAGS += -DDW_BUILD_ID='"$(DW_BUILD_ID)"'
+$(BUILD_DIR)/runtime.o $(BUILD_DIR)/os_experiments.o: CFLAGS += -DDW_BUILD_ID='"$(DW_BUILD_ID)"'
 
 ifeq ($(DEBUG), 1)
 CFLAGS += -g -gdwarf-2
@@ -162,7 +181,7 @@ LDSCRIPT = STM32C031C6Tx_FLASH.ld
 # libraries
 LIBS = -lc -lm -lnosys 
 LIBDIR = 
-LDFLAGS = $(MCU) -specs=nano.specs -T$(LDSCRIPT) $(LIBDIR) $(LIBS) -Wl,-Map=$(BUILD_DIR)/$(TARGET).map,--cref -Wl,--gc-sections,--print-memory-usage
+LDFLAGS = $(MCU) -flto -specs=nano.specs -T$(LDSCRIPT) $(LIBDIR) $(LIBS) -Wl,-Map=$(BUILD_DIR)/$(TARGET).map,--cref -Wl,--gc-sections,--print-memory-usage
 
 # default action: build all
 all: $(BUILD_DIR)/$(TARGET).elf $(BUILD_DIR)/$(TARGET).hex $(BUILD_DIR)/$(TARGET).bin
@@ -177,6 +196,15 @@ vpath %.c $(sort $(dir $(C_SOURCES)))
 # list of ASM program objects
 OBJECTS += $(addprefix $(BUILD_DIR)/,$(notdir $(ASM_SOURCES:.s=.o)))
 vpath %.s $(sort $(dir $(ASM_SOURCES)))
+
+.PHONY: FORCE
+FORCE:
+$(BUILD_DIR)/.configuration: FORCE | $(BUILD_DIR)
+	@printf '%s\n' '$(DW_BUILD_ID) $(DW_TICK_HZ) $(DW_STACK_CHECK) $(DW_DIAGNOSTIC) $(RUNTIME_SOURCE)' > $@.tmp
+	@cmp -s $@.tmp $@ || cp $@.tmp $@
+	@rm -f $@.tmp
+
+$(OBJECTS): $(BUILD_DIR)/.configuration
 
 $(BUILD_DIR)/%.o: %.c Makefile | $(BUILD_DIR) 
 	$(CC) -c $(CFLAGS) -Wa,-a,-ad,-alms=$(BUILD_DIR)/$(notdir $(<:.c=.lst)) $< -o $@

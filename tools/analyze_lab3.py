@@ -84,11 +84,17 @@ def images(path):
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("directory", type=Path)
+    p.add_argument("--end-ms", type=int, help="Limit derived metrics to this native VCD time; preserve full capture metadata")
     a = p.parse_args()
     root = a.directory
     cfg = json.loads((root/"inputs.json").read_text())
     raw = root/"raw.vcd"
     end, signals = vcd(raw,cfg["capture"])
+    measurement_end = end
+    if a.end_ms is not None:
+        measurement_end = min(end,a.end_ms*1000000)
+        signals = {name:[(t,level) for t,level in edges if t<=measurement_end]
+                   for name,edges in signals.items()}
     adc = pulses(signals.get("ntc_sample",[]))
     evaluate = [t for t,l in signals.get("evaluate",[]) if l]
     eval_ends = [b for _,b in pulses(signals.get("evaluate",[]))]
@@ -123,7 +129,8 @@ def main():
         if j < len(eval_ends):
             after_sample_end.append((eval_ends[j]-stop)/1000)
     outcome = {"vcd_sha256": hashlib.sha256(raw.read_bytes()).hexdigest(),
-        "vcd_duration_ms":end/1e6,"capture_mapping":cfg["capture"],
+        "vcd_duration_ms":end/1e6,"measurement_window_ms":[0,measurement_end/1e6],
+        "capture_mapping":cfg["capture"],
         "edges":{k:len(v) for k,v in signals.items()},
         "adc_us":stats([(b-a)/1000 for a,b in adc]),
         "adc_period_us":stats([(b[0]-a[0])/1000 for a,b in zip(adc,adc[1:])]),

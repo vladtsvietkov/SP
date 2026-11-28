@@ -9,6 +9,8 @@ from pathlib import Path
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("directory", type=Path)
+    parser.add_argument("--rehearsal", action="store_true",
+                        help="Validate the named >=3 minute rehearsal, never an hour S2")
     args = parser.parse_args()
     root = args.directory
 
@@ -16,7 +18,10 @@ def main():
         return json.loads((root/name).read_text())
 
     config = load("inputs.json")
-    run = load("S2.result.json")
+    scenario = "rehearsal" if args.rehearsal else "S2"
+    assert config["scenario"] == scenario
+    minimum = 180000 if args.rehearsal else 3600000
+    run = load(scenario+".result.json")
     capture = load("capture.result.json")
     stage = load("stage-complete.json")
     digest = hashlib.sha256((root/"firmware.elf").read_bytes()).hexdigest()
@@ -25,10 +30,12 @@ def main():
     expected_starts = list(range(20000, config["duration_ms"]-21000, 120000))
     expected_ids = list(range(1,len(expected_starts)+1))
     clock = run["last_clock"] or {}
+    is_rtos = config.get("build_id",run.get("expected_build","")).startswith("lab4-")
     check = {
-        "duration":run["mcu_elapsed_ms"] >= 3600000,
+        "duration":run["mcu_elapsed_ms"] >= minimum,
         "single_clock_sequence":run["continuous"] and len(run["banners"]) == 1
-            and bool(first and last and first["n"] == 1 and last["n"]-first["n"] >= 3600),
+            and bool(first and last and first["n"] == 1
+                     and last["n"]-first["n"] >= minimum//1000),
         "stable_sensor_and_io_health":run["s2_nominal_health"],
         "identity":run["firmware_identity_ok"] and
             digest == run["elf_sha256"] == config["sha256"]["firmware.elf"] == stage["elf_sha256"],
@@ -43,14 +50,23 @@ def main():
                     and run["memory"]["stack"] < run["memory"]["reserve"]
                     and clock.get("heap") == 0),
         "final_statistics":bool(run["stats"] and run["periods"]),
+        "task_stacks":not is_rtos or (
+            set(run["tasks"]) == {"ntc","bmp","dht","app","sd","IDLE"}
+            and all(0 < t["free_words"] <= t["reserve_words"]
+                    for t in run["tasks"].values())),
+        "kernel_health":not is_rtos or (
+            bool(run.get("os_metrics")) and run["os_metrics"].get("heap") == 0
+            and run["os_metrics"].get("sample_lost") == 0),
     }
     acquisition = ("duration","single_clock_sequence","identity","capture_complete","final_statistics")
     valid_capture = all(check[name] for name in acquisition)
-    result = {"valid":all(check.values()),"valid_capture":valid_capture,
+    result = {"scenario":scenario,"minimum_mcu_ms":minimum,
+              "establishes_hour_S2":not args.rehearsal and valid_capture,
+              "valid":all(check.values()),"valid_capture":valid_capture,
               "checks":check,"elf_sha256":digest,
               "mcu_elapsed_ms":run["mcu_elapsed_ms"],"expected_episodes":len(expected_ids),
               "persisted_episodes":len(closed),"native_vcd_ms":capture["vcd_duration_ms"]}
-    (root/"S2.validation.json").write_text(json.dumps(result,indent=2)+"\n")
+    (root/(scenario+".validation.json")).write_text(json.dumps(result,indent=2)+"\n")
     print(json.dumps(result,indent=2))
     return 0 if result["valid"] else 2
 
