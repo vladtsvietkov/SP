@@ -94,10 +94,19 @@ void ADC1_IRQHandler(void) {
     portYIELD_FROM_ISR(wake);
 }
 int dw_uart_write(char const *text, unsigned n) {
+    /* Output is the only writer after the startup banner. The IRQ sees
+       only bytes published through tx_in and can drain the previous text
+       while the next text is copied. */
+    unsigned head=tx_in;
+    unsigned free=(tx_out-head-1U)&511U;
+    if(n>free)return 0;
+    unsigned first=sizeof(tx)-head;
+    if(first>n)first=n;
+    memcpy(tx+head,text,first);
+    memcpy(tx,text+first,n-first);
     taskENTER_CRITICAL();
-    unsigned free = (tx_out - tx_in - 1u) & 511u;
-    if (n > free) { taskEXIT_CRITICAL(); return 0; }
-    for (unsigned i=0; i<n; i++) { tx[tx_in] = (uint8_t)text[i]; tx_in = (tx_in+1u)&511u; }
+    __DMB();
+    tx_in=(head+n)&511U;
     USART2->CR1 |= USART_CR1_TXEIE_TXFNFIE;
     taskEXIT_CRITICAL();
     return 1;

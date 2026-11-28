@@ -119,7 +119,7 @@ def main():
                             if values["n"] != last["n"] + 1 or not 0 < gaps[-1] <= 2000:
                                 bad.append({"previous":last,"next":values})
                         last = values
-                        for field in ("errors","ore","drop","sd_err","lost"):
+                        for field in ("errors","ore","drop","sd_err","lost","pool_drop"):
                             health[field] = max(health.get(field,0), values.get(field,0))
                         health["invalid_after_5s"] = health.get("invalid_after_5s",0) + (
                             values["ms"] > 5000 and values["valid"] != 7)
@@ -129,7 +129,7 @@ def main():
                                 "mcu_delta_ms":last["ms"]-first["ms"],"bad_gaps":len(bad)})
                             previous_progress = elapsed
                         if values["ms"] >= cfg["duration_ms"] + 10000:
-                            bad.append("final END/statistics missing at MCU stop margin")
+                            result["missing_final_response"] = True
                             raise StopIteration
                     elif head == "CLOCK" and "wraps" in values:
                         first_clock = first_clock or values

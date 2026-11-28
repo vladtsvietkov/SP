@@ -12,6 +12,7 @@ static uint32_t now,now_ms;
 static unsigned adc_pending,adc_requests,adc_raw=2048,uart_block,spi_pending,i2c_pending,dht_pending,hold_spi;
 static unsigned reg_address,read_length,bmp_command,led_on,bmp_fault;
 static unsigned i2c_stuck,i2c_starts;
+static uint8_t dht_error;
 static uint32_t spi_ticket;
 static dw_sd_action spi_action;
 static card media;
@@ -88,7 +89,7 @@ static int completion(int complete_adc){
     }
     if(dht_pending){
         static uint8_t const frame[]={2,88,0,240,74};
-        dht_pending=0;e=Q_NEW(SensorEvt,DHT_DONE_SIG);e->error=0;memcpy(e->bytes,frame,5);
+        dht_pending=0;e=Q_NEW(SensorEvt,DHT_DONE_SIG);e->error=dht_error;memcpy(e->bytes,frame,5);
         QACTIVE_POST(AO_Dht,&e->super,0);return 1;
     }
     if(i2c_pending){
@@ -221,7 +222,7 @@ int main(int argc,char **argv){
     assert(deferred_report_rows==1);
     puts("STACK/QSTAT PASS: all report rows, deferred low-water 4 of 5 after one deferred command");
     ticks(250,0);assert(adc_pending);ticks(20,0);assert(!adc_pending);
-    assert(strstr(last_state,"state=0 valid=6 "));
+    assert(strstr(last_state,"state=0 valid=5 "));
     ticks(230,1);assert(strstr(last_state,"state=1 valid=7 "));
     /* Risk opens and checkpoints, then clears only after five safe seconds. */
     adc_raw=2900;ticks(1000,1);assert(led_on&&strstr(last_state,"state=3 valid=7 "));
@@ -234,16 +235,22 @@ int main(int argc,char **argv){
     for(unsigned i=0;i<4;i++){QACTIVE_POST(AO_Output,&empty,0);drain(1);}assert(ended==1);
     assert(strstr(last_ep," start=")&&strstr(last_ep," duration=")&&strstr(last_ep," peak="));
     assert(strstr(last_end," export_us="));
+    dht_error=DW_CHECKSUM;
+    ticks(2500,1);
+    assert(strstr(last_state,"state=0 valid=6 "));
+    dht_error=0;
+    ticks(2500,1);
+    assert(strstr(last_state,"state=1 valid=7 "));
     i2c_stuck=1;
     ticks(1100,1);
-    assert(strstr(last_state,"state=0 valid=5 "));
+    assert(strstr(last_state,"state=0 valid=3 "));
     unsigned fault_starts=i2c_starts;
     ticks(2000,1);
-    assert(i2c_starts==fault_starts && strstr(last_state,"state=0 valid=5 "));
+    assert(i2c_starts==fault_starts && strstr(last_state,"state=0 valid=3 "));
     i2c_stuck=0;
     ticks(2100,1);
     assert(i2c_starts>fault_starts && strstr(last_state,"state=1 valid=7 "));
-    command("nack");ticks(1100,1);assert(bmp_fault&&strstr(last_state,"state=0 valid=5 "));
+    command("nack");ticks(1100,1);assert(bmp_fault&&strstr(last_state,"state=0 valid=3 "));
     command("recover");ticks(1100,1);assert(!bmp_fault&&strstr(last_state,"state=1 valid=7 "));
     uart_block=1;ticks(1000,1);uart_block=0;
     QACTIVE_POST(AO_Output,&empty,0);drain(1);

@@ -59,9 +59,14 @@ void SPI1_IRQHandler(void) {
             active=0;completion(0);return;
         }
     }
-    if((flags&SPI_SR_TXE)&&sent<length){
+    /* Keep at most one byte awaiting RX. The next TX slot is armed only
+     * after the byte from the previous clock train has been consumed. */
+    if(sent == received && sent < length){
+        SPI1->CR2 |= SPI_CR2_TXEIE;
+    }
+    if((flags&SPI_SR_TXE)&&sent==received&&sent<length){
         *(__IO uint8_t *)&SPI1->DR=transmit[sent++];
-        if(sent==length)SPI1->CR2&=~SPI_CR2_TXEIE;
+        SPI1->CR2&=~SPI_CR2_TXEIE;
     }
 }
 void dw_write_marker(unsigned on) { GPIOA->BSRR=on?GPIO_PIN_7:(uint32_t)GPIO_PIN_7<<16; }

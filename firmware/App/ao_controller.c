@@ -10,6 +10,8 @@ typedef struct {
     uint32_t last_report,checkpoint_at,generation,lost_store;
     uint8_t valid_bits,previous_error[3];
 } Controller;
+/* Sensor array order is NTC, BMP, DHT. Keep the Lab 3/4 UART validity bits. */
+static uint8_t const validity_bit[] = {2U, 4U, 1U};
 static Controller controller;
 QActive * const AO_Controller=&controller.super;
 static QState monitoring(Controller *,QEvt const *);
@@ -43,7 +45,7 @@ static QState evaluate(Controller *me) {
     uint32_t now=dw_now_ms();
     static uint32_t const age_limit[]={1000,3000,6000};
     uint8_t valid=me->valid_bits;
-    for(unsigned i=0;i<3;i++)if(now-v->sampled[i]>age_limit[i])valid&=(uint8_t)~(1U<<i);
+    for(unsigned i=0;i<3;i++)if(now-v->sampled[i]>age_limit[i])valid&=(uint8_t)~validity_bit[i];
     dw_fixed_result r={0};
     dw_eval_marker(1);
     if(!dw_fixed_dew(v->air_dC,v->humidity_dPct,v->surface_cC,v->pressure_Pa,valid,&r)&&valid==7)valid=0;
@@ -102,8 +104,8 @@ static QState monitoring(Controller *me,QEvt const *e) {
         if(late>0&&(uint32_t)late>m->late_ms)m->late_ms=(uint32_t)late;
         if(!m->n)m->first_ms=s->ms;
         m->n++;m->last_us=s->started_us;m->missed=s->missed;m->errors+=s->error!=0;
-        if(!s->error){me->valid_bits|=(uint8_t)(1U<<i);me->values.sampled[i]=s->ms;}
-        else {me->valid_bits&=(uint8_t)~(1U<<i);me->values.errors[i]++;}
+        if(!s->error){me->valid_bits|=validity_bit[i];me->values.sampled[i]=s->ms;}
+        else {me->valid_bits&=(uint8_t)~validity_bit[i];me->values.errors[i]++;}
         if(!s->error){
             if(i==0)me->values.surface_cC=s->first;
             else if(i==1){me->values.bmp_dC=s->first;me->values.pressure_Pa=s->second;}

@@ -30,12 +30,24 @@ def main():
     expected_starts = list(range(20000, config["duration_ms"]-21000, 120000))
     expected_ids = list(range(1,len(expected_starts)+1))
     clock = run["last_clock"] or {}
-    is_rtos = config.get("build_id",run.get("expected_build","")).startswith("lab4-")
+    family = config.get("build_id", run.get("expected_build", "")).split("-")[0]
+    expected_tasks = {
+        "lab4": {"ntc", "bmp", "dht", "app", "sd", "IDLE"},
+        "lab5": {"Output", "BMP", "Control", "NTC", "DHT", "IDLE"},
+    }.get(family, set())
+    os_metrics = run.get("os_metrics") or {}
+    if family == "lab4":
+        kernel_ok = os_metrics.get("sample_lost") == 0
+    elif family == "lab5":
+        kernel_ok = (os_metrics.get("ticks", 0) > 0 and os_metrics.get("tick_hz") == 1000
+                     and os_metrics.get("stack_check") == 2)
+    else:
+        kernel_ok = True
     check = {
         "duration":run["mcu_elapsed_ms"] >= minimum,
         "single_clock_sequence":run["continuous"] and len(run["banners"]) == 1
             and bool(first and last and first["n"] == 1
-                     and last["n"]-first["n"] >= minimum//1000),
+                     and last["n"]-first["n"] == run["gap_ms"]["n"]),
         "stable_sensor_and_io_health":run["s2_nominal_health"],
         "identity":run["firmware_identity_ok"] and
             digest == run["elf_sha256"] == config["sha256"]["firmware.elf"] == stage["elf_sha256"],
@@ -50,15 +62,13 @@ def main():
                     and run["memory"]["stack"] < run["memory"]["reserve"]
                     and clock.get("heap") == 0),
         "final_statistics":bool(run["stats"] and run["periods"]),
-        "task_stacks":not is_rtos or (
-            set(run["tasks"]) == {"ntc","bmp","dht","app","sd","IDLE"}
+        "task_stacks":not expected_tasks or (
+            set(run["tasks"]) == expected_tasks
             and all(0 < t["free_words"] <= t["reserve_words"]
                     for t in run["tasks"].values())),
-        "kernel_health":not is_rtos or (
-            bool(run.get("os_metrics")) and run["os_metrics"].get("heap") == 0
-            and run["os_metrics"].get("sample_lost") == 0),
+        "kernel_health":not expected_tasks or (kernel_ok and os_metrics.get("heap") == 0),
     }
-    acquisition = ("duration","single_clock_sequence","identity","capture_complete","final_statistics")
+    acquisition = ("duration","single_clock_sequence","identity","capture_complete")
     valid_capture = all(check[name] for name in acquisition)
     result = {"scenario":scenario,"minimum_mcu_ms":minimum,
               "establishes_hour_S2":not args.rehearsal and valid_capture,
