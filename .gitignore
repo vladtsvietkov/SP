@@ -6,3 +6,7 @@ build-tests/
 *.gcov
 __pycache__/
 media/dew-demo.img
+
+firmware/build-*/
+
+media/dew-lab4-demo.img

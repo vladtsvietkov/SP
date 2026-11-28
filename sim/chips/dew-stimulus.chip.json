@@ -1,0 +1,6 @@
+{
+  "name": "DewWindow test fixture",
+  "author": "DewWindow",
+  "pins": ["NTC_IN", "ADC_OUT", "EVENT", "WRITE", "TX", "RX_UNUSED", "SDA", "SCL", "DHT", "VCC", "GND"],
+  "controls": []
+}

@@ -24,7 +24,7 @@
 
 #include <stdio.h>
 #include "board.h"
-#include "bringup.h"
+#include "runtime.h"
 
 /* USER CODE END Includes */
 
@@ -85,6 +85,8 @@ int main(void)
 {
   /* USER CODE BEGIN 1 */
 
+  runtime_paint_stack();
+
   /* USER CODE END 1 */
 
   /* MCU Configuration--------------------------------------------------------*/
@@ -110,8 +112,7 @@ int main(void)
   /* USER CODE BEGIN 2 */
 
   board_init();
-  printf("DewWindow lab2 STM32C031C6 init=OK SYSCLK=%lu UART=115200 8N1\r\n", (unsigned long)SystemCoreClock);
-  sensors_start();
+  runtime_start();
 
   /* USER CODE END 2 */
 
@@ -122,11 +123,7 @@ int main(void)
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
-    sensors_poll();
-    static uint32_t led_at;
-    if ((uint32_t)(HAL_GetTick()-led_at)>=1000) {
-      led_at=HAL_GetTick(); HAL_GPIO_TogglePin(Led_GPIO_Port, Led_Pin);
-    }
+    runtime_step();
   }
   /* USER CODE END 3 */
 }

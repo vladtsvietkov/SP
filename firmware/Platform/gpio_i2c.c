@@ -14,7 +14,11 @@ static dw_error clock_high(void){
  pause_bus();return DW_OK;
 }
 static void clock_low(void){release_pin(GPIO_PIN_8,0);pause_bus();}
-static dw_error start(void){data(1);dw_error e=clock_high();if(e)return e;data(0);pause_bus();clock_low();return DW_OK;}
+static dw_error start(void){
+ data(1);dw_error e=clock_high();if(e)return e;
+ if(!HAL_GPIO_ReadPin(GPIOB,GPIO_PIN_9))return DW_BUS_ERROR;
+ data(0);pause_bus();clock_low();return DW_OK;
+}
 static void stop(void){data(0);clock_high();data(1);pause_bus();}
 static dw_error put(uint8_t v){
  for(int i=0;i<8;i++){data((v&128)!=0);pause_bus();dw_error e=clock_high();if(e)return e;clock_low();v<<=1;}
